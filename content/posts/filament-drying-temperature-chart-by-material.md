@@ -6,9 +6,9 @@ slug: filament-drying-temperature-chart-by-material
 categories: ["Guides"]
 tags: ["filament drying", "dryer", "nylon", "PETG", "moisture"]
 cover:
-  image: "/images/Parts-printed-in-printer.png"
-  alt: "Desktop 3D printer printing a part in an enclosed build chamber"
-  caption: ""
+  image: "/images/filament-drying-temperature-chart-by-material-cover.webp"
+  alt: "Creality SpacePi X4L two-chamber filament dryer, its display showing 75 °C for PA-CF"
+  caption: "Creality SpacePi X4L filament dryer. Image: Creality"
   relative: false
 draft: false
 ---
