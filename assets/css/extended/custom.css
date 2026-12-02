@@ -334,3 +334,15 @@ body:has(.mb-hero) .mb-hero { grid-template-columns: minmax(0, 1fr) 420px; gap: 
   .fp-home .fp-home-tile .fp-home-price { font-size: 20px; grid-row: 1 / span 2; }
   .fp-home .fp-home-tile .mb-cat { margin: 0; }
 }
+/* Phones: shorter deal cards on the home strip (photo, title, price only) */
+@media (max-width: 640px) {
+  .dp-home .dp-card-img { width: 64px; margin: 6px 0 6px 6px; }
+  .dp-home .dp-card-img .dp-card-flag,
+  .dp-home .dp-card-sizes,
+  .dp-home .dp-card-meta { display: none; }
+  .dp-home .dp-card-off { font-size: 9.5px; padding: 0 4px; }
+  .dp-home .dp-card-body { padding: 5px 10px; gap: 1px; }
+  .dp-home .dp-card-title { font-size: 14px; }
+  .dp-home .dp-card-price strong { font-size: 16px; }
+  .dp-home .dp-row { gap: 6px; }
+}
