@@ -53,6 +53,9 @@ enableRobotsTXT = true
     hiddenInList = false
     responsiveImages = false
 
+[params.footer]
+  text = "As an Amazon Associate I earn from qualifying purchases."
+
 [params.analytics.google]
   SiteVerificationTag = "MwppcuM3ccw91qgRVYOLtLNzwgxWx_efJt33bIDraOQ"
 
