@@ -315,3 +315,15 @@ body:has(.mb-hero) .mb-hero { grid-template-columns: minmax(0, 1fr) 420px; gap: 
 /* ---------- "This sale has ended" note (sale-ended shortcode) ---------- */
 .sale-ended { margin: 0 0 20px; padding: 12px 16px; border-left: 4px solid #ff5c5c; border-radius: 8px; background: rgba(255, 92, 92, 0.10); font-size: 16px; line-height: 1.5; }
 .sale-ended a { font-weight: 700; color: #00ff9f; }
+
+/* Phones: lead with posts, then a short taste of deals and prices.
+   The four recent posts show as a compact list under the featured post
+   (they used to be hidden), deals drop to 2 cards and filament to 1 tile. */
+@media (max-width: 768px) {
+  .mb-hero-sidebar { display: block; margin-top: 0.25rem; }
+  .mb-side-card { padding: 10px 0; gap: 12px; }
+  .mb-side-card img { width: 84px; height: 60px; }
+  .mb-side-title { font-size: 14px; }
+  .dp-home .dp-row > .dp-card:nth-child(n+3) { display: none; }
+  .fp-home-grid > :nth-child(n+2) { display: none; }
+}
