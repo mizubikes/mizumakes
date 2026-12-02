@@ -327,3 +327,10 @@ body:has(.mb-hero) .mb-hero { grid-template-columns: minmax(0, 1fr) 420px; gap: 
   .dp-home .dp-row > .dp-card:nth-child(n+3) { display: none; }
   .fp-home-grid > :nth-child(n+2) { display: none; }
 }
+/* Phones: slimmer filament tile (label + name on the left, price on the right) */
+@media (max-width: 768px) {
+  .fp-home a.fp-home-tile { padding: 8px 12px; }
+  .fp-home .fp-home-tile .fp-home-meta { display: none; }
+  .fp-home .fp-home-tile .fp-home-price { font-size: 20px; grid-row: 1 / span 2; }
+  .fp-home .fp-home-tile .mb-cat { margin: 0; }
+}
