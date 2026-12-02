@@ -317,15 +317,15 @@ body:has(.mb-hero) .mb-hero { grid-template-columns: minmax(0, 1fr) 420px; gap: 
 .sale-ended a { font-weight: 700; color: #00ff9f; }
 
 /* Phones: lead with posts, then a short taste of deals and prices.
-   The four recent posts show as a compact list under the featured post
-   (they used to be hidden), deals drop to 2 cards and filament to 1 tile. */
+   Main post, then 2 recent posts as a compact list, 3 deals, and 2 filament tiles. */
 @media (max-width: 768px) {
   .mb-hero-sidebar { display: block; margin-top: 0.25rem; }
   .mb-side-card { padding: 10px 0; gap: 12px; }
   .mb-side-card img { width: 84px; height: 60px; }
   .mb-side-title { font-size: 14px; }
-  .dp-home .dp-row > .dp-card:nth-child(n+3) { display: none; }
-  .fp-home-grid > :nth-child(n+2) { display: none; }
+  .mb-hero-sidebar .mb-side-card:nth-child(n+3) { display: none; }   /* main post + 2 recent */
+  .dp-home .dp-row > .dp-card:nth-child(n+4) { display: none; }       /* 3 deals */
+  .fp-home-grid > :nth-child(n+3) { display: none; }                  /* 2 filament tiles */
 }
 /* Phones: slimmer filament tile (label + name on the left, price on the right) */
 @media (max-width: 768px) {
