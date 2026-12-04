@@ -1,7 +1,7 @@
 ---
 title: "Flashforge Creator 5 Pro vs Bambu X2D: Which to Buy"
 date: 2026-11-15
-lastmod: 2026-11-28
+lastmod: 2026-12-03
 description: "Flashforge Creator 5 Pro vs Bambu X2D: four toolheads with almost no purge vs two nozzles with an AMS. Price, chamber, nozzles, TPU and which to buy for functional parts."
 slug: creator-5-pro-vs-bambu-x2d
 categories: ["Guides"]
@@ -12,8 +12,8 @@ cover:
   caption: "Images: Flashforge, Bambu Lab"
   relative: false
 draft: false
-saleEnds: 2026-12-01T23:59:00-08:00
-saleEndedText: "The Black Friday prices in this comparison have ended (Flashforge's sale ran to November 30, Bambu's to December 1). Regular prices are $949 for the Creator 5 Pro and $649 or $899 for the X2D."
+saleEnds: 2026-12-25T23:59:00-08:00
+saleEndedText: "Flashforge's Christmas sale ended December 25. The Creator 5 Pro's regular price is $949, so check current prices before you compare."
 saleEndedLink: /3d-printer-deals/
 saleEndedLinkText: "See current 3D printer deals"
 ---
@@ -28,11 +28,11 @@ I run a Creator 5 Pro and a P1S, so I haven't printed on an X2D. The X2D side of
 
 ## Creator 5 Pro vs X2D: price and specs side by side
 
-Black Friday pricing is the reason this comparison is live. The Creator 5 Pro's regular price is $949, and it's $749 in the Black Friday sale at Flashforge's store. Flashforge's sale runs until November 30. On Bambu's side, the X2D and X2D AMS Combo are $589 and $789, against regular prices of $649 and $899. That sale runs through December 1, 2026.
+Prices as of December 3, 2026. The Creator 5 Pro's regular price is $949, and Flashforge has it at $649 in a Christmas sale running until December 25. That's $100 below its Black Friday price. On Bambu's side, the X2D is $599 and the X2D AMS Combo is $799, against regular prices of $649 and $899. The combo is on backorder, and Bambu's store estimates it ships around December 28.
 
 | Spec | Creator 5 Pro | X2D |
 |---|---|---|
-| Sale price (US) | $749 | $589 solo, $789 with AMS |
+| Price (US, Dec 3) | $649 (Christmas sale) | $599 solo, $799 with AMS |
 | Nozzles | Four toolheads, each with its own hotend and filament path | Two: direct-drive main, Bowden auxiliary |
 | Max colors | 4 | Up to 25 with AMS units plus dual hotends |
 | Build volume | 256 × 256 × 256 mm, all four tools reach the full bed | 256 × 256 × 260 mm single nozzle; 235.5 × 256 × 256 mm with both nozzles |
@@ -42,7 +42,7 @@ Black Friday pricing is the reason this comparison is live. The Creator 5 Pro's 
 | Nozzle material | Hardened steel | Hardened steel, 0.4 mm included |
 | Filament loading | Manual | Automatic through the AMS |
 
-The Creator 5 Pro costs $160 more than the solo X2D, but $40 less than the X2D AMS Combo. Most buyers who want multi-material will end up in the combo comparison, because the solo X2D ships with two single-spool racks rather than an AMS.
+The Creator 5 Pro costs $50 more than the solo X2D, but $150 less than the X2D AMS Combo. Most buyers who want multi-material will end up in the combo comparison, because the solo X2D ships with two single-spool racks rather than an AMS.
 
 ## How do the two multi-material systems actually work?
 
@@ -90,7 +90,7 @@ Flashforge is Orca-based. It supports Orca-Flashforge and standard OrcaSlicer ov
 
 Buy the Creator 5 Pro if you regularly need three or four materials in one part, such as a rigid body, a flexible seal, and a support interface. Also pick it if you print a lot of TPU alongside rigid filaments, or if you hate purge towers. Notebookcheck puts it this way: prospective buyers should check whether they really need a toolchanger, because it is a specialized machine. I chose mine for the four toolheads, the heated chamber, and a dedicated nozzle per material, and the longer reasoning is in [why I chose the Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/).
 
-Buy the X2D if your parts are mostly one engineering material with clean supports, if you want automatic loading and drying from an AMS, or if you want a 16-to-25-color ceiling. Notebookcheck says it may be the more practical choice for many home users. At $589 solo or $789 with the AMS, it is also the cheaper way into an actively heated chamber.
+Buy the X2D if your parts are mostly one engineering material with clean supports, if you want automatic loading and drying from an AMS, or if you want a 16-to-25-color ceiling. Notebookcheck says it may be the more practical choice for many home users. At $599 solo it is the cheapest way into an actively heated chamber here, but with the AMS at $799 it now costs more than the Creator 5 Pro.
 
 Skip the X2D if you need soft TPU as a second material. Skip the Creator 5 Pro if you need more than four materials, or if you want a hands-off filament experience. Neither is the right answer if you only print single-material PETG or PLA brackets. A cheaper printer does that job, and my [budget printer guide](/posts/best-budget-3d-printer-under-300/) covers it.
 
