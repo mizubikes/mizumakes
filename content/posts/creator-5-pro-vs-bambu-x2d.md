@@ -28,7 +28,7 @@ I run a Creator 5 Pro and a P1S, so I haven't printed on an X2D. The X2D side of
 
 ## Creator 5 Pro vs X2D: price and specs side by side
 
-Prices as of December 3, 2026. The Creator 5 Pro's regular price is $949, and Flashforge has it at $649 in a Christmas sale running until December 25. That's $100 below its Black Friday price. On Bambu's side, the X2D is $599 and the X2D AMS Combo is $799, against regular prices of $649 and $899. The combo is on backorder, and Bambu's store estimates it ships around December 28.
+Prices as of December 3, 2026. The Creator 5 Pro's regular price is $949, and Flashforge has it at $649 in a Christmas sale running until December 25. That's $100 below its Black Friday price, and the open-frame Creator 5 is $499 (see [Creator 5 vs Creator 5 Pro](/posts/flashforge-creator-5-vs-creator-5-pro-christmas-sale/)). On Bambu's side, the X2D is $599 and the X2D AMS Combo is $799, against regular prices of $649 and $899. The combo is on backorder, and Bambu's store estimates it ships around December 28.
 
 | Spec | Creator 5 Pro | X2D |
 |---|---|---|

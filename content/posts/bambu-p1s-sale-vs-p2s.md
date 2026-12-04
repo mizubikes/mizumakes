@@ -14,7 +14,7 @@ cover:
   hiddenInList: false
 ---
 
-> **December update (December 3, 2026):** Bambu's Black Friday sale was supposed to end December 1, but the US store still has the same prices, now labeled "Extend Black Friday Price." The **P1S AMS 2 Pro Combo is $509** and the **P2S Combo is $649**, a **$140** gap. The first-gen P1S AMS Combo is $479. Bambu hasn't posted an end date, so if you're buying, don't wait on it. Bambu also added a P2S Combo Christmas Bundle at $689. Full history is in the [price history table](#price-history) below.
+> **December update (December 3, 2026):** Bambu's Black Friday sale was supposed to end December 1, but the US store still has the same prices, now labeled "Extend Black Friday Price." The **P1S AMS 2 Pro Combo is $509** and the **P2S Combo is $649**, a **$140** gap. The first-gen P1S AMS Combo is $479. Bambu hasn't posted an end date, so if you're buying, don't wait on it. Bambu also added a [P2S Combo Christmas Bundle](/posts/bambu-p2s-combo-christmas-bundle/) at $689, and the rest of the lineup is in [Bambu extended Black Friday prices](/posts/bambu-lab-extended-black-friday-prices-december-2026/). Full history is in the [price history table](#price-history) below.
 
 Bambu's P1S pricing has stopped pretending to be a sale. The $699 MSRP is still printed on the product page with a line through it, but the actual price has been $399 through Black Friday, New Year's, June, and again right now. That's the price. The strikethrough is decoration.
 
