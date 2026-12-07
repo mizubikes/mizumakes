@@ -1,6 +1,15 @@
 # One topic per line, phrased the way people search. The auto-drafter uses the top line, then deletes it.
 # Search Console, Nov 2026: head-to-head printer and material comparisons and spec charts get the impressions here.
 # Broad "best X" roundups (best printer under $300, best PETG) rank on page 3-5, so keep them out of the queue.
+# Dec 6, 2026: Search Console shows printer-vs-printer comparisons near page 1 (Creator 5 Pro vs X2D/H2D/P1S, P1S AMS combos, H3C vs INDX).
+# The Bambu P3C launched Nov 24, 2026, so its comparisons go first.
+Bambu Lab P3C vs Flashforge Creator 5 Pro: which toolchanger to buy
+Bambu Lab P3C vs H3C: what you give up for half the price
+Flashforge Creator 5 Pro vs Bambu Lab H2D for functional parts
+Bambu Lab H3C vs Prusa CORE One INDX: Swaptek vs INDX toolchangers
+Bambu Lab P3C vs P2S Combo: is the toolchanger worth the extra cost
+Flashforge Creator 5 vs Creator 5 Pro: which one to buy
+Flashforge Creator 5 Pro vs Bambu Lab P1S: toolchanger vs AMS
 PETG vs ABS for functional parts
 Nozzle and bed temperature chart by filament
 Bambu Lab H2S vs H2D: is the second nozzle worth it
