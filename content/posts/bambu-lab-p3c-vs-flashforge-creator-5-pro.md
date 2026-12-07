@@ -6,9 +6,9 @@ slug: bambu-lab-p3c-vs-flashforge-creator-5-pro
 categories: ["Guides"]
 tags: ["toolchanger", "bambu lab p3c", "creator 5 pro", "multi-material"]
 cover:
-  image: "/images/Parts-printed-in-printer.png"
-  alt: "Enclosed desktop 3D printer on a workbench"
-  caption: ""
+  image: "/images/bambu-lab-p3c-vs-flashforge-creator-5-pro-cover.webp"
+  alt: "Flashforge Creator 5 Pro enclosed four-toolhead 3D printer on a workbench"
+  caption: "My Flashforge Creator 5 Pro"
   relative: false
 draft: false
 ---
