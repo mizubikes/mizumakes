@@ -19,6 +19,8 @@ For Bambu Lab P3C vs Flashforge Creator 5 Pro, the short answer is that the cham
 
 Both are enclosed toolchangers with hardened steel nozzles, and both have a 256 mm class build volume. The differences are in the details, and they matter more than the headline tool count.
 
+I own a Creator 5 Pro. I haven't printed on a P3C, so its side of this comparison comes from Bambu's specs and published reviews, mainly CNC Kitchen's.
+
 ## Bambu Lab P3C vs Flashforge Creator 5 Pro: the numbers
 
 Here's the comparison on published specs, with the caveat that several of these are manufacturer figures.
@@ -34,7 +36,7 @@ Here's the comparison on published specs, with the caveat that several of these 
 | Filament loading | Manual, the AMS 3P has no feed motors | Manual |
 | Weight | 26.5 kg with the AMS 3P | 18 kg |
 
-Prices move fast right now. Flashforge's Christmas sale runs until December 25, 2026, with the Creator 5 Pro at $649 against a list price of $849. Other retailers and reviews list it higher, so check the current number before you buy.
+Prices move fast right now. Flashforge's Christmas sale runs until December 25, 2026, with the Creator 5 Pro at $649 against a regular price of $949. Other retailers and reviews list it higher, so check the current number before you buy.
 
 ## Which toolchanger is better for ABS, ASA, and nylon?
 
@@ -68,7 +70,7 @@ The Creator 5 Pro's defaults are less friendly. Notebookcheck found the priming 
 
 The P3C's biggest problem isn't the chamber. CNC Kitchen calls manual filament loading its biggest downside. The motorless AMS 3P also doesn't dry: active drying needs an optional Dryer Module that dries two slots at up to 75 °C. If you print nylon, PETG-CF, or TPU, wet filament will cost you more than any toolchanger speedup, so see my [filament drying temperature chart](/posts/filament-drying-temperature-chart-by-material/). It's also tall: over 90 cm with the AMS 3P on top, and Bambu recommends 1,212 mm of height so the lid can open. Measure your shelf.
 
-The Creator 5 Pro isn't easy either. Reviewers list only four filaments, long print preparation, manual filament handling, and no official dryer. Another reviewer notes a poor camera, slow calibration, and startup purges collecting under the build plate. It's also a more fiddly ecosystem. Bambu's slicer and cloud tooling are more polished.
+The Creator 5 Pro isn't easy either. Reviewers list its limit of four materials per print, long print preparation, manual filament handling, and no official dryer. Another reviewer notes a poor camera, slow calibration, and startup purges collecting under the build plate. It's also a more fiddly ecosystem. Bambu's slicer and cloud tooling are more polished.
 
 For wear-resistant filaments, both ship with hardened steel nozzles, so abrasive CF and GF materials aren't a problem on either. My [hardened steel nozzle post](/posts/hardened-steel-nozzle-abrasive-filaments/) explains why that matters.
 
@@ -76,7 +78,7 @@ For wear-resistant filaments, both ship with hardened steel nozzles, so abrasive
 
 On price per tool, the Creator 5 Pro wins. At the $649 sale price it works out to about $162 per tool (my arithmetic, $649 divided by 4). The P3C Combo is about $230 per tool ($1,149 divided by 5). If you fill all seven slots, a tracker lists the seven-tool Multi-Colorist Combo at $1,299, about $186 per tool. I couldn't confirm that bundle price on Bambu's own page, so verify it before relying on it.
 
-This is also the crux. If price per tool is your priority, the U1 and Creator 5 Pro are much cheaper. The P3C costs more per tool, but it's the only one here that scales past four.
+That's the crux. If price per tool is your priority, the Creator 5 Pro (and the four-tool Snapmaker U1) are much cheaper. The P3C costs more per tool, but it's the only one here that scales past four.
 
 ## So which one should you buy?
 
