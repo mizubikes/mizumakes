@@ -3,7 +3,7 @@ title: "Filament Drying Temperature Chart by Material"
 date: 2026-11-30
 description: "A filament drying temperature chart by material, built from Bambu, Prusa and Polymaker data, with times, spool limits, and dryer ceilings."
 slug: filament-drying-temperature-chart-by-material
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["filament drying", "dryer", "nylon", "PETG", "moisture"]
 cover:
   image: "/images/filament-drying-temperature-chart-by-material-cover.webp"

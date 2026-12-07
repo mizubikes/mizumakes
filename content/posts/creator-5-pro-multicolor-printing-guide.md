@@ -4,7 +4,7 @@ date: 2026-11-08
 lastmod: 2026-11-14
 description: "Step-by-step multi-color printing on the Flashforge Creator 5 Pro: calibration, loading filament, assigning colors in Flash Studio, the prime tower, and toolhead mapping."
 slug: creator-5-pro-multicolor-printing-guide
-categories: ["Guides"]
+categories: ["How-To"]
 tags: ["Flashforge", "Creator 5 Pro", "multi-color", "multi-material", "toolchanger"]
 cover:
   image: "/images/creator-5-pro-color-painting.webp"

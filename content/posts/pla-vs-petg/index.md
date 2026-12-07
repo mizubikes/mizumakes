@@ -3,8 +3,8 @@ title: "PLA vs PETG: Strength, Heat Resistance, and Which to Use"
 date: 2026-04-14
 lastmod: 2026-11-15
 description: "PLA vs PETG compared with data-sheet numbers: heat resistance, stiffness, toughness, print settings, and price, plus which filament to use for which part."
-categories: ["Guides"]
-tags: ["filament", "PLA", "PETG", "materials"]
+categories: ["Materials"]
+tags: ["filament", "PLA", "PETG"]
 cover:
   image: /posts/pla-vs-petg/pexels-jakubzerdzicki-31336838.jpg
   alt: "Colorful 3D printer filament spools — comparing PLA vs PETG filament"

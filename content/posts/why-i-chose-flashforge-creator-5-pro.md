@@ -3,7 +3,7 @@ title: "Why I Chose the Flashforge Creator 5 Pro Over the Bambu H2D"
 date: 2026-11-05
 description: "I kept my Bambu P1S and added a Flashforge Creator 5 Pro. Four toolheads, a heated chamber, and a nozzle per material won out over the H2D's bigger bed."
 slug: why-i-chose-flashforge-creator-5-pro
-categories: ["Blog"]
+categories: ["Printers"]
 tags: ["Flashforge", "Creator 5 Pro", "toolchanger", "multi-material", "Bambu H2D"]
 cover:
   image: "/images/why-i-chose-flashforge-creator-5-pro-cover.webp"

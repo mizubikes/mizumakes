@@ -2,8 +2,8 @@
 title: "What Is ASA Filament? When to Switch From PETG Outdoors"
 date: 2026-04-14
 description: "ASA filament is the go-to material for outdoor 3D prints. Here's what it is, why it beats PETG outdoors, and what you need to print it successfully."
-tags: ["filament", "ASA", "outdoor printing", "materials"]
-categories: ["Guides"]
+tags: ["filament", "ASA", "outdoor printing"]
+categories: ["Materials"]
 cover:
   image: /posts/what-is-asa-filament/jakub-zerdzicki-lNl46kaPG6o-unsplash.jpg
   alt: "ASA filament spool for outdoor 3D printing"

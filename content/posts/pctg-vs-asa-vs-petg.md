@@ -3,7 +3,7 @@ title: "PCTG vs ASA vs PETG for Functional and Outdoor Parts"
 date: 2026-11-15
 description: "PCTG vs ASA vs PETG compared on data-sheet heat deflection, impact, UV and chemical resistance, printability, and cost per kg, plus who should pick which."
 slug: pctg-vs-asa-vs-petg
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["PCTG", "ASA", "PETG", "filament comparison"]
 cover:
   image: "/images/pctg-vs-asa-vs-petg-cover.webp"

@@ -3,7 +3,7 @@ title: "Bambu Lab X2D vs H2D: Differences and Which to Buy"
 date: 2026-12-03
 description: "X2D vs H2D compared on build volume, nozzle temperature, Bowden vs direct drive, and chamber heat, so you can pick the right one for functional parts."
 slug: bambu-lab-x2d-vs-h2d
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["bambu lab", "x2d", "h2d", "dual nozzle", "enclosed printers"]
 cover:
   image: "/images/Parts-printed-in-printer.png"

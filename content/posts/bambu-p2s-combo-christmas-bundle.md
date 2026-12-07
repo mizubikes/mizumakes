@@ -4,7 +4,7 @@ date: 2026-12-03
 lastmod: 2026-12-03
 description: "The Bambu Lab P2S Combo Christmas Bundle is $689: the P2S Combo plus four spools of PLA Basic. That's $40 for $72 of filament. Here's who should get it and who shouldn't."
 slug: bambu-p2s-combo-christmas-bundle
-categories: ["Guides"]
+categories: ["Sales"]
 tags: ["bambu lab", "p2s", "deals", "ams 2 pro", "3d printer buying guide"]
 cover:
   image: "/images/bambu-lab-p2s.webp"

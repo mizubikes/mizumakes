@@ -4,7 +4,7 @@ date: 2026-12-03
 lastmod: 2026-12-03
 description: "Bambu's Black Friday sale was supposed to end December 1. It didn't. Current US prices for the A1 mini, A1, P1S, P2S, X2D, H2S and H2D, and which ones are worth buying now."
 slug: bambu-lab-extended-black-friday-prices-december-2026
-categories: ["Guides"]
+categories: ["Sales"]
 tags: ["bambu lab", "deals", "p1s", "p2s", "x2d", "a1", "h2d", "3d printer buying guide"]
 cover:
   image: "/images/bambu-p1s-ams-cover.webp"

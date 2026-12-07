@@ -3,7 +3,7 @@ title: "PLA vs PETG vs ASA for Outdoor Prints: Pick by the Numbers"
 date: 2026-11-01
 description: "PLA, PETG, or ASA for outdoor parts? Compare glass transition, HDT, Z-axis strength, print settings, and price per kg from data sheets."
 slug: pla-vs-petg-vs-asa-outdoor-prints
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["ASA", "PETG", "PLA", "outdoor prints", "filament"]
 cover:
   image: "/images/Parts-printed-in-printer.png"

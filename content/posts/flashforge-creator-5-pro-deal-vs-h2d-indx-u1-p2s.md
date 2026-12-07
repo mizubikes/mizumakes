@@ -4,7 +4,7 @@ date: 2026-11-01
 lastmod: 2026-11-14
 description: "The Flashforge Creator 5 Pro is $749 for Black Friday. Is it worth it vs the Bambu H2D and P2S, Prusa INDX, and Snapmaker U1 on price and purge waste?"
 slug: flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["toolchanger", "flashforge", "multi-material", "buying guide"]
 cover:
   image: "/images/flashforge-creator-5-pro-cover.webp"

@@ -4,7 +4,7 @@ date: 2026-12-03
 lastmod: 2026-12-03
 description: "Flashforge's Christmas sale has the Creator 5 at $499 and the Creator 5 Pro at $649, both lower than Black Friday. What the Pro's extra $150 buys and which to get."
 slug: flashforge-creator-5-vs-creator-5-pro-christmas-sale
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["flashforge creator 5 pro", "flashforge", "toolchanger", "deals", "multi-material"]
 cover:
   image: "/images/flashforge-creator-5-pro-black-friday.webp"

@@ -3,7 +3,7 @@ title: "Best Slicer Settings to Reduce Stringing: Tuning Order"
 date: 2026-11-25
 description: "The best slicer settings to reduce stringing, in the order to change them: dry the spool, then temperature, retraction, travel, and wipe, with starting numbers."
 slug: best-slicer-settings-to-reduce-stringing
-categories: ["Guides"]
+categories: ["How-To"]
 tags: ["stringing", "slicer settings", "retraction", "troubleshooting"]
 cover:
   image: "/images/best-slicer-settings-to-reduce-stringing-cover.webp"

@@ -12,18 +12,18 @@
 
 [[redirects]]
   from = "/tags/gear/*"
-  to = "/categories/gear/"
+  to = "/categories/accessories/"
   status = 301
 
 # Stub section pages removed in favor of /categories/ term pages
 [[redirects]]
   from = "/gear/*"
-  to = "/categories/gear/"
+  to = "/categories/accessories/"
   status = 301
 
 [[redirects]]
   from = "/guides/*"
-  to = "/categories/guides/"
+  to = "/categories/how-to/"
   status = 301
 
 [[redirects]]
@@ -33,5 +33,26 @@
 
 [[redirects]]
   from = "/reviews/*"
-  to = "/categories/reviews/"
+  to = "/categories/printers/"
+  status = 301
+
+# Dec 2026: categories reorganized by topic. Old category pages point to their closest new topic.
+[[redirects]]
+  from = "/categories/guides/*"
+  to = "/categories/how-to/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/reviews/*"
+  to = "/categories/printers/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/gear/*"
+  to = "/categories/accessories/"
+  status = 301
+
+[[redirects]]
+  from = "/categories/blog/*"
+  to = "/posts/"
   status = 301

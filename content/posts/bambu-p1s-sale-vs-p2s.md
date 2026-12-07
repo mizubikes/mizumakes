@@ -5,7 +5,7 @@ lastmod: 2026-12-03
 draft: false
 description: "P1S AMS combo vs P1S AMS 2 Pro combo vs P2S combo at December 2026 prices. Why the first-gen AMS combo is a trap, and whether the P2S is worth the extra $140."
 tags: ["bambu lab", "p1s", "p2s", "ams 2 pro", "3d printer buying guide"]
-categories: ["Guides"]
+categories: ["Printers"]
 cover:
   image: "/images/p1s.webp"
   alt: "Bambu Lab P1S enclosed 3D printer with a four-spool AMS mounted on top"

@@ -3,7 +3,7 @@ title: "Prusa Core One vs Bambu Lab P2S for Functional Parts"
 date: 2026-11-27
 description: "Prusa Core One vs Bambu Lab P2S for functional parts: chamber temps, nozzles, flow, build volume and price, so you can pick by the numbers."
 slug: prusa-core-one-vs-bambu-lab-p2s
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["Prusa Core One", "Bambu P2S", "enclosed printers", "ABS and ASA"]
 cover:
   image: "/images/prusa-core-one-vs-bambu-lab-p2s-cover.webp"

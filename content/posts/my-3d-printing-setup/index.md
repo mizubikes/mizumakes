@@ -3,7 +3,7 @@ title: "My 3D Printing Setup: Printers, Nozzles, and Filament"
 date: 2026-01-15
 draft: false
 description: "The 3D printers, nozzle sizes, and filament I use for functional parts: a Bambu Lab P1S with AMS, a Flashforge Creator 5 Pro, and why I run a 0.6 mm nozzle."
-categories: ["Gear"]
+categories: ["Accessories"]
 tags: ["setup", "Bambu Lab", "Flashforge"]
 cover:
   image: /posts/my-3d-printing-setup/printer.jpg

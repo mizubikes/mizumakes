@@ -5,7 +5,7 @@ lastmod: 2026-11-15
 draft: false
 description: "Prusa CORE One+ INDX review roundup: what Tom's Hardware and TechRadar found on speed, purge waste, and problems, plus current prices and why it's on my list."
 tags: ["prusa", "core one", "indx", "toolchanger", "multi-material", "bondtech"]
-categories: ["Guides"]
+categories: ["Printers"]
 cover:
   image: "/images/prusa-indx-8-tool.jpg"
   alt: "Prusa CORE One+ fitted with the INDX toolchanger and its row of docked nozzles"

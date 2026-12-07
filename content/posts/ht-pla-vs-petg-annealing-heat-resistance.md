@@ -3,7 +3,7 @@ title: "HT-PLA vs PETG: Annealed Heat Resistance Compared"
 date: 2026-11-15
 description: "HT-PLA vs PETG for heat-resistant parts: HDT before and after annealing, shrinkage, stiffness vs toughness, settings, and when PETG or ASA wins."
 slug: ht-pla-vs-petg-annealing-heat-resistance
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["HT-PLA", "PETG", "annealing", "heat resistance"]
 cover:
   image: "/images/ht-pla-vs-petg-annealing-heat-resistance-cover.webp"

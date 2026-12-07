@@ -3,7 +3,7 @@ title: "3D Print Strength: Walls vs Infill vs Orientation"
 date: 2026-11-20
 description: "3D print strength comes from orientation, wall count, then infill. Learn wall counts, infill percentages, and layer-direction rules backed by real TDS numbers."
 slug: 3d-print-strength-walls-infill-orientation
-categories: ["Guides"]
+categories: ["Design"]
 tags: ["print strength", "infill", "wall count", "print orientation", "functional parts"]
 cover:
   image: "/images/Parts-printed-in-printer.png"

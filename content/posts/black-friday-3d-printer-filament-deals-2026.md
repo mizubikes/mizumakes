@@ -3,7 +3,7 @@ title: "Best Black Friday 3D Printer and Filament Deals 2026"
 date: 2026-11-14
 description: "The best Black Friday 2026 3D printer and filament deals live now, plus sales still coming, from Bambu Lab, Flashforge, Elegoo, Snapmaker, and Polymaker."
 slug: black-friday-3d-printer-filament-deals-2026
-categories: ["Guides"]
+categories: ["Sales"]
 tags: ["Black Friday", "deals", "3D printers", "filament", "Bambu Lab", "Flashforge"]
 cover:
   image: "/images/bambu-p1s-ams-cover.webp"

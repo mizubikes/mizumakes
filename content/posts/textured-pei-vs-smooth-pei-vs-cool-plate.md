@@ -3,7 +3,7 @@ title: "Textured PEI vs Smooth PEI vs Cool Plate: Which to Use"
 date: 2026-11-16
 description: "Textured PEI vs smooth PEI vs cool plate: which build plate suits PLA, PETG, TPU, ABS and nylon, with bed temps and glue rules from the makers."
 slug: textured-pei-vs-smooth-pei-vs-cool-plate
-categories: ["Guides"]
+categories: ["Accessories"]
 tags: ["build plates", "PEI", "bed adhesion", "Bambu Lab"]
 cover:
   image: "/images/textured-pei-vs-smooth-pei-vs-cool-plate-cover.webp"

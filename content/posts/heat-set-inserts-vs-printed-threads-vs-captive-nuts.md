@@ -3,7 +3,7 @@ title: "Heat Set Inserts vs Printed Threads vs Captive Nuts"
 date: 2026-11-22
 description: "Heat set inserts vs printed threads vs captive nuts: torque and pull-out data, M3 hole sizes, install temps, and which fastener fits each functional part."
 slug: heat-set-inserts-vs-printed-threads-vs-captive-nuts
-categories: ["Guides"]
+categories: ["Design"]
 tags: ["heat set inserts", "fasteners", "design for 3d printing", "functional parts"]
 cover:
   image: "/images/heat-set-inserts-vs-printed-threads-vs-captive-nuts-cover.webp"

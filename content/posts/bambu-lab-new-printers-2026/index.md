@@ -4,7 +4,7 @@ date: 2026-04-20
 lastmod: 2026-11-15
 draft: false
 description: "Every new Bambu Lab printer of 2026, including the H3C and X2D, with release dates for the whole lineup, current prices, and which one makes sense to buy."
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["bambu lab", "fdm printers", "multi-material", "dual extrusion", "buyer's guide"]
 cover:
   image: /posts/bambu-lab-new-printers-2026/x2d.png

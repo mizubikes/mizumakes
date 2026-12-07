@@ -3,7 +3,7 @@ title: "Best 3D Printer Enclosure for ABS and ASA: Tent vs Rigid"
 date: 2026-11-15
 description: "Best 3D printer enclosure for ABS and ASA: fabric tents vs insulated boxes vs enclosed printers, with chamber temps, fume control, and fire safety."
 slug: best-3d-printer-enclosure-abs-asa
-categories: ["Guides"]
+categories: ["Accessories"]
 tags: ["enclosure", "ABS", "ASA", "warping", "fume safety"]
 cover:
   image: "/images/best-3d-printer-enclosure-abs-asa-cover.webp"

@@ -3,7 +3,7 @@ title: "Best Budget 3D Printer Under $300 for Functional Parts"
 date: 2026-11-09
 description: "Best budget 3D printer under $300 for functional parts: A1 mini, Ender-3 V3 SE, Neptune 4 Pro and Centauri Carbon compared on bed temp, volume and frame."
 slug: best-budget-3d-printer-under-300
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["budget 3d printer", "fdm printers", "buyers guide", "functional parts"]
 cover:
   image: "/images/best-budget-3d-printer-under-300-cover.webp"

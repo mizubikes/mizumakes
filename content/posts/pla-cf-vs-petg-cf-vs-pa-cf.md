@@ -3,7 +3,7 @@ title: "PLA-CF vs PETG-CF vs PA-CF for Functional Parts"
 date: 2026-11-18
 description: "PLA-CF vs PETG-CF vs PA-CF compared on Bambu TDS numbers: heat resistance, Z-axis strength, moisture, settings, and which suits your part."
 slug: pla-cf-vs-petg-cf-vs-pa-cf
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["carbon fiber filament", "PAHT-CF", "nylon", "functional parts"]
 cover:
   image: "/images/Parts-printed-in-printer.png"

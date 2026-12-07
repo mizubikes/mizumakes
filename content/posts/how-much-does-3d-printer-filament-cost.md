@@ -3,7 +3,7 @@ title: "How Much Does 3D Printer Filament Cost? Per Kg and Per Gram"
 date: 2026-10-25
 lastmod: 2026-11-15
 description: "What PLA, PETG, and ASA filament cost per kg and per gram, what a printed part really costs, and when the expensive spool is worth it. Prices update daily."
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["filament", "PLA", "PETG", "ASA", "prices"]
 cover:
   image: /images/p1s.webp

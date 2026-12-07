@@ -4,7 +4,7 @@ date: 2026-11-06
 lastmod: 2026-11-28
 description: "Bambu Lab H3C price ($2,499) and specs, plus H3C vs Prusa INDX vs H2C on tool change speed, purge waste, and build volume for functional parts."
 slug: bambu-lab-h3c-toolchanger-specs-price
-categories: ["Blog"]
+categories: ["Printers"]
 tags: ["bambu lab", "toolchanger", "multi-material", "h3c"]
 cover:
   image: "/images/bambu-lab-h3c-cover.webp"

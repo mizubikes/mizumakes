@@ -3,7 +3,7 @@ title: "Hardened Steel Nozzle: Which Filaments Need One?"
 date: 2026-11-11
 description: "Hardened steel nozzle guide: which filaments are abrasive (CF, GF, glow, metal-fill), what it costs in heat transfer, and when to skip it."
 slug: hardened-steel-nozzle-abrasive-filaments
-categories: ["Guides"]
+categories: ["Accessories"]
 tags: ["nozzles", "abrasive filament", "carbon fiber", "hotend"]
 cover:
   image: "/images/hardened-steel-nozzle-abrasive-filaments-cover.webp"

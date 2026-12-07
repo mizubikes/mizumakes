@@ -4,7 +4,7 @@ date: 2026-08-19
 draft: false
 description: "The Prusa CORE One+ has an actively heated 55 °C chamber. What that unlocks for ASA and nylon, what the + version added, and the honest trade-offs."
 tags: ["prusa", "core one", "core one plus", "heated chamber", "corexy", "enclosed printer"]
-categories: ["Guides"]
+categories: ["Printers"]
 cover:
   image: "/images/prusa-core-one-plus.jpg"
   alt: "Front view of the enclosed Prusa CORE One+ CoreXY 3D printer with a printed part on the build plate"

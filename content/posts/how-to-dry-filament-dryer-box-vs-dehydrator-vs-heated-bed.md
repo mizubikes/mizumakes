@@ -3,7 +3,7 @@ title: "How to Dry Filament: Dryer Box vs Dehydrator vs Heated Bed"
 date: 2026-11-02
 description: "Compare filament dryer boxes, food dehydrators, and printer heated beds on temperature ceiling, accuracy, and cost, with drying temps and times by material."
 slug: how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["filament drying", "filament dryer", "PETG", "nylon", "print quality"]
 cover:
   image: "/images/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed-cover.webp"

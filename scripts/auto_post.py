@@ -33,7 +33,7 @@ PR_BODY_FILE = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "pr_body.md"
 MODEL = "claude-sonnet-5-5"
 # Swap in a MizuMakes-specific tracking ID if you create one in Amazon Associates
 AMAZON_TAG = "mizubikes-web-20"
-CATEGORIES = ["Blog", "Projects", "Reviews", "Guides", "Gear"]
+CATEGORIES = ["Printers", "Materials", "How-To", "Design", "Accessories", "Sales", "Projects"]
 COVER_MAX_BYTES = 150 * 1024
 PACIFIC = ZoneInfo("America/Los_Angeles")
 VISION_MODEL = "claude-haiku-5-5"
@@ -159,8 +159,8 @@ Research with web search first, then respond with ONLY a JSON object (no code fe
 "title": post title, 40-60 characters, primary keyword near the front, no clickbait, no prices (they go stale)
 "slug": lowercase-hyphenated slug
 "description": meta description, 120-155 characters, includes the primary keyword and says what the reader will learn
-"category": exactly one of {CATEGORIES} (Guides = how-tos and buyer's guides, Reviews = single-product evaluations, Gear = tools and accessories, Projects = builds, Blog = news and opinion)
-"tags": 2-5 short tags; never use a category name (Blog, Projects, Reviews, Guides, Gear) as a tag
+"category": exactly one of {CATEGORIES} (Printers = printer comparisons, reviews, buying advice and launch news; Materials = filament and material comparisons, drying, cost; How-To = troubleshooting, slicer settings, workflows and fixes; Design = designing printed parts: strength, orientation, fasteners, tolerances; Accessories = build plates, nozzles, enclosures, AMS units, dryers, tools; Sales = time-limited sale and price roundups; Projects = builds)
+"tags": 2-5 short tags; never use a category name (Printers, Materials, How-To, Design, Accessories, Sales, Projects) as a tag
 "image_query": 2-4 word stock-photo search naming a physical object or machine, e.g. "3d printer", "3d printing", "3d printer nozzle", "3d printed parts". It must contain "3d print" or "printer". For filament or material topics use "3d printer" or "3d printing", never "filament spool" (it returns yarn photos). No brand names, no material abbreviations alone (never just "PETG" or "PLA"), no people, no abstract words.
 "image_alt": descriptive alt text for a generic photo of that object
 "body": the full article body in Markdown, without front matter or an H1
@@ -211,7 +211,7 @@ def generate_post(seed: str | None, posts: list[dict]) -> dict:
         cut = data["description"][:157].rsplit(" ", 1)[0].rstrip(",;:")
         data["description"] = cut + "..."
     if data["category"] not in CATEGORIES:
-        data["category"] = "Guides"
+        data["category"] = "How-To"
     # A term used as both a category and a tag breaks the PaperMod nav build
     cats_lower = {c.lower() for c in CATEGORIES}
     data["tags"] = [t for t in data["tags"] if t.lower() not in cats_lower]

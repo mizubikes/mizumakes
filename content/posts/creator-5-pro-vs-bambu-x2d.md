@@ -4,7 +4,7 @@ date: 2026-11-15
 lastmod: 2026-12-03
 description: "Flashforge Creator 5 Pro vs Bambu X2D: four toolheads with almost no purge vs two nozzles with an AMS. Price, chamber, nozzles, TPU and which to buy for functional parts."
 slug: creator-5-pro-vs-bambu-x2d
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["flashforge creator 5 pro", "bambu lab x2d", "toolchanger", "multi-material"]
 cover:
   image: "/images/creator-5-pro-vs-bambu-x2d-cover.webp"

@@ -3,7 +3,7 @@ title: "Best PETG Filament Brands for Functional Parts (TDS Compared)"
 date: 2026-10-29
 description: "Prusament, Bambu Lab, Polymaker, Overture, Elegoo and eSUN PETG compared on data-sheet heat, strength, Z-axis numbers, tolerance and US price."
 slug: best-petg-filament-brands-functional-parts
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["petg", "filament", "functional parts", "material selection"]
 cover:
   image: "/images/best-petg-filament-brands-functional-parts-cover.webp"

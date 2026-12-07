@@ -3,7 +3,7 @@ title: "How Bad Bed Adhesion Ruins Prints, and How to Fix It"
 date: 2026-11-26
 description: "One part letting go of the plate can turn a print into spaghetti. Why small parts lose adhesion, and how glue, plate cleaning, and clean hands fix it."
 slug: bed-adhesion-failure-glue-cleaning-skin-oils
-categories: ["Guides"]
+categories: ["How-To"]
 tags: ["bed adhesion", "build plate", "textured PEI", "troubleshooting", "print-in-place"]
 cover:
   image: "/images/bed-adhesion-failure-flexi-dog-cover.webp"

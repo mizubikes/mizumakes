@@ -8,7 +8,10 @@
 {{- $projects = where $projects ".Params.categories" "intersect" (slice "Projects" "3D Printed Projects") | first 3 }}
 
 {{- $guides := where .Site.RegularPages "Type" "posts" }}
-{{- $guides = where $guides ".Params.categories" "intersect" (slice "Guides" "Filament") | first 3 }}
+{{- $guides = where $guides ".Params.categories" "intersect" (slice "How-To" "Design") | first 3 }}
+
+{{- $materials := where .Site.RegularPages "Type" "posts" }}
+{{- $materials = where $materials ".Params.categories" "intersect" (slice "Materials") | first 3 }}
 
 {{- if $featured }}
 <div class="mb-hero">
@@ -40,6 +43,8 @@
 </div>
 {{- end }}
 
+{{- partial "topic-chips.html" . }}
+
 {{- partial "deals/home-strip.html" . }}
 
 {{- partial "filament/home-strip.html" . }}
@@ -69,11 +74,33 @@
 {{- if $guides }}
 <div class="mb-section">
   <div class="mb-section-header">
-    <span class="mb-section-title">Guides &amp; Filament</span>
-    <a href="/categories/guides/" class="mb-section-more">View all &rarr;</a>
+    <span class="mb-section-title">How-To &amp; Design</span>
+    <a href="/categories/how-to/" class="mb-section-more">View all &rarr;</a>
   </div>
   <div class="mb-card-grid">
     {{- range $guides }}
+    <a href="{{ .RelPermalink }}" class="mb-card">
+      {{- if .Params.cover.image }}
+      <img src="{{ .Params.cover.image }}" alt="{{ .Params.cover.alt | default .Title }}" loading="lazy">
+      {{- end }}
+      <div class="mb-cat">{{- with .Params.tags }}{{ range first 1 . }}{{ . | upper }}{{ end }}{{- end }}</div>
+      <div class="mb-card-title">{{ .Title | safeHTML }}</div>
+      <div class="mb-card-excerpt">{{ with .Description }}{{ . | plainify | truncate 110 }}{{ else }}{{ .Summary | plainify | htmlUnescape | truncate 110 }}{{ end }}</div>
+      <div class="mb-card-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
+
+{{- if $materials }}
+<div class="mb-section">
+  <div class="mb-section-header">
+    <span class="mb-section-title">Materials</span>
+    <a href="/categories/materials/" class="mb-section-more">View all &rarr;</a>
+  </div>
+  <div class="mb-card-grid">
+    {{- range $materials }}
     <a href="{{ .RelPermalink }}" class="mb-card">
       {{- if .Params.cover.image }}
       <img src="{{ .Params.cover.image }}" alt="{{ .Params.cover.alt | default .Title }}" loading="lazy">

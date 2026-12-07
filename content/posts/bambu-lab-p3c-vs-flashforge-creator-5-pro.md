@@ -3,7 +3,7 @@ title: "Bambu Lab P3C vs Flashforge Creator 5 Pro Compared"
 date: 2026-12-06
 description: "Bambu Lab P3C vs Flashforge Creator 5 Pro for functional parts: chamber heat, nozzle limits, tool count, filament loading, and which toolchanger fits."
 slug: bambu-lab-p3c-vs-flashforge-creator-5-pro
-categories: ["Guides"]
+categories: ["Printers"]
 tags: ["toolchanger", "bambu lab p3c", "creator 5 pro", "multi-material"]
 cover:
   image: "/images/bambu-lab-p3c-vs-flashforge-creator-5-pro-cover.webp"

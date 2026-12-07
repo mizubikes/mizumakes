@@ -3,7 +3,7 @@ title: "TPU Printing Guide: Settings, Direct Drive, Brands"
 date: 2026-11-13
 description: "TPU printing guide with real settings: direct drive vs Bowden, retraction, speed, drying, and TDS-compared brands for functional parts."
 slug: tpu-printing-guide-settings-direct-drive-brands
-categories: ["Guides"]
+categories: ["Materials"]
 tags: ["tpu", "flexible filament", "direct drive", "print settings"]
 cover:
   image: "/images/tpu-printing-guide-settings-direct-drive-brands-cover.webp"

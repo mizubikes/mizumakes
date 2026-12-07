@@ -4,7 +4,7 @@ date: 2026-11-06
 lastmod: 2026-11-28
 description: "Bambu Lab AMS vs AMS 2 Pro vs AMS HT compared on drying limits, spool count, filament support, and cost per slot, so you can pick the right setup."
 slug: bambu-lab-ams-vs-ams-2-pro-vs-ams-ht
-categories: ["Guides"]
+categories: ["Accessories"]
 tags: ["bambu lab", "ams", "multi-material", "filament drying"]
 cover:
   image: "/images/bambu-p1s-ams-cover.webp"

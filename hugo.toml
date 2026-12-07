@@ -74,37 +74,42 @@ enableRobotsTXT = true
   url = "/3d-printer-deals/"
   weight = -1
 [[menu.main]]
-  identifier = "blog"
-  name = "Blog"
-  url = "/posts/"
-  weight = 1
+  identifier = "printers"
+  name = "Printers"
+  url = "/categories/printers/"
+  weight = 2
+[[menu.main]]
+  identifier = "materials"
+  name = "Materials"
+  url = "/categories/materials/"
+  weight = 4
+[[menu.main]]
+  identifier = "how-to"
+  name = "How-To"
+  url = "/categories/how-to/"
+  weight = 6
+[[menu.main]]
+  identifier = "design"
+  name = "Design"
+  url = "/categories/design/"
+  weight = 8
+[[menu.main]]
+  identifier = "accessories"
+  name = "Accessories"
+  url = "/categories/accessories/"
+  weight = 10
 [[menu.main]]
   identifier = "projects"
   name = "Projects"
   url = "/categories/projects/"
-  weight = 2
-[[menu.main]]
-  identifier = "reviews"
-  name = "Reviews"
-  url = "/categories/reviews/"
-  weight = 3
-[[menu.main]]
-  identifier = "guides"
-  name = "Guides"
-  url = "/categories/guides/"
-  weight = 4
-[[menu.main]]
-  identifier = "gear"
-  name = "Gear"
-  url = "/categories/gear/"
-  weight = 5
+  weight = 11
 [[menu.main]]
   identifier = "filament-prices"
   name = "Prices"
   url = "/filament-prices/"
-  weight = 6
+  weight = 12
 [[menu.main]]
   identifier = "about"
   name = "About"
   url = "/about/"
-  weight = 7
+  weight = 13
