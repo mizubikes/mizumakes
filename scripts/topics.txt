@@ -3,12 +3,24 @@
 # Broad "best X" roundups (best printer under $300, best PETG) rank on page 3-5, so keep them out of the queue.
 # Dec 6, 2026: Search Console shows printer-vs-printer comparisons near page 1 (Creator 5 Pro vs X2D/H2D/P1S, P1S AMS combos, H3C vs INDX).
 # The Bambu P3C launched Nov 24, 2026, so its comparisons go first.
+# Dec 6, 2026 (web research): the most-searched 3D printing questions are cost, how it works, print time, safety, what to make,
+# and the classic failures (bed adhesion, stringing, warping, layer shifts, clogs, layer adhesion). Question topics alternate with comparisons.
 Bambu Lab P3C vs H3C: what you give up for half the price
+How to fix warping on ABS and ASA prints
 Flashforge Creator 5 Pro vs Bambu Lab H2D for functional parts
+How to design 3D printed parts that fit: tolerances and clearances for press fits, slip fits, and holes
 Bambu Lab H3C vs Prusa CORE One INDX: Swaptek vs INDX toolchangers
+How long does it take to 3D print? Real print times by part size and settings
 Bambu Lab P3C vs P2S Combo: is the toolchanger worth the extra cost
+Are 3D printer fumes safe? VOCs and particles by filament, and how to ventilate
 Flashforge Creator 5 vs Creator 5 Pro: which one to buy
+How to clear a clogged 3D printer nozzle: cold pull and prevention
 Flashforge Creator 5 Pro vs Bambu Lab P1S: toolchanger vs AMS
+How much does a 3D printer cost in 2026: price tiers and what you get
+Layer shifting on a 3D printer: causes and fixes
+Bambu Lab A2L vs A1: is the bigger bed worth it
+Poor layer adhesion: why 3D prints split along layers and how to fix it
+Useful things to 3D print for the home and workshop: functional parts that last
 PETG vs ABS for functional parts
 Nozzle and bed temperature chart by filament
 Bambu Lab H2S vs H2D: is the second nozzle worth it
