@@ -65,7 +65,7 @@ If you're shopping for one, here's the [Flashforge Creator 5 Pro](https://www.am
 
 ## Sources
 
-- [Flashforge Creator 5 Pro (official)](https://www.flashforge.com/products/flashforge-creator-5-pro)
+- [Flashforge Creator 5 Pro (official)](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro)
 - [Notebookcheck: Creator 5 Pro tested](https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html)
 - [Fauxhammer: Creator 5 Pro review](https://www.fauxhammer.com/?p=36757)
 - [Bambu Lab Black Friday sale](https://us.store.bambulab.com/pages/black-friday-sale)

@@ -5,11 +5,15 @@ ShowReadingTime: false
 ShowShareButtons: false
 ---
 
-MizuMakes is supported by its readers. Some links on this site are Amazon affiliate links. If you click one and buy something, I may earn a commission. You don't pay anything extra.
+MizuMakes is supported by its readers. Some links on this site are affiliate links, through Amazon and through brands' own affiliate programs. If you click one and buy something, I may earn a commission. You don't pay anything extra.
 
 ## Amazon
 
 As an Amazon Associate I earn from qualifying purchases.
+
+## Brand affiliate programs
+
+Some links to manufacturer stores are affiliate links run through impact.com. Right now that covers **Flashforge** (flashforge.com). I own and use a Flashforge Creator 5 Pro. Being in the program doesn't change how I compare it against other printers.
 
 ## How products are chosen
 

@@ -157,6 +157,7 @@ stores:
     name: Flashforge
     brand: Flashforge
     base: https://www.flashforge.com
+    affiliate: "https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u={url_encoded}"   # Impact, Mizubikes 7560185, property mizumakes.com
   - id: snapmaker
     name: Snapmaker
     brand: Snapmaker

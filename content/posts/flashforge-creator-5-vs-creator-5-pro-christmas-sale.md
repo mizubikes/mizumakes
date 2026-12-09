@@ -22,7 +22,7 @@ saleEndedLinkText: "See current 3D printer deals"
 
 *MizuMakes may earn a commission from links in this post.*
 
-Flashforge's Christmas sale beat its own Black Friday price. The [Creator 5 Pro](https://www.flashforge.com/products/flashforge-creator-5-pro) is **$649**, down from $949 and $100 below the $749 it sold for in November. The open-frame [Creator 5](https://www.flashforge.com/products/flashforge-creator-5) is **$499**, down from $799. Both prices run until December 25.
+Flashforge's Christmas sale beat its own Black Friday price. The [Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro) is **$649**, down from $949 and $100 below the $749 it sold for in November. The open-frame [Creator 5](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5) is **$499**, down from $799. Both prices run until December 25.
 
 I run a Creator 5 Pro, and $649 is the lowest I've seen it on Flashforge's own store. Here's whether you need the Pro or whether the $499 Creator 5 is enough.
 

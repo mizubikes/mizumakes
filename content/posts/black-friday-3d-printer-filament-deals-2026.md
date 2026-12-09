@@ -121,7 +121,7 @@ I'll update this post as flash deals and new sales go live.
 
 - [Bambu Lab Black Friday sale (US store)](https://us.store.bambulab.com/pages/black-friday-sale)
 - [New3DPrinters: Bambu Lab Black Friday 2026 US prices](https://new3dprinters.com/bambu-lab-black-friday-2026-us-prices)
-- [Flashforge Black Friday sale 2026](https://www.flashforge.com/pages/black-friday-sale-2026)
+- [Flashforge Black Friday sale 2026](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fpages%2Fblack-friday-sale-2026)
 - [Elegoo Black Friday 2026](https://us.elegoo.com/pages/elegoo-black-friday)
 - [Polymaker Black Friday sale 2026](https://shop.polymaker.com/pages/bfcm-sale-2026)
 - [Snapmaker Black Friday shopping guide](https://www.snapmaker.com/blog/3d-printer-shopping-guide-black-friday/)

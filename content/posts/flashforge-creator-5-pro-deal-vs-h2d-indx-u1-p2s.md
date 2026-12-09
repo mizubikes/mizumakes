@@ -83,7 +83,7 @@ At $749 the Creator 5 Pro is a good price, though still $100 more than the $649 
 
 ## Sources
 
-- [Flashforge Creator 5 Pro (official)](https://www.flashforge.com/products/flashforge-creator-5-pro)
+- [Flashforge Creator 5 Pro (official)](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro)
 - [Notebookcheck: Creator 5 Pro tested](https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html)
 - [How-To Geek: Creator 5 Pro review](https://www.howtogeek.com/flashforge-creator-5-pro-review/)
 - [Makers101: Black Friday 3D printer deals](https://makers101.com/best-black-friday-3d-printer-deals/)

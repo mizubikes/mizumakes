@@ -16,6 +16,7 @@
   function network(host) {
     if (/(^|\.)amazon\.[a-z.]+$/.test(host) || host === 'amzn.to') return 'amazon';
     if (/avantlink\./.test(host)) return 'avantlink';
+    if (/\.sjv\.io$/.test(host)) return 'impact';
     return '';
   }
 

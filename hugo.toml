@@ -54,7 +54,7 @@ enableRobotsTXT = true
     responsiveImages = false
 
 [params.footer]
-  text = "As an Amazon Associate I earn from qualifying purchases. · [Affiliate disclosure](/disclosure/) · [Privacy](/privacy/)"
+  text = "As an Amazon Associate I earn from qualifying purchases. Some store links, like Flashforge, are affiliate links too. · [Affiliate disclosure](/disclosure/) · [Privacy](/privacy/)"
 
 [params.analytics.google]
   SiteVerificationTag = "MwppcuM3ccw91qgRVYOLtLNzwgxWx_efJt33bIDraOQ"

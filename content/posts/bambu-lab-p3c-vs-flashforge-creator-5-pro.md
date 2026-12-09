@@ -93,6 +93,6 @@ And if you don't run many colors or materials at all, a toolchanger may be the w
 - [Bambu Lab: P3C technical specifications](https://bambulab.com/en-us/p3c/specs)
 - [Bambu Lab blog: P3C launch and H3C comparison](https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/)
 - [CNC Kitchen: Bambu Lab P3C review](https://www.cnckitchen.com/blog/bambu-lab-p3c-review)
-- [Flashforge: Creator 5 Pro product page](https://www.flashforge.com/products/flashforge-creator-5-pro)
+- [Flashforge: Creator 5 Pro product page](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro)
 - [Notebookcheck: Creator 5 Pro tested](https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html)
 - [Anton Mansson: P3C price, specs, and catches](https://www.antonmansson.com/3d-printing-blog/bambu-lab-h3c-p3c-x2d-pro-s1-scanner)

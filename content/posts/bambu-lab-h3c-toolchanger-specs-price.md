@@ -101,4 +101,4 @@ Skip it if you print one or two materials most of the time. Bambu's [H2D, H2S, a
 - [CNCKitchen: Bambu Lab H3C review](https://www.cnckitchen.com/blog/bambu-lab-h3c-review)
 - [3D Printing: H3C launch, prices and bundles](https://3dprinting.com/news/bambu-lab-launches-h3c-nine-tool-changer-3d-printer-priced-from-2499/)
 - [Prusa: CORE One+ INDX configurations and prices](https://www.prusa3d.com/p/bondtech-indx/)
-- [Flashforge: Creator 5 Pro specifications](https://www.flashforge.com/products/flashforge-creator-5-pro)
+- [Flashforge: Creator 5 Pro specifications](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro)

@@ -137,5 +137,5 @@ If you're still shopping, here's the [Flashforge Creator 5 Pro](https://www.amaz
 - [Anton Månsson: Creator 5 and 5 Pro tested](https://www.antonmansson.com/3d-printing-blog/flashforge-creator-5-breakdown)
 - [3DWithUs: Creator 5 hands-on, multi-color test prints](https://3dwithus.com/flashforge-creator-5-hands-on-review-4-toolhead-3d-printer)
 - [Notebookcheck: Creator 5 Pro tested](https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html)
-- [Flashforge: Creator 5 Pro (official)](https://www.flashforge.com/products/flashforge-creator-5-pro)
+- [Flashforge: Creator 5 Pro (official)](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro)
 - [Flashforge: Orca-Flashforge multi-color workflow](https://www.flashforge.com/a/docs/ad5x/print-via-orca-flashforge)
