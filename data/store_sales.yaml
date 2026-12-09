@@ -1,0 +1,13 @@
+# Store-wide sales shown at the top of the deals pages.
+# Each entry hides itself after `ends` (the site rebuilds daily with the deals workflow).
+# `url` should be an affiliate link when we have one; set `sponsored: true` for those.
+sales:
+  - store: Flashforge
+    title: Christmas Sale
+    starts: 2026-12-02T19:02:00-08:00
+    ends: 2026-12-25T23:00:00-08:00
+    note: Store-wide on flashforge.com, including the Creator 5 and Creator 5 Pro.
+    url: https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592
+    sponsored: true
+    post: /posts/flashforge-creator-5-vs-creator-5-pro-christmas-sale/
+    post_text: Creator 5 vs 5 Pro

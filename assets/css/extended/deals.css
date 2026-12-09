@@ -452,3 +452,17 @@ body:has(article.dp) .main { max-width: calc(var(--main-width) + var(--gap) * 2)
   .dp-home .dp-card-img { aspect-ratio: 4 / 3; }
   .dp-home .dp-card-img img { object-fit: contain; padding: 8px; box-sizing: border-box; }
 }
+
+/* Store-wide sales strip (data/store_sales.yaml) */
+.dp-sales { margin: 0 0 22px; }
+.post-content .dp-sales-title, .dp-sales-title { font-size: 15px; font-weight: 600; margin: 0 0 8px; color: var(--secondary); text-transform: uppercase; letter-spacing: .04em; }
+.dp-sales-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.dp-sale { border: 1px solid var(--border); border-left: 4px solid #c0392b; border-radius: 10px; padding: 12px 14px; background: var(--entry); }
+.dp-sale-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.dp-sale-store { font-weight: 700; }
+.dp-sale-name { font-weight: 600; }
+.dp-sale-ends { font-size: 13px; color: var(--secondary); margin-left: auto; }
+.post-content .dp-sale-note, .dp-sale-note { font-size: 14px; margin: 6px 0 10px; color: var(--content); }
+.dp-sale-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.post-content a.dp-sale-btn, .dp-sale-btn { display: inline-block; padding: 6px 14px; border-radius: 8px; background: var(--primary); color: var(--theme); font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: none; }
+.post-content a.dp-sale-post, .dp-sale-post { font-size: 14px; }

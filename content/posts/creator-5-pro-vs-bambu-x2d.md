@@ -99,7 +99,7 @@ For context on where Bambu's range is heading, see the [2026 Bambu printer lineu
 ## Sources
 
 - [Flashforge Creator 5 Pro product page](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro)
-- [Flashforge Black Friday 2026 sale](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fpages%2Fblack-friday-sale-2026)
+- [Flashforge Christmas Sale (through Dec 25, 2026)](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592)
 - [Bambu Lab US store: X2D](https://us.store.bambulab.com/products/x2d)
 - [Tom's Hardware: Bambu Lab X2D review](https://www.tomshardware.com/3d-printing/bambu-lab-x2d-review)
 - [CNC Kitchen: Bambu Lab X2D review](https://www.cnckitchen.com/blog/bambu-lab-x2d-review-affordable-dual-nozzle-printing-with-a-catch)

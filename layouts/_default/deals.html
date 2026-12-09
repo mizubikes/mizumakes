@@ -36,6 +36,8 @@
 
   <div class="post-content">
 
+    {{ partial "deals/store-sales.html" . }}
+
     <div class="dp-search">
       <input type="search" id="dp-q" autocomplete="off" spellcheck="false"
              placeholder="Search {{ with $d.total_found }}all {{ lang.FormatNumber 0 . }} deals{{ else }}deals{{ end }}: try &ldquo;P2S&rdquo; or &ldquo;PETG&rdquo;"

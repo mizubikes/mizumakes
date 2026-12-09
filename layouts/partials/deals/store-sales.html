@@ -1,0 +1,28 @@
+{{- /* Store-wide sales strip (data/store_sales.yaml). Shows only sales running at build time. */ -}}
+{{- $live := slice -}}
+{{- range (site.Data.store_sales.sales | default slice) -}}
+  {{- $start := time.AsTime (.starts | default "2000-01-01T00:00:00Z") -}}
+  {{- $end := time.AsTime .ends -}}
+  {{- if and (now.After $start) (now.Before $end) }}{{ $live = $live | append . }}{{ end -}}
+{{- end -}}
+{{- with $live }}
+<section class="dp-sales" aria-label="Store-wide sales">
+  <h2 class="dp-sales-title">Store-wide sales</h2>
+  <div class="dp-sales-row">
+  {{- range . }}
+    <div class="dp-sale">
+      <div class="dp-sale-head">
+        <span class="dp-sale-store">{{ .store }}</span>
+        <span class="dp-sale-name">{{ .title }}</span>
+        <span class="dp-sale-ends">through {{ time.Format "Jan 2" (time.AsTime .ends) }}</span>
+      </div>
+      {{- with .note }}<p class="dp-sale-note">{{ . }}</p>{{ end }}
+      <div class="dp-sale-links">
+        <a class="dp-sale-btn" href="{{ .url }}" target="_blank" rel="{{ if .sponsored }}sponsored {{ end }}nofollow noopener">Shop the sale</a>
+        {{- if .post }}<a class="dp-sale-post" href="{{ .post }}">{{ .post_text | default "Our take" }} &rarr;</a>{{ end }}
+      </div>
+    </div>
+  {{- end }}
+  </div>
+</section>
+{{- end }}

@@ -37,7 +37,7 @@
   {{- if .Content }}
   {{- /* MizuMakes: affiliate notice on posts that contain affiliate links */ -}}
   {{- $raw := .RawContent -}}
-  {{- if or (strings.Contains $raw "sjv.io/") (strings.Contains $raw "amazon.com/dp/") (strings.Contains $raw "amzn.to/") }}
+  {{- if and (not (strings.Contains $raw "may earn a commission")) (or (strings.Contains $raw "sjv.io/") (strings.Contains $raw "amazon.com/dp/") (strings.Contains $raw "amzn.to/")) }}
   <p class="mm-aff-note">This post contains affiliate links. If you buy through one, I may earn a commission at no extra cost to you. <a href="/disclosure/">Disclosure</a></p>
   {{- end }}
   <div class="post-content">
