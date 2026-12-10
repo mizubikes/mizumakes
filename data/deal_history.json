@@ -1584,11 +1584,24 @@
    "variant": "Black (70100) / Filament with spool / 0.5 kg",
    "was": 49.99
   },
-  "last": "2026-12-05",
+  "last": "2026-12-09",
   "low": 29.99
  },
  "bambu-lab:pc-filament": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Bambu Lab",
+   "category": "filament",
+   "pct": 0.4,
+   "price": 23.99,
+   "sponsored": false,
+   "store": "bambu-lab",
+   "store_name": "Bambu Lab",
+   "title": "PC",
+   "url": "https://us.store.bambulab.com/products/pc-filament",
+   "variant": "Transparent (60103) / Filament with spool / 1kg",
+   "was": 39.99
+  },
   "last": "2026-12-09",
   "low": 23.99
  },
@@ -1760,7 +1773,7 @@
    "store_name": "Bambu Lab",
    "title": "TPU 85A / TPU 90A",
    "url": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
-   "variant": "TPU 90A / Quicksilver(51106) / 1 kg",
+   "variant": "TPU 90A / White (51105) / 1 kg",
    "was": 41.99
   },
   "last": "2026-12-09",
@@ -1871,6 +1884,11 @@
   },
   "last": "2026-12-09",
   "low": 59.97
+ },
+ "biqu:10417897963618": {
+  "first": "2026-12-09",
+  "last": "2026-12-09",
+  "low": 21.99
  },
  "biqu:2206068244578": {
   "first": "2026-11-16",
@@ -3332,7 +3350,7 @@
  "elegoo:7747432382567": {
   "first": "2026-11-16",
   "last": "2026-12-09",
-  "low": 2746.0,
+  "low": 2744.0,
   "seed": true
  },
  "elegoo:7747432415335": {
@@ -6319,7 +6337,7 @@
  },
  "snapmaker:7531879596219": {
   "first": "2026-12-02",
-  "last": "2026-12-02",
+  "last": "2026-12-09",
   "low": 13.99
  },
  "snapmaker:7532830458043": {
@@ -6333,15 +6351,15 @@
   "info": {
    "brand": "Snapmaker",
    "category": "printers",
-   "pct": 0.416,
-   "price": 2946.0,
+   "pct": 0.434,
+   "price": 2546.0,
    "sponsored": false,
    "store": "snapmaker",
    "store_name": "Snapmaker",
    "title": "Artisan 3-in-1 3D Printer",
-   "url": "https://us.snapmaker.com/products/snapmaker-artisan-3-in-1-3d-printer?variant=47177061367995",
-   "variant": "Artisan Premium / 3-in-1 3D Printer and Rotary Module and Air Purifier and 1064nm Infrared Laser Module",
-   "was": 5046.0
+   "url": "https://us.snapmaker.com/products/snapmaker-artisan-3-in-1-3d-printer?variant=47177061400763",
+   "variant": "Artisan / 3-in-1 3D Printer and Rotary Module and Air Purifier and 1064nm Infrared Laser Module",
+   "was": 4496.0
   },
   "last": "2026-12-09",
   "low": 2198.0,
@@ -6349,7 +6367,7 @@
  },
  "snapmaker:7601336090811": {
   "first": "2026-12-02",
-  "last": "2026-12-02",
+  "last": "2026-12-09",
   "low": 13.99
  },
  "snapmaker:7601470865595": {
@@ -6359,7 +6377,7 @@
  },
  "snapmaker:7667630932155": {
   "first": "2026-11-16",
-  "last": "2026-11-22",
+  "last": "2026-12-09",
   "low": 259.0,
   "seed": true
  },
@@ -6380,17 +6398,17 @@
    "store": "snapmaker",
    "store_name": "Snapmaker",
    "title": "40W Laser Module with Air Assist",
-   "url": "https://us.snapmaker.com/products/snapmaker-20w-and-40w-laser-module-with-air-assist?variant=45012443037883",
-   "variant": "Snapmaker Ray / 40W Laser Module",
+   "url": "https://us.snapmaker.com/products/snapmaker-20w-and-40w-laser-module-with-air-assist?variant=45012442874043",
+   "variant": "Snapmaker 2.0 / 40W Laser Module",
    "was": 999.0
   },
-  "last": "2026-12-06",
+  "last": "2026-12-09",
   "low": 429.0,
   "seed": true
  },
  "snapmaker:7916179685563": {
   "first": "2026-11-16",
-  "last": "2026-12-04",
+  "last": "2026-12-09",
   "low": 159.0,
   "seed": true
  },
@@ -6531,14 +6549,14 @@
   "info": {
    "brand": "Sovol",
    "category": "printers",
-   "pct": 0.192,
-   "price": 1049.0,
+   "pct": 0.231,
+   "price": 999.0,
    "sponsored": false,
    "store": "sovol",
    "store_name": "Sovol",
    "title": "SV08 Max 3D Printer",
-   "url": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484261173",
-   "variant": "US / SV08 Max",
+   "url": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484392245",
+   "variant": "CA / SV08 Max",
    "was": 1299.0
   },
   "last": "2026-12-09",
