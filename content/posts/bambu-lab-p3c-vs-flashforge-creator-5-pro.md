@@ -82,7 +82,7 @@ That's the crux. If price per tool is your priority, the Creator 5 Pro (and the 
 
 ## So which one should you buy?
 
-Buy the [Flashforge Creator 5 Pro](https://www.amazon.com/s?k=Flashforge+Creator+5+Pro&tag=mizubikes-web-20) if you need an enclosed, heated-chamber machine for ABS, ASA, or nylon parts, or if four tools cover your work. It's cheaper, lighter, and has the hotter nozzle and bed. My [Creator 5 Pro multicolor guide](/posts/creator-5-pro-multicolor-printing-guide/) covers setup, and [why I chose it over the H2D](/posts/why-i-chose-flashforge-creator-5-pro/) explains the reasoning behind one purchase.
+Buy the [Flashforge Creator 5 Pro](https://www.amazon.com/s?k=Flashforge+Creator+5+Pro&tag=mizubikes-web-20) if you need an enclosed, heated-chamber machine for ABS, ASA, or nylon parts, or if four tools cover your work. It's cheaper, lighter, and has the hotter nozzle and bed. My [Creator 5 Pro multicolor guide](/posts/creator-5-pro-multicolor-printing-guide/) covers setup, and [why I chose it over the H2D](/posts/why-i-chose-flashforge-creator-5-pro/) explains the reasoning behind one purchase. If you're also weighing Bambu's dual-nozzle option, see [Flashforge Creator 5 Pro vs Bambu X2D](/posts/creator-5-pro-vs-bambu-x2d/).
 
 Buy the [Bambu Lab P3C](https://www.amazon.com/s?k=Bambu+Lab+P3C&tag=mizubikes-web-20) if your functional parts are mostly PLA, PETG, PCTG, and TPU, and you want five to seven tools, mixed nozzle sizes, and faster swaps. Accept the manual loading and the unheated chamber going in. If you need both a chamber and many tools, the real answer is the [Bambu H3C](/posts/bambu-lab-h3c-toolchanger-specs-price/), which heats to 65 °C but costs $2,499.
 

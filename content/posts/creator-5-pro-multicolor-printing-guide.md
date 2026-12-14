@@ -28,6 +28,8 @@ The Creator 5 Pro has four independent toolheads, each with its own filament alr
 
 The waste difference is the headline. On his four-color test model, the Creator 5 Pro used 100.6 g of filament on the prime tower in total. Bambu Studio estimated 656.6 g for the same model on an AMS printer, 581 g of it purge. Flashforge's "zero purge waste" marketing goes too far, though. Notebookcheck measured [36 g of waste on a 16 g four-color Benchy](https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html) at factory settings, because every print still primes each tool. Expect low waste, not none.
 
+If you're still deciding between this approach and Bambu's dual-nozzle-plus-AMS setup, I compared the two head to head in [Flashforge Creator 5 Pro vs Bambu X2D](/posts/creator-5-pro-vs-bambu-x2d/).
+
 ## Step 1: Run the toolhead offset calibration first
 
 Four toolheads only line up if the printer knows exactly where each nozzle sits relative to the others. The Creator 5 Pro measures this automatically. It prints alignment patterns, measures the XY offset of each head, and checks Z with a short test line from each. Reviewers put the toolhead routine at about 15–20 minutes, longer if you run full calibration with bed leveling and vibration compensation.

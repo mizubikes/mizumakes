@@ -49,6 +49,8 @@ But I don't. Most of what I print, like brackets, fixtures, mounts, and bike par
 
 I also looked at the Prusa CORE One+ with INDX, which is the most refined toolchanger out there. At $1,699 for the 4-tool kit or $1,999 assembled, it costs about twice as much and gives up build volume.
 
+Bambu's cheaper X2D is the other obvious alternative. I compared it separately in [Flashforge Creator 5 Pro vs Bambu X2D](/posts/creator-5-pro-vs-bambu-x2d/).
+
 So the trade I made is clear. I gave up the H2D's size, polish, and ecosystem, and got four dedicated tools and a heated chamber for about half the money.
 
 ## What I'm giving up
