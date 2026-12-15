@@ -5,6 +5,8 @@
 # The Bambu P3C launched Nov 24, 2026, so its comparisons go first.
 # Dec 6, 2026 (web research): the most-searched 3D printing questions are cost, how it works, print time, safety, what to make,
 # and the classic failures (bed adhesion, stringing, warping, layer shifts, clogs, layer adhesion). Question topics alternate with comparisons.
+# Dec 14, 2026: "h2c release date" gets ~30 impressions a month at position ~10 from the new-printers roundup, with no dedicated post.
+Bambu Lab H2C release date, price and specs: what is confirmed
 Bambu Lab H3C vs Prusa CORE One INDX: Swaptek vs INDX toolchangers
 How long does it take to 3D print? Real print times by part size and settings
 Bambu Lab P3C vs P2S Combo: is the toolchanger worth the extra cost
