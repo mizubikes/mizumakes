@@ -1350,6 +1350,11 @@
   "last": "2026-12-15",
   "low": 29.99
  },
+ "bambu-lab:asa-cf": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "low": 17.99
+ },
  "bambu-lab:asa-filament": {
   "first": "2026-11-16",
   "info": {
@@ -1773,7 +1778,7 @@
    "store_name": "Bambu Lab",
    "title": "TPU 85A / TPU 90A",
    "url": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
-   "variant": "TPU 90A / White (51105) / 1 kg",
+   "variant": "TPU 90A / Grape Jelly (51700) / 1 kg",
    "was": 41.99
   },
   "last": "2026-12-15",
@@ -1792,7 +1797,7 @@
    "store_name": "Bambu Lab",
    "title": "TPU 95A HF",
    "url": "https://us.store.bambulab.com/products/tpu-95a-hf",
-   "variant": "White (51102) / Filament with spool / 1 kg",
+   "variant": "Gray (51101) / Filament with spool / 1 kg",
    "was": 41.99
   },
   "last": "2026-12-15",
@@ -4420,6 +4425,11 @@
   "low": 145.99,
   "seed": true
  },
+ "elegoo:7818221617255": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "low": 75.99
+ },
  "flashforge:7152636592206": {
   "first": "2026-11-16",
   "info": {
@@ -5756,6 +5766,11 @@
   "low": 15.99,
   "seed": true
  },
+ "qidi:7435639783564": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "low": 21.99
+ },
  "qidi:7599203483788": {
   "first": "2026-11-16",
   "last": "2026-12-15",
@@ -5771,7 +5786,7 @@
  "qidi:7977151529100": {
   "first": "2026-11-16",
   "last": "2026-12-15",
-  "low": 62.99,
+  "low": 55.99,
   "seed": true
  },
  "qidi:7977156640908": {
