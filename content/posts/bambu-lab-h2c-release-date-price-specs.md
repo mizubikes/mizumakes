@@ -7,9 +7,9 @@ slug: bambu-lab-h2c-release-date-price-specs
 categories: ["Printers"]
 tags: ["bambu lab", "h2c", "vortek", "multi-material"]
 cover:
-  image: "/images/Parts-printed-in-printer.png"
-  alt: "Enclosed desktop 3D printer printing a part"
-  caption: ""
+  image: "/images/bambu-lab-h2c.webp"
+  alt: "Bambu Lab H2C enclosed multi-material 3D printer"
+  caption: "Image: Bambu Lab"
   relative: false
 draft: false
 ---
