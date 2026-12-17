@@ -6,9 +6,9 @@ slug: bambu-lab-h3c-vs-prusa-core-one-indx
 categories: ["Printers"]
 tags: ["toolchanger", "h3c", "prusa indx", "multi-material"]
 cover:
-  image: "/images/Parts-printed-in-printer.png"
-  alt: "Close-up of a 3D printer nozzle and print head over a heated build plate"
-  caption: ""
+  image: "/images/bambu-lab-h3c-vs-prusa-core-one-indx-cover.webp"
+  alt: "Bambu Lab H3C with AMS 3H next to a Prusa CORE One+ with INDX toolchanger and filament spools"
+  caption: "Images: Bambu Lab, Prusa Research"
   relative: false
 draft: false
 ---
