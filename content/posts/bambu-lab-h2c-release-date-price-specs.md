@@ -1,7 +1,8 @@
 ---
-title: "Bambu Lab H2C Release Date, Price and Specs Confirmed"
+title: "Bambu Lab H2C One Year Later: Price, Specs and Is It Worth It?"
 date: 2026-12-15
-description: "Bambu Lab H2C release date, price history and specs: what's confirmed (Vortek hotends, 350 °C, 65 °C chamber) and what to check before buying."
+lastmod: 2026-12-17
+description: "The Bambu Lab H2C a year after launch: today's price ($1,999 Christmas sale vs $2,199 regular), confirmed specs, Vortek limits, and who it's worth it for."
 slug: bambu-lab-h2c-release-date-price-specs
 categories: ["Printers"]
 tags: ["bambu lab", "h2c", "vortek", "multi-material"]
@@ -13,15 +14,9 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
+The Bambu Lab H2C has been on sale for about a year, so the question now is whether it's worth buying at today's price. It's $1,999 in the Christmas sale against a $2,199 regular price. This post covers what it costs now, the confirmed specs, what the Vortek hotend system does and doesn't do, and where it fits for functional parts.
 
-The Bambu Lab H2C release date is no longer a rumor: it launched in November 2025 and has been shipping for about a year. Launch price in the US was $2,399, and the street price has since slid to roughly $2,000. This post sorts out what is confirmed on the H2C, where sources disagree, and what the specs mean for functional parts.
-
-If you landed here from an older "is it coming?" article, the answer is yes, and it's settled. The open questions now are about price timing and whether a Vortek hotend changer fits how you print. For the rest of the 2026 lineup, see [Bambu Lab's new printers for 2026 and their release dates](/posts/bambu-lab-new-printers-2026/).
-
-## What is the Bambu Lab H2C release date?
-
-Tom's Hardware lists the release date as November 18, 2025. One roundup says that date applied to the EU, UK, Canada, Australia and China, and that US sales began on December 2, 2025. A price tracker also puts US sales opening in December 2025. One tracker lists November 13, 2025 instead, so treat the exact day as slightly fuzzy. What is not fuzzy is that it has been on sale for a year.
+Quick history: the H2C launched on November 18, 2025 in Europe, the UK, Canada, Australia and China, and US sales opened in early December 2025 at $2,399. For the rest of Bambu's lineup, see [Bambu Lab's new printers for 2026](/posts/bambu-lab-new-printers-2026/).
 
 ## How much does the H2C cost now?
 
@@ -38,8 +33,6 @@ On September 22, 2026, the store's reference price moved from $2,399 to $2,199. 
 | Christmas sale (from Dec. 1) | $1,999 |
 
 So the Christmas price is $100 above the Black Friday low, and that sale is listed as running until January 5, 2027. Sale prices change, so confirm on the store page before you order. Laser editions cost more. At launch the 10W laser version was $2,949. During Black Friday the 10W was $2,249 and the 40W was $2,699. I'd skip the laser if you only care about functional parts. For a full price rundown across the lineup, see [Bambu Lab's extended Black Friday prices](/posts/bambu-lab-extended-black-friday-prices-december-2026/).
-
-If you want to compare retailers, here is an [H2C search on Amazon](https://www.amazon.com/s?k=Bambu+Lab+H2C&tag=mizubikes-web-20).
 
 ## What are the confirmed H2C specs?
 
@@ -72,7 +65,7 @@ Those numbers were measured on PLA Basic, per the product page. The 40 mm³/s he
 
 ## What are the known limits before you buy?
 
-**No mixed nozzle sizes.** One reseller says mixing nozzle diameters in a single job is not supported by firmware, though Bambu has hinted it may come. A Teaching Tech first-impressions video also flags this limit, along with slower startup, software bugs and a reduced bed size. Those notes come from launch-era testing, so check the current firmware notes.
+**No mixed nozzle sizes.** One reseller says mixing nozzle diameters in a single job is not supported by firmware, though Bambu has hinted it may come. A Teaching Tech first-impressions video also flags this limit, along with slower startup, software bugs and a reduced bed size. Those notes come from launch-era testing, and a year of firmware updates may have changed some of them, so check Bambu's current release notes.
 
 **Left nozzle sets the size.** One forum user notes the right side takes the diameter of whatever is installed. A 0.6 mm left nozzle with one 0.6 in the rack makes it behave like an H2D. Plan the left nozzle first.
 
