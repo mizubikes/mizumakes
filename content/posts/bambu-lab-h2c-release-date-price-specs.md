@@ -12,6 +12,10 @@ cover:
   caption: "Image: Bambu Lab"
   relative: false
 draft: false
+# Dec 2026: noindexed after the Dec 14 Google drop (auto-drafted, no first-hand testing). Remove these lines to re-index.
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 The Bambu Lab H2C has been on sale for about a year, so the question now is whether it's worth buying at today's price. It's $1,999 in the Christmas sale against a $2,199 regular price. This post covers what it costs now, the confirmed specs, what the Vortek hotend system does and doesn't do, and where it fits for functional parts.

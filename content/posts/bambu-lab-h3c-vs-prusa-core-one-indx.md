@@ -11,6 +11,10 @@ cover:
   caption: "Images: Bambu Lab, Prusa Research"
   relative: false
 draft: false
+# Dec 2026: noindexed after the Dec 14 Google drop (auto-drafted, no first-hand testing). Remove these lines to re-index.
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 *MizuMakes may earn a commission from links in this post.*
