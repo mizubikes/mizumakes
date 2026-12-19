@@ -19,6 +19,9 @@ For 3D printing tolerances on a calibrated FDM printer, assume about ±0.2 mm of
 
 The rest of this post covers why holes print small, how to turn those numbers into CAD dimensions, and how to calibrate with a ten-minute test print instead of a six-hour failure.
 
+
+**From my bench:** I design my own parts in SolidWorks (like my [soldering wire holder](/posts/wire-holder/)), and clearances are where those parts succeed or fail. My first multi-color job on the Creator 5 Pro was a print-in-place [flexi unicorn](/posts/flexi-unicorn-multicolor-creator-5-pro/), and its joints only work if the printer holds its clearances. That's why I run the toolhead offset calibration before any multi-tool job.
+
 ## What are realistic 3D printing tolerances for FDM?
 
 Published figures vary with the machine class. One accuracy survey puts desktop FDM around ±0.5 mm and industrial FDM around ±0.2 mm. For mid-range machines, one guide lists ±0.08 to 0.2 mm in XY and ±0.1 to 0.25 mm for holes. Your own printer, nozzle, and material will land somewhere in that spread.

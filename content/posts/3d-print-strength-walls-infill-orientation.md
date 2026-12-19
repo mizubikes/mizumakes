@@ -19,6 +19,9 @@ For 3D print strength, set the order of priority as orientation first, wall coun
 
 Below is how I'd choose those three variables for a real bracket, clip, or fixture, with data sheet numbers where they exist.
 
+
+**From my bench:** Most of what I print is functional (brackets, mounts and bike parts), and I run a 0.6 mm nozzle most of the time. It prints 30-40% faster than a 0.4 mm on a lot of models, and for functional parts I care more about speed and layer strength than fine surface detail. For big parts where strength matters more than looks, I switch to the 0.8 mm.
+
 ## What Controls 3D Print Strength: Walls, Infill, or Orientation?
 
 Orientation sets the ceiling. Walls decide how much of that ceiling you reach. Infill is the last, cheapest-to-skip lever.

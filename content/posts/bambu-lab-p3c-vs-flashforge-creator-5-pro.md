@@ -21,6 +21,9 @@ Both are enclosed toolchangers with hardened steel nozzles, and both have a 256 
 
 I own a Creator 5 Pro. I haven't printed on a P3C, so its side of this comparison comes from Bambu's specs and published reviews, mainly CNC Kitchen's.
 
+
+**My take:** I own the Creator 5 Pro, not the P3C, so weigh my opinion with that in mind. I bought it because my prints have drifted toward ASA and carbon-fiber nylon, and for those I wanted a heated chamber and a nozzle per material more than a higher tool count. If your parts are mostly PLA and PETG, that reasoning doesn't apply, and the P3C's extra tools make more sense. My fast PLA and PETG work still runs on my [P1S](/posts/bambu-p1s-review-1000-hours/).
+
 ## Bambu Lab P3C vs Flashforge Creator 5 Pro: the numbers
 
 Here's the comparison on published specs, with the caveat that several of these are manufacturer figures.

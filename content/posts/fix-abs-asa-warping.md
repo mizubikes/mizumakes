@@ -19,6 +19,9 @@ To fix ABS and ASA warping, keep the whole part warm and stop it cooling unevenl
 
 The rest of this post covers why those steps work, what the data sheets say about each one, and which design changes stop you fighting the same corner lift on every print.
 
+
+**From my bench:** ASA is what I use for outdoor parts, like the custom headset spacer on my Factor road build. Warping control is one reason I added a Creator 5 Pro with a heated chamber next to my enclosed P1S: a warm chamber shrinks the temperature gradient between the cooling outer skin and the still-hot inside of the part, which is what makes ASA curl.
+
 ## Why do ABS and ASA warp?
 
 Both plastics shrink as they cool from extrusion temperature. The top layers cool and contract while the lower layers are still held at bed temperature, and that difference pulls the corners up. One forum explanation puts it simply: a smaller gap between extrusion temperature and surrounding temperature means less shrinkage stress. A hotter chamber and bed reduce the delta between molten and cooled plastic, which reduces the forces that pull the edges up.

@@ -19,6 +19,9 @@ The best slicer settings to reduce stringing are, in order: dry the filament, lo
 
 For functional parts, stringing is mostly cosmetic until it isn't. Strings across a bearing bore, a sealing face, or a snap-fit clearance matter. So does the under-extrusion that over-aggressive retraction leaves behind. Here is a tuning order that treats it as a process-control problem.
 
+
+**From my bench:** Wet filament is the first thing I check. On multi-color prints on my Creator 5 Pro every string is a different color, so drying the filament before a job matters even more there.
+
 ## What actually causes stringing?
 
 Stringing is molten plastic leaking out of the nozzle while the head travels between features. Bambu Lab's slicer documentation describes the mechanism as heat plus internal nozzle pressure pushing melt out even when you aren't commanding extrusion. Retraction pulls filament back before the move, which lowers the melt pressure and reduces the chance of a string on the travel path.

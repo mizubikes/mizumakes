@@ -19,6 +19,9 @@ For creator 5 pro vs h2d on functional parts, buy the H2D if your parts are bigg
 
 The gap is mostly price, size, and workflow. Neither machine changes what the filament can do, so a big part of this comparison is really about the material data sheets.
 
+
+**My take:** I faced this exact choice in November and bought the Creator 5 Pro. Almost everything I print (brackets, fixtures, mounts and bike parts) fits comfortably in 256 mm, so the H2D's bigger bed wasn't worth more than twice the price at Black Friday pricing. What sold me was a dedicated nozzle for each material: one tool for carbon-fiber nylon, one for ASA, one for PETG and one for support, left set up that way. If you regularly print large parts, the H2D would win. The full reasoning is in [why I chose the Creator 5 Pro over the H2D](/posts/why-i-chose-flashforge-creator-5-pro/).
+
 ## Creator 5 Pro vs H2D: specs that matter for load-bearing parts
 
 Prices are US figures from early December 2026 sales. Bambu's Christmas sale runs until January 5, 2027, and Flashforge's Christmas sale runs until December 25. Check the cart before you order.

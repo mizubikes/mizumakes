@@ -19,6 +19,9 @@ The short answer for a TPU printing guide: use a direct drive extruder, print 95
 
 Below are the settings, the mechanisms behind them, how to design for a material that stretches, and how the common brands compare on published numbers.
 
+
+**What I use it for:** I print TPU when a part needs flexibility. With four toolheads on my Creator 5 Pro, the next thing I want to try is functional multi-material parts, like a TPU grip printed onto a rigid handle.
+
 ## What is TPU good for, and when should you not use it?
 
 TPU is the answer when a part has to flex, absorb impact, resist abrasion, or seal. Think vibration mounts, bumpers, grommets, cable strain reliefs, gaskets, drive-belt-style pads, and protective sleeves. TPU resists abrasion, oils, and greases, and handles moderate temperatures of about -40 to 80 °C.

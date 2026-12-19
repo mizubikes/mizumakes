@@ -19,6 +19,9 @@ You need a hardened steel nozzle whenever the filament contains hard particles: 
 
 The real decision is how much abrasive filament you plan to run, and what you give up in heat transfer when you fit one.
 
+
+**From my bench:** On a single-nozzle printer like my P1S, abrasive filament means either swapping nozzles between jobs or running hardened steel all the time and living with its trade-offs on everything else. That trade-off is a big reason I added a [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/): one of its four toolheads stays set up for carbon-fiber nylon, and the others stay on regular materials.
+
 ## Do I need a hardened steel nozzle, or is stock fine?
 
 The mechanism is simple. Carbon and glass fibers and hard pigments act like fine abrasives as they pass through the nozzle. Glass fiber is harder than brass, and the orifice slowly grows. Typical symptoms of a worn nozzle are creeping over-extrusion, more stringing, and dimensions that drift. For a part with a press-fit or a 0.2 mm clearance, that drift matters more than the cosmetics.

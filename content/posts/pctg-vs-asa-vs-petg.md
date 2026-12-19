@@ -19,6 +19,9 @@ In a PCTG vs ASA vs PETG decision, the split is simple. ASA is for parts that li
 
 The usual caveat applies. TDS numbers come from ideal specimens, and printed parts land lower, especially across layers (the Z axis). I'll use TDS values for a like-for-like comparison, then add independent printed-part tests where they exist.
 
+
+**What I use:** My everyday materials are PLA, PETG, ASA and TPU. PETG goes on anything that needs to handle heat or stress, and ASA on outdoor parts where UV exposure is a factor, like the headset spacer on my Factor road build. My go-to brands are Polymaker, HATCHBOX and ELEGOO.
+
 ## PCTG vs ASA vs PETG: what do the data sheets say?
 
 These are representative data-sheet values. PETG is Bambu PETG HF, ASA is Bambu ASA, and PCTG is Fiberlogy PCTG. Other brands vary, so check the sheet for the spool you actually buy.

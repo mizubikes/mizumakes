@@ -19,6 +19,9 @@ Outdoor parts fail in three ways: they soften in the sun, they crack from UV and
 
 All the numbers below are manufacturer TDS values from ideal test specimens. Printed parts land lower, and the layer-to-layer (Z) direction lands lowest.
 
+
+**What I use:** PLA for quick stuff, PETG for anything that needs to handle heat or stress, and ASA for outdoor parts where UV exposure is a factor, like the custom headset spacer on my Factor road build. My go-to brands are Polymaker, HATCHBOX and ELEGOO.
+
 ## The numbers side by side
 
 | Property | PLA (Bambu PLA Basic) | PETG (Bambu PETG HF) | ASA (Bambu ASA) | ASA (Polymaker PolyLite) |
