@@ -1,9 +1,7 @@
 name: Filament prices
 
 on:
-  schedule:
-    # Daily at 13:17 UTC (6:17am PDT / 5:17am PST)
-    - cron: "17 13 * * *"
+  # No schedule: the daily "3D printing deals" run fetches filament prices too (one Netlify deploy a day).
   workflow_dispatch:
 
 permissions:
