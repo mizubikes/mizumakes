@@ -57,7 +57,7 @@ The Creator 5 Pro's spools hang on the back of the printer, one per toolhead, ea
 Because each material stays loaded in its own toolhead, I can mix them in one print without unloading anything. The spools sit out in the open with no built-in drying, so anything that picks up moisture needs to come out of a dryer first. My [filament drying guide](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/) covers how. For how I set up multi-color jobs on this printer, see the [Creator 5 Pro multi-color guide](/posts/creator-5-pro-multicolor-printing-guide/).
 
 ![My 3D-printed reaction tester: a black box with a translucent light ring in the lid, glowing orange in one shot and green in the other](printed-light-box.webp)
-*What the black and translucent PLA are doing right now: a reaction tester. The box is black PLA, and the LED ring shines through a translucent PLA ring in the lid as it changes color.*
+*What the black and translucent PLA are doing right now: a reaction tester. The box is black PLA, and the LED ring shines through a translucent PLA ring in the lid as it changes color. An accelerometer inside does the sensing.*
 
 ## What's Next
 
