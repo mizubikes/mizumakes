@@ -1,6 +1,7 @@
 ---
 title: "Textured PEI vs Smooth PEI vs Cool Plate: Which to Use"
 date: 2026-11-16
+lastmod: 2026-12-21
 description: "Textured PEI vs smooth PEI vs cool plate: which build plate suits PLA, PETG, TPU, ABS and nylon, with bed temps and glue rules from the makers."
 slug: textured-pei-vs-smooth-pei-vs-cool-plate
 categories: ["Accessories"]
@@ -18,6 +19,8 @@ draft: false
 For most functional printing, textured PEI is the plate to own. It holds PLA and PETG without glue, and it lets go on its own once it cools. In the textured PEI vs smooth PEI debate, smooth only wins when you need a flat, glossy underside, and it costs you glue and some risk with PETG. The cool plate family (SuperTack) is a PLA-first specialty surface, not a general-purpose one.
 
 The naming below follows Bambu Lab's lineup, but the physics carries over to Prusa and most other spring-steel systems.
+
+**From my bench:** the bed temperatures and glue rules below come from Bambu and Prusa. The caveats about small footprints, cleaning and handling come from my own printing, including a print I lost on a textured plate.
 
 ## Textured PEI vs smooth PEI: what actually differs
 
@@ -82,6 +85,8 @@ For parts that mate or seal on the bottom, such as a bracket that sits flush on 
 
 For load-bearing parts, orient so the load doesn't pull layers apart, and don't count the plate-contact layer as extra strength. The plate affects first-layer adhesion and surface finish. It doesn't improve Z-axis strength.
 
+"No glue" on textured PEI has one exception in my experience: print-in-place toys and other parts made of many small islands. I lost a [flexi dog](/posts/bed-adhesion-failure-glue-cleaning-skin-oils/) on a textured plate when one small tail segment let go mid-print. The body and legs kept the full texture pattern on their undersides, so the plate held everything with a big footprint. The tiny link didn't have enough contact area. For prints like that I now wash the plate with dish soap, add a thin layer of PVA glue stick where the small parts sit, and add a brim to the smallest islands.
+
 For TPU and small-footprint parts, the textured plate with a low bed temperature is the safest combination for release. Our [TPU printing guide](/posts/tpu-printing-guide-settings-direct-drive-brands/) covers speeds and extruder requirements.
 
 For mixed workflows, a dual-sided plate is a reasonable compromise. Bambu's [Dual-Texture PEI plate](https://www.amazon.com/s?k=Bambu+Lab+Dual-Texture+PEI+Plate&tag=mizubikes-web-20) has a textured PEI side and a smooth PEI side in one plate, with the smooth side following the same glue rules as above.
@@ -95,6 +100,8 @@ At these prices, the sensible approach is to buy a spare textured plate and swap
 ## Keeping plates working
 
 Adhesion problems are usually contamination, not the wrong plate. Bambu's guidance for its dual-texture plate is to clean regularly with detergent and water, and to treat sanding with fine-grit paper as a restoration step for textured surfaces. Avoid solvents on SuperTack, and don't peel prints off a hot plate. Prusa also notes that its steel sheets are consumables, with coatings that diminish over time.
+
+The habit that matters most for me is handling. Skin oil undoes a wash, so I pick the plate up by its edges or tab, flex it to pop parts off instead of pressing on the surface, and wash it again before an important print if I've touched the middle. On textured PEI I use soap and water rather than alcohol, which is what Bambu recommends.
 
 ## Bottom line
 
