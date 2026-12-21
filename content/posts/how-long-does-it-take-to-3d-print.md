@@ -62,6 +62,8 @@ My own number is more modest than that 50 to 60% best case. I keep hotends from 
 - **0.4 and 0.6 mm:** everything in between. The [0.6 mm is my default](/posts/my-3d-printing-setup/) and prints a lot of my models 30 to 40% faster than the 0.4. The layer lines show a little more, which doesn't matter on a functional part.
 - **0.8 mm:** large projects, or faster work that doesn't need fine detail.
 
+More on how I pick and swap them in [why I keep 0.2 to 0.8 mm nozzles for my P1S](/posts/why-i-keep-different-nozzle-sizes-bambu-p1s/).
+
 There is a strength cost to going too thick. A common rule is to stay below about 75% of nozzle diameter, because above that the layers bond poorly and the part can split along layer lines. Layer adhesion is already the weak axis, so on a load-bearing part I would pick 0.2–0.24 mm on a 0.4 mm nozzle and save the 0.28 mm for hidden or jig parts.
 
 ## Does infill or wall count matter more for print time?

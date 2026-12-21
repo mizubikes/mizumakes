@@ -31,7 +31,7 @@ I have the full set: 0.2mm, 0.4mm, 0.6mm, and 0.8mm.
 
 The **0.6mm** is my go-to. It speeds up prints significantly — 30-40% faster on a lot of models — and unless I really need fine detail, most stuff still looks good. Layer lines are slightly more visible but for functional prints, who cares.
 
-The **0.2mm** comes out for small detailed parts where I need crisp edges. The **0.8mm** is great for big functional prints where strength matters more than looks.
+The **0.2mm** comes out for small detailed parts where I need crisp edges. The **0.8mm** is great for big functional prints where strength matters more than looks. I wrote up how I pick between them, with a photo of the hotends, in [why I keep 0.2 to 0.8 mm nozzles for my P1S](/posts/why-i-keep-different-nozzle-sizes-bambu-p1s/).
 
 ## Filament
 
