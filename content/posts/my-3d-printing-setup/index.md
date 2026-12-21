@@ -45,14 +45,14 @@ In November 2026 I added a Flashforge Creator 5 Pro next to the P1S. It has four
 
 ### What's loaded right now (December 2026)
 
-![The back of my Flashforge Creator 5 Pro with four spools hanging on it, feeding filament inlets 1 to 4: Panchroma translucent natural PLA, eSUN black PLA, and two white spools](creator-5-pro-filament-loaded.webp)
+![The back of my Flashforge Creator 5 Pro with four spools hanging on it, feeding filament inlets 1 to 4: Panchroma translucent PLA top left, eSUN black PLA top right, white PLA bottom left and support material bottom right](creator-5-pro-filament-loaded.webp)
 
-The Creator 5 Pro's spools hang on the back of the printer, one per toolhead, each feeding its own numbered inlet. Right now the four toolheads have:
+The Creator 5 Pro's spools hang on the back of the printer, one per toolhead, each feeding its own numbered inlet. Right now the four toolheads have, going by the photo:
 
-- **Translucent PLA** (Panchroma Translucent Natural)
-- **White PLA**
-- **A support material**
-- **Black PLA** (eSUN)
+- **Top left:** translucent PLA (Panchroma Translucent Natural)
+- **Top right:** black PLA (eSUN)
+- **Bottom left:** white PLA
+- **Bottom right:** support material
 
 Because each material stays loaded in its own toolhead, I can mix them in one print without unloading anything. The spools sit out in the open with no built-in drying, so anything that picks up moisture needs to come out of a dryer first. My [filament drying guide](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/) covers how. For how I set up multi-color jobs on this printer, see the [Creator 5 Pro multi-color guide](/posts/creator-5-pro-multicolor-printing-guide/).
 
