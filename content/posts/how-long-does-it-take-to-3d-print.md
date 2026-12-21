@@ -53,7 +53,14 @@ I only drop that low when the part is mostly looks. My [four-color flexi unicorn
 
 A bigger nozzle helps more. A 0.6 mm nozzle at 0.4 mm layers can cut print time 50 to 60% against a 0.4 mm nozzle at 0.2 mm on large, plain parts. If your printer supports it, a [high-flow hotend or 0.6 mm hardened nozzle](https://www.amazon.com/s?k=Bambu+Lab+High+Flow+Hotend&tag=mizubikes-web-20) is a better speed upgrade than chasing acceleration numbers. Bambu says its high-flow nozzle can cut print time by up to 30%, tested with PLA Basic, 15% infill, and a 300 mm cube. That is a best case on a large part.
 
-My own number is more modest than that 50 to 60% best case. I have the full set of 0.2, 0.4, 0.6 and 0.8 mm nozzles for the P1S, and the [0.6 mm is my default](/posts/my-3d-printing-setup/). It prints a lot of my models 30 to 40% faster. The layer lines show a little more, which doesn't matter on a functional part. The 0.2 mm only comes out for small parts that need crisp edges, and the 0.8 mm for big parts where strength matters more than looks.
+My own number is more modest than that 50 to 60% best case. I keep hotends from 0.2 to 0.8 mm for my P1S, and I pick one per project rather than leaving one nozzle in for everything.
+
+![My P1S hotends in a stepped holder on the bench: 0.2, 0.4 and 0.8 mm hotends in their slots, with spares in the tray below](/images/bambu-hotend-nozzle-holder-0-2-to-0-8.webp)
+*My P1S hotends, labeled by nozzle size, in a holder next to the printer.*
+
+- **0.2 mm:** fine details and small parts that need crisp edges. It's the slowest, so it only goes in when detail is the point.
+- **0.4 and 0.6 mm:** everything in between. The [0.6 mm is my default](/posts/my-3d-printing-setup/) and prints a lot of my models 30 to 40% faster than the 0.4. The layer lines show a little more, which doesn't matter on a functional part.
+- **0.8 mm:** large projects, or faster work that doesn't need fine detail.
 
 There is a strength cost to going too thick. A common rule is to stay below about 75% of nozzle diameter, because above that the layers bond poorly and the part can split along layer lines. Layer adhesion is already the weak axis, so on a load-bearing part I would pick 0.2–0.24 mm on a 0.4 mm nozzle and save the 0.28 mm for hidden or jig parts.
 
