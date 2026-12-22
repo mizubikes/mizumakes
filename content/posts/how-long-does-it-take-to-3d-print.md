@@ -1,7 +1,7 @@
 ---
 title: "How Long Does It Take to 3D Print? Real Print Times"
 date: 2026-12-18
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 description: "How long does it take to 3D print? Real FDM print times by part size, layer height, nozzle, and material, plus how to estimate before you slice."
 slug: how-long-does-it-take-to-3d-print
 categories: ["How-To"]
@@ -36,6 +36,8 @@ For a fast printer, one weight-based guide lists a small 60 mm part (15 to 30 g)
 The enclosure row comes from a comparison that lists 2 to 3.5 hours on a modern high-speed printer versus 4 to 7 hours on a legacy Ender-class machine. The other rows are my interpolation from the sources above, so treat them as planning ranges.
 
 Scaling is not linear. Doubling a model's dimensions doubles the layer count and quadruples the area of each layer. A 2-hour part scaled up 2x lands closer to 12–16 hours than 4.
+
+A real example from my own printer: a full plate of parts for two of my [DIY reaction pods](/posts/diy-reaction-pod-part-1/), two two-color front shells plus four flat plates in PLA with 0.4 mm nozzles, was estimated at 483 minutes (just over 8 hours) and 113.5 g on my Creator 5 Pro.
 
 ## What does the printer's speed spec actually change?
 

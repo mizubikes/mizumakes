@@ -106,6 +106,8 @@ Leave it on, especially for your first prints. Turning it off saves a few grams 
 
 Slice, then send the job to the printer. In the send step, match each color in your sliced file to the toolhead that has that filament loaded. If a color won't map, check the material type on the printer for that toolhead. A type mismatch blocks the job.
 
+For a sense of scale, a plate of parts for two of my [reaction pods](/posts/diy-reaction-pod-part-1/), two-color front shells in black and translucent PLA plus four flat plates, was estimated at 483 minutes and 113.5 g of filament on my Creator 5 Pro.
+
 Before you hit print on a long job, run something small. A four-color Benchy takes about 45 minutes on the Creator 5, according to 3DWithUs, and it'll show you right away whether your offsets and mapping are correct.
 
 ## Step 7: Deal with the startup purge

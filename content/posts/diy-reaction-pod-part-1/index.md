@@ -1,6 +1,7 @@
 ---
 title: "DIY Reaction Pod, Part 1: 3D Printing a BlazePod-Style Trainer"
 date: 2026-12-21
+lastmod: 2026-12-22
 description: "I built a DIY reaction pod: a black and translucent PLA case, a 16-LED ring and an accelerometer that senses hits. Slap it on a wall or bolt it to a soccer rebound board."
 slug: diy-reaction-pod-part-1
 categories: ["Projects"]
@@ -62,6 +63,11 @@ The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-fla
 <video src="printing-timelapse.mp4" poster="printing-timelapse-poster.webp" autoplay loop muted playsinline preload="metadata" width="720" style="max-width:100%;height:auto"></video>
 
 *From the Creator 5 Pro's camera: a plate of pod parts printing, with the flat base plates in front and the front shells growing behind them.*
+
+One plate holds every part for two pods: both two-color front shells, plus the mid-plates and base plates, using two toolheads with 0.4 mm nozzles. The printer's estimate for the whole plate was 483 minutes, just over 8 hours, and 113.5 g of PLA. Since each color has its own toolhead, the two-color shells don't add filament swaps or a big purge to that.
+
+![The Creator 5 Pro's print screen for a plate of two reaction pods: 483 minutes and 113.5 g of PLA, two toolheads with 0.4 mm nozzles](two-pod-plate-print-estimate.webp)
+*The print screen for the two-pod plate, from Flashforge's app.*
 
 The case is 80 × 60 × 30 mm with 3 mm walls, in four parts:
 
