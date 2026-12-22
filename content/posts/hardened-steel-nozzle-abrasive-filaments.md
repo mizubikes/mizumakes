@@ -1,6 +1,7 @@
 ---
 title: "Hardened Steel Nozzle: Which Filaments Need One?"
 date: 2026-11-11
+lastmod: 2026-12-22
 description: "Hardened steel nozzle guide: which filaments are abrasive (CF, GF, glow, metal-fill), what it costs in heat transfer, and when to skip it."
 slug: hardened-steel-nozzle-abrasive-filaments
 categories: ["Accessories"]
@@ -20,7 +21,7 @@ You need a hardened steel nozzle whenever the filament contains hard particles: 
 The real decision is how much abrasive filament you plan to run, and what you give up in heat transfer when you fit one.
 
 
-**From my bench:** On a single-nozzle printer like my P1S, abrasive filament means either swapping nozzles between jobs or running hardened steel all the time and living with its trade-offs on everything else. That trade-off is a big reason I added a [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/): one of its four toolheads stays set up for carbon-fiber nylon, and the others stay on regular materials.
+**From my bench:** when I printed PA-CF (carbon-fiber nylon) on my [P1S](/posts/bambu-p1s-review-1000-hours/), I used a hardened steel nozzle for it. It was for a part that needed more heat resistance, inside a device that runs warm.
 
 ## Do I need a hardened steel nozzle, or is stock fine?
 

@@ -29,7 +29,7 @@ TPU is the answer when a part has to flex, absorb impact, resist abrasion, or se
 
 It is the wrong choice for anything that needs to hold position under sustained load. A flexible part creeps, and a clamp or locating feature made from it will drift. Compression set is the number to watch. BigRep's TPU 98A data lists 35% compression set at 23 °C and 42% at 70 °C. That is one industrial grade, not a universal figure, but it shows that even a firm TPU does not fully spring back after being squeezed. If a gasket has to stay sealed for years under constant compression, test it.
 
-**From my bench:** one TPU part I made is a small adapter that turns my air compressor into an inflator for my kids' backyard mini pool. It connects the pool's air valve to a brass ball valve and an air-hose quick-connect, so I can open and close the airflow at the valve.
+**From my bench:** one TPU part I made is a small adapter that turns my air compressor into an inflator for my kids' backyard mini pool. It connects the pool's air valve to a brass ball valve and an air-hose quick-connect, so I can open and close the airflow at the valve. I designed the tapered nozzle myself, and TPU was the right material for it: the flexible tip presses into the valve and seals.
 
 ![A white TPU adapter printed to connect a mini pool's air valve to a brass ball valve and air-hose quick-connect from a compressor](/images/tpu-pool-inflator-adapter.webp)
 *My TPU adapter between the pool's air valve and a brass ball valve on the compressor hose.*
