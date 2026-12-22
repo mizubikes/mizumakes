@@ -60,3 +60,19 @@
   from = "/categories/blog/*"
   to = "/posts/"
   status = 301
+
+# Merged duplicate posts (Dec 22, 2026)
+[[redirects]]
+  from = "/posts/creator-5-pro-vs-h2d-functional-parts/*"
+  to = "/posts/why-i-chose-flashforge-creator-5-pro/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s/*"
+  to = "/posts/why-i-chose-flashforge-creator-5-pro/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/bambu-lab-h3c-vs-prusa-core-one-indx/*"
+  to = "/posts/bambu-lab-h3c-toolchanger-specs-price/"
+  status = 301

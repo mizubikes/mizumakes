@@ -61,7 +61,7 @@ Bambu's prices are from its US store sale that runs October 27 to December 1. Fl
 
 **Best budget enclosed printer: Elegoo Centauri Carbon 2, $319.** It's an enclosed CoreXY printer at a price where most printers are open-frame, which matters if you want to try ASA or ABS. See my [best budget 3D printer under $300](/posts/best-budget-3d-printer-under-300/) guide for the trade-offs at this price.
 
-**Cheapest toolchanger: Snapmaker U1, from $699.** Four toolheads for $50 less than the Creator 5 Pro, but it isn't enclosed and has no heated chamber, so it's a PLA, PETG, and TPU machine. My [Creator 5 Pro comparison](/posts/flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s/) puts the two side by side.
+**Cheapest toolchanger: Snapmaker U1, from $699.** Four toolheads for $50 less than the Creator 5 Pro, but it isn't enclosed and has no heated chamber, so it's a PLA, PETG, and TPU machine.
 
 **Big build volume and high-temp materials: [Bambu Lab H2D Combo](https://www.amazon.com/s?k=Bambu+Lab+H2D+AMS+Combo&tag=mizubikes-web-20), $1,599.** That's the lowest price it has sold for. It gives you 350 × 320 × 325 mm, a 350 °C nozzle, and a 65 °C chamber. The [Bambu lineup post](/posts/bambu-lab-new-printers-2026/) explains how it compares with the H2S and X2D.
 

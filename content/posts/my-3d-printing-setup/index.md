@@ -11,7 +11,7 @@ cover:
   relative: false
 ---
 
-I'm Jared — an engineer who likes to tinker. I mostly print practical stuff: bike parts, things for my kids, fixes around the house, desk organization, and the occasional electromechanical project. Here's what I'm running.
+I'm JS, an engineer who likes to tinker. I mostly print practical stuff: bike parts, things for my kids, fixes around the house, desk organization, and the occasional electromechanical project. Here's what I'm running.
 
 ## Printer
 

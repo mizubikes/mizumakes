@@ -42,7 +42,7 @@ enableRobotsTXT = true
 [params]
   description = "Engineering-first 3D printing: filament data-sheet comparisons, printer buying guides, live filament prices per kg, and functional part projects."
   images = ["logo.png"]
-  author = "Jared"
+  author = "JS"
   defaultTheme = "dark"
   ShowReadingTime = true
   ShowPostNavLinks = true

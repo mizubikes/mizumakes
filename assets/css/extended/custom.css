@@ -360,3 +360,10 @@ body:has(.mb-hero) .mb-hero { grid-template-columns: minmax(0, 1fr) 420px; gap: 
 /* Affiliate notice at top of posts with affiliate links */
 .mm-aff-note { font-size: .85rem; color: var(--secondary); margin: 0 0 1.2rem; padding: .5rem .75rem; border-left: 3px solid var(--border); }
 .mm-aff-note a { text-decoration: underline; }
+
+/* Author box at the end of posts */
+.mm-author { display: flex; gap: 14px; align-items: flex-start; margin: 32px 0 8px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--entry); }
+.mm-author-badge { flex: 0 0 44px; height: 44px; border-radius: 50%; background: var(--primary); color: var(--theme); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; letter-spacing: .03em; }
+.mm-author-text p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--content); }
+.mm-author-text .mm-author-name { font-weight: 700; margin-bottom: 2px; }
+.mm-author-text a { text-decoration: underline; }

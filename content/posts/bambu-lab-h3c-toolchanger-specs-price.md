@@ -82,7 +82,7 @@ By volume, the H3C is about 34 L. The Creator 5 Pro is about 17 L, and Prusa lis
 
 The marginal tool price favors Prusa. Tom's Hardware reports individual INDX tools at $45 on the Bondtech website. That is far below the H3C's $219 listing. If you want to keep spare tools loaded with different nozzles, that gap adds up.
 
-I covered the Flashforge in more detail in my [Creator 5 Pro deal vs H2D, INDX, U1, P2S comparison](/posts/flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s/) and the Prusa side in [why the INDX 8-tool changer might be my next printer](/posts/prusa-core-one-indx-8-tool-changer/).
+I covered the Flashforge in more detail in [why I chose the Creator 5 Pro over the H2D](/posts/why-i-chose-flashforge-creator-5-pro/) and the Prusa side in [why the INDX 8-tool changer might be my next printer](/posts/prusa-core-one-indx-8-tool-changer/).
 
 ## Which toolchanger fits functional multi-material parts?
 
