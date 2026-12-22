@@ -1,56 +1,83 @@
 ---
-title: "3D-Printed Reaction Tester: Black and Translucent PLA"
+title: "DIY Reaction Pod: A 3D-Printed, BlazePod-Style Trainer"
 date: 2026-12-21
-description: "A tap-to-react reaction tester I printed in black and translucent PLA: the ring lights up, you hit the box, an accelerometer catches the tap and an app shows your time."
+description: "I built a DIY reaction pod: a black and translucent PLA case, a 16-LED ring and an accelerometer that senses hits. Slap it on a wall or bolt it to a soccer rebound board."
 slug: 3d-printed-reaction-tester
 categories: ["Projects"]
-tags: ["electronics", "reaction tester", "translucent PLA"]
+tags: ["electronics", "reaction tester", "translucent PLA", "ESP32"]
 cover:
   image: reaction-tester-lit.webp
-  alt: "My 3D-printed reaction tester: a black PLA box with a translucent PLA light ring, lit orange and green"
+  alt: "My 3D-printed reaction pod: a black PLA case with a translucent PLA light ring, lit orange and green"
   caption: "Photo: MizuMakes"
 draft: true
 ---
 
-This is a reaction tester I printed in two materials: a black PLA box with a translucent PLA ring in the lid. When the ring lights up, you hit the box. An accelerometer inside picks up the hit, and an app shows your reaction time.
+This is a reaction pod I'm building: a DIY take on BlazePod-style trainers. When the ring lights up, you hit the pod. An accelerometer inside senses the hit, and the time shows up in the app on my phone.
+
+The same pod is meant to work two ways. On a wall, it's a reaction pod you slap when it lights up. Bolted to a solid soccer rebound board, it becomes a target for kick drills. The first batch is four pods.
 
 <video src="reaction-tester.mp4" controls muted playsinline preload="metadata" width="360"></video>
 
-*The tester on my desk: the ring changes color, and a hit on the box ends the round.*
+*Pod 1 on my desk, lighting up and reacting to hits.*
 
 ## How it works
 
-1. The LED ring under the lid lights up.
-2. You hit the box as fast as you can.
-3. An accelerometer inside the box senses the hit.
-4. The app shows how long you took.
+1. The 16-LED ring under the lid lights up.
+2. You hit the pod.
+3. An ADXL345 accelerometer inside senses the impact.
+4. The pod measures your reaction time and sends it to an iPhone app over Bluetooth.
 
-<!-- TODO (Jared): what does orange vs green mean? How long is the random wait? Which app, on phone or computer, and how does it connect (Bluetooth, USB)? -->
+The pod also runs games on its own, picked with its button and shown by the ring's color:
+
+| Game | Ring color | What you do |
+|---|---|---|
+| Free play | Green | Hit it whenever, it flashes on every hit |
+| Reaction | Blue | 10 rounds: hit it as soon as it lights |
+| Speed | Yellow | As many hits as you can in 30 seconds |
+| Power | Red | 5 kicks, measuring how hard each one hits |
+| Go/no-go | Purple | 15 rounds: hit on "go", hold back on "no-go" |
 
 ## Designed with Claude
 
-I didn't model this one from scratch. The design was done with Claude, and I printed and built it. It needed one fix from me, though.
+I didn't model this one in CAD by hand. Claude wrote the case as a Python script that generates the parts, so changing a dimension means editing a number and regenerating the files. I printed and built it, and the first print needed a fix from me.
 
-On the first version, the translucent ring and the black lid didn't melt together where the two materials met. With no bond holding it, the ring could push straight through the lid. So I added a lip on both sides of the ring. Now it's held mechanically from above and below instead of relying on the two plastics fusing.
+The lid is black PLA with a translucent ring set into it, printed as one two-color part. On the first version, the translucent ring and the black lid didn't melt together where the two materials met, so the ring could push straight through. I added a 1 mm lip along both sides of the ring, the inner edge and the outer edge, so the black lid holds it in place instead of depending on the two plastics fusing. The next version of the case also adds eight thin ribs under the ring, set between the LEDs, to support it from underneath. They cost about 6% of the light.
 
-That's worth remembering for any two-material print: don't count on the bond between materials to hold a part in place, and design something that locks it in.
-
-<!-- TODO (Jared): what did you ask Claude for? Link the model files if you share them. -->
+That's the lesson I'd pass on for any two-material print: don't count on the bond between materials to hold a part in place. Design something that locks it in.
 
 ## Printing it in black and translucent PLA
 
 ![The four spools on the back of my Creator 5 Pro: translucent PLA top left, black PLA top right, white PLA bottom left, support material bottom right](creator-5-pro-filament-loaded.webp)
 
-The box and the light ring came from the black and translucent PLA that are loaded on my printer right now: eSUN black PLA and Panchroma Translucent Natural PLA. Black blocks the light everywhere except the ring, so the LEDs only show where they're supposed to.
+The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/), with the black and translucent PLA that are loaded on it right now: eSUN black PLA for the case and Panchroma Translucent Natural PLA for the 1.2 mm light ring. Each material has its own toolhead, so a two-color part like this doesn't need any filament swapping. Black blocks the light everywhere except the ring.
 
-<!-- TODO (Jared): which printer, one print or separate parts, layer height, walls, ring thickness, and anything you changed to get the glow even. -->
+The case is 80 × 60 × 30 mm with 3 mm walls, in four parts:
+
+- **Front shell:** black PLA, with the translucent ring printed into it
+- **Mid-plate:** holds the LED ring about 8 mm below the diffuser
+- **Base plate:** cradles the battery and the microcontroller, with standoffs for the accelerometer board
+- **Screws:** self-tapping screws straight into the plastic, with no heat-set inserts
 
 ## The electronics
 
-<!-- TODO (Jared): microcontroller, accelerometer model, LED ring (how many LEDs), power (USB or battery), how the accelerometer is mounted. -->
+| Part | Job |
+|---|---|
+| Seeed XIAO ESP32-C6 | The brain: runs the games, Bluetooth, and the LiPo charger |
+| GY-291 (ADXL345) accelerometer, on SPI | Senses hits, sampling 1,600 times a second |
+| 16 × WS2812B LED ring, 45 mm across | The light |
+| 3.7 V 1100 mAh LiPo | Power, charged over the XIAO's USB-C port |
+| 0.5 A slide switch | On/off, and a hard cutoff for storage |
 
-## What I'd change next time
+On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count.
 
-<!-- TODO (Jared): one or two things. -->
+## What I learned
+
+- **Solder the sensor wires.** My first pod's accelerometer kept dropping out on some resets. The cause was a loose header joint, not the chip. Wires soldered straight to the pads, one per pin, fixed it.
+- **Mount it rigidly.** Foam tape or Velcro soaks up the hit before the accelerometer sees it. The pod needs to be bolted to the board, and the sensor board screwed flat to the base.
+- **Lock multi-material parts mechanically.** See the lip fix above.
+
+## What's next
+
+Pods 2 to 4 are waiting on parts. After that, the pods will link to each other wirelessly so the app can run multi-pod games: random targets, sequences, and two-player colors. I'm also designing a floating front face with a microswitch for wall mode.
 
 More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).
