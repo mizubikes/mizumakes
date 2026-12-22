@@ -34,6 +34,9 @@ It is the wrong choice for anything that needs to hold position under sustained 
 ![A white TPU adapter printed to connect a mini pool's air valve to a brass ball valve and air-hose quick-connect from a compressor](/images/tpu-pool-inflator-adapter.webp)
 *My TPU adapter between the pool's air valve and a brass ball valve on the compressor hose.*
 
+![Close-up of the white tapered TPU nozzle on a threaded fitting, with a red-handled ball valve and a 1/4-inch air-hose quick-connect coupler](/images/tpu-pool-inflator-adapter-closeup.webp)
+*The adapter off the pool: a tapered TPU nozzle on a threaded fitting, then the ball valve and a 1/4-inch quick-connect coupler for the compressor hose.*
+
 Heat is the other limit. Prusament's 95A lists an HDT of 78.6 °C at 1.80 MPa. For engine-bay or hot-enclosure parts, look at the numbers before committing, and keep stiff, hot parts in something like the materials covered in our [PETG brand comparison](/posts/best-petg-filament-brands-functional-parts/) or ASA.
 
 ## Do you need direct drive for TPU?
