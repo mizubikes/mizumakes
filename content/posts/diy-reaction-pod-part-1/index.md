@@ -6,22 +6,25 @@ slug: diy-reaction-pod-part-1
 categories: ["Projects"]
 tags: ["electronics", "reaction tester", "translucent PLA", "ESP32"]
 cover:
-  image: reaction-tester-lit.webp
+  image: /posts/diy-reaction-pod-part-1/reaction-tester-lit.webp
   alt: "My 3D-printed reaction pod: a black PLA case with a translucent PLA light ring, lit orange and green"
   caption: "Photo: MizuMakes"
+  relative: false
 draft: false
 ---
+
+*MizuMakes may earn a commission from links in this post.*
 
 > **DIY Reaction Pod series**
 > 1. **3D printing the pod** (this post)
 > 2. Programming: firmware, games and the iPhone app *(coming soon)*
-> 3. Wiring: the XIAO, accelerometer, LED ring and battery *(coming soon)*
+> 3. [Wiring: the XIAO, accelerometer, LED ring and battery](/posts/diy-reaction-pod-part-3-wiring/)
 
 This is a reaction pod I'm building: a DIY take on BlazePod-style trainers. When the ring lights up, you hit the pod. An accelerometer inside senses the hit, and the time shows up in the app on my phone.
 
 The same pod is meant to work two ways. On a wall, it's a reaction pod you slap when it lights up. Bolted to a solid soccer rebound board, it becomes a target for kick drills. The first batch is four pods.
 
-<video src="reaction-tester.mp4" controls muted playsinline preload="metadata" width="360"></video>
+<video src="reaction-tester.mp4" controls muted playsinline preload="metadata" width="360" style="max-width:100%;height:auto"></video>
 
 *Pod 1 on my desk, lighting up and reacting to hits.*
 
@@ -54,7 +57,11 @@ That's the lesson I'd pass on for any two-material print: don't count on the bon
 
 ![The four spools on the back of my Creator 5 Pro: translucent PLA top left, black PLA top right, white PLA bottom left, support material bottom right](creator-5-pro-filament-loaded.webp)
 
-The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/), with the black and translucent PLA that are loaded on it right now: eSUN black PLA for the case and Panchroma Translucent Natural PLA for the 1.2 mm light ring. Each material has its own toolhead, so a two-color part like this doesn't need any filament swapping. Black blocks the light everywhere except the ring.
+The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/), with the black and translucent PLA that are loaded on it right now: [eSUN black PLA](https://www.amazon.com/s?k=eSUN+PLA+black&tag=mizubikes-web-20) for the case and [Panchroma Translucent Natural PLA](https://www.amazon.com/s?k=Panchroma+PLA+Translucent+Natural&tag=mizubikes-web-20) for the 1.2 mm light ring. Each material has its own toolhead, so a two-color part like this doesn't need any filament swapping. Black blocks the light everywhere except the ring.
+
+<video src="printing-timelapse.mp4" poster="printing-timelapse-poster.webp" autoplay loop muted playsinline preload="metadata" width="720" style="max-width:100%;height:auto"></video>
+
+*From the Creator 5 Pro's camera: a plate of pod parts printing, with the flat base plates in front and the front shells growing behind them.*
 
 The case is 80 × 60 × 30 mm with 3 mm walls, in four parts:
 
@@ -65,14 +72,14 @@ The case is 80 × 60 × 30 mm with 3 mm walls, in four parts:
 
 ## What's inside
 
-The full wiring is coming in Part 3. Here's the short version:
+The full wiring, with a diagram, is in [Part 3](/posts/diy-reaction-pod-part-3-wiring/). Here's the short version:
 
 | Part | Job |
 |---|---|
-| Seeed XIAO ESP32-C6 | The brain: runs the games, Bluetooth, and the LiPo charger |
-| GY-291 (ADXL345) accelerometer, on SPI | Senses hits, sampling 1,600 times a second |
-| 16 × WS2812B LED ring, 45 mm across | The light |
-| 3.7 V 1100 mAh LiPo | Power, charged over the XIAO's USB-C port |
+| [Seeed XIAO ESP32-C6](https://www.amazon.com/s?k=Seeed+XIAO+ESP32C6&tag=mizubikes-web-20) | The brain: runs the games, Bluetooth, and the LiPo charger |
+| [GY-291 (ADXL345) accelerometer](https://www.amazon.com/s?k=GY-291+ADXL345&tag=mizubikes-web-20), on SPI | Senses hits, sampling 1,600 times a second |
+| [16 × WS2812B LED ring](https://www.amazon.com/s?k=WS2812B+16+LED+ring+45mm&tag=mizubikes-web-20), 45 mm across | The light |
+| [3.7 V 1100 mAh LiPo (EEMB LP603449)](https://www.amazon.com/s?k=EEMB+LP603449&tag=mizubikes-web-20) | Power, charged over the XIAO's USB-C port |
 | 0.5 A slide switch | On/off, and a hard cutoff for storage |
 
 On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count. How that works in code is in Part 2.
@@ -87,4 +94,4 @@ On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigge
 
 Pods 2 to 4 are waiting on parts. After that, the pods will link to each other wirelessly so the app can run multi-pod games: random targets, sequences, and two-player colors. I'm also designing a floating front face with a microswitch for wall mode.
 
-Part 2 covers the programming: the hit detection, the games and the iPhone app. Part 3 covers the wiring. More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).
+Part 2 covers the programming: the hit detection, the games and the iPhone app. [Part 3](/posts/diy-reaction-pod-part-3-wiring/) covers the wiring. More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).
