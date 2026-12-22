@@ -1,7 +1,8 @@
 ---
 title: "How Bad Bed Adhesion Ruins Prints, and How to Fix It"
 date: 2026-11-26
-description: "One part letting go of the plate can turn a print into spaghetti. Why small parts lose adhesion, and how glue, plate cleaning, and clean hands fix it."
+lastmod: 2026-12-21
+description: "My flexi dog failed because every paw and segment touched the plate as a separate small piece. Why small parts lose adhesion, and how a brim, glue and a clean plate fix it."
 slug: bed-adhesion-failure-glue-cleaning-skin-oils
 categories: ["How-To"]
 tags: ["bed adhesion", "build plate", "textured PEI", "troubleshooting", "print-in-place"]
@@ -17,7 +18,7 @@ draft: false
 
 The two flexi dogs above are the same model. The one on the right came off the plate clean, with every joint moving. The one on the left lost bed adhesion partway through, and from that point on the printer was laying plastic into the air. You can see the result: a body buried in tangled strands, loose segments, and spaghetti everywhere.
 
-Nothing was wrong with the model or the slicer settings. The plate just didn't hold. Here's why that happens, why print-in-place toys are especially vulnerable, and the three things I now do to stop it: glue on the plate, cleaning the plate, and keeping my hands off the print surface as much as possible.
+Looking back at the slicer, the setup was asking for it. Each paw and each body and tail segment sat on the plate as its own small piece, so very little of the dog was actually touching the plate. One of those pieces let go, and the whole print failed. Adding a brim fixed it on the reprint. Here's why that happens, why print-in-place toys are especially vulnerable, and what I do now: a brim on small pieces, glue on the plate, a clean plate, and keeping my hands off the print surface.
 
 ## What actually went wrong
 
@@ -25,6 +26,23 @@ Nothing was wrong with the model or the slicer settings. The plate just didn't h
 *The underside of the failed dog. The textured-PEI pattern is printed cleanly into the body and legs, but the pink tail segment came loose and turned into spaghetti.*
 
 Flip the failed dog over and the problem is easy to read. The body and legs have the full textured-plate pattern on their undersides, so those parts stayed put. The tail segment didn't. Once a part comes loose, the nozzle keeps printing where the part used to be. The plastic has nothing to land on, so it piles up as strings. Those strings then drag into neighboring parts, which is how one small failure takes out the whole print.
+
+## The real cause: lots of separate pieces, very little contact
+
+![Two flexi dogs in the slicer, yellow with pink joints. Each paw, the body and each tail segment is a separate piece where it touches the plate](/images/flexi-dog-separate-pieces-slicer.webp)
+*The two dogs in the slicer. Every paw and every body and tail segment meets the plate as its own small footprint.*
+
+In the slicer the dogs look solid, but where they meet the plate they aren't. Each paw is its own small footprint, and so are the body and each tail link. None of them is joined to its neighbors at the first layer, so each one has to grip the plate by itself, with very little contact area. That's fine until the nozzle drags across one of them, or a piece shrinks a little as it cools. Then the smallest one lets go.
+
+<video src="/images/flexi-dog-printing-timelapse.mp4" poster="/images/flexi-dog-printing-timelapse-poster.webp" autoplay loop muted playsinline preload="metadata" width="720" style="max-width:100%;height:auto"></video>
+
+*The flexi dogs printing, seen from my Creator 5 Pro's camera.*
+
+## What fixed it: a brim
+
+For the reprint I turned on a brim in the slicer. A brim is a few extra lines printed around each piece's first layer, attached to its edge, so every paw and tail link gets a wider footprint on the plate. That extra contact is what holds small pieces down. The reprint stuck, and the brim peels off afterward.
+
+A brim is different from a skirt. A skirt is an outline printed around the parts without touching them. It's useful for priming the nozzle, but it doesn't add any grip.
 
 ## Why flexi and print-in-place toys fail first
 
@@ -63,7 +81,7 @@ In practice, that means:
 
 If you've cleaned, glued, and kept your hands off, and small islands still lift, these are the next things to try. All are from Bambu's own troubleshooting page:
 
-- **Add a brim** to small parts. A brim adds contact area, which is exactly what tiny tail links are missing.
+- **Add a brim** to small parts. A brim adds contact area, which is exactly what tiny tail links are missing. It's what fixed my dog.
 - **Raise the bed temperature a few degrees.** Higher bed temperatures generally mean stronger adhesion. Don't go too far with PLA and PETG, though, or you'll get elephant's foot and clog risk.
 - **Use a slightly thicker first layer** (Bambu suggests 0.25 mm layer height and 0.5 mm line width) if problems persist.
 
@@ -71,10 +89,10 @@ It also helps to match the plate to the filament. My [textured PEI vs smooth PEI
 
 ## Quick checklist before a print-in-place job
 
-1. Wash the plate with dish soap and warm water, rinse, and dry it.
-2. Handle it only by the edges from then on.
-3. Add a thin layer of PVA glue stick where the small parts will sit.
-4. Add a brim to any small or thin islands.
+1. Look at the first layer in the slicer. If the model meets the plate as lots of small separate pieces, turn on a brim.
+2. Wash the plate with dish soap and warm water, rinse, and dry it.
+3. Handle it only by the edges from then on.
+4. Add a thin layer of PVA glue stick where the small parts will sit.
 5. Watch the first few layers, and stop the print the moment a part shifts.
 
 Flexi toys are a great way to find adhesion problems, because they have so many small footprints. Get them to print cleanly and your functional parts will stick too. For another multi-color flexi print, see the [4-color flexi unicorn on the Creator 5 Pro](/posts/flexi-unicorn-multicolor-creator-5-pro/).
