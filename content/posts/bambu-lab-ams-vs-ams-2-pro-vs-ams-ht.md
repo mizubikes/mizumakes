@@ -1,7 +1,7 @@
 ---
 title: "AMS vs AMS 2 Pro vs AMS HT: Differences and Which to Buy"
 date: 2026-11-06
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 description: "Bambu Lab AMS vs AMS 2 Pro vs AMS HT compared on drying limits, spool count, filament support, and cost per slot, so you can pick the right setup."
 slug: bambu-lab-ams-vs-ams-2-pro-vs-ams-ht
 categories: ["Accessories"]
@@ -21,7 +21,7 @@ For most people choosing between the **Bambu Lab AMS vs AMS 2 Pro vs AMS HT**, t
 **AMS vs AMS 2 Pro, the short version:** both hold four spools. The AMS 2 Pro adds a heater that dries filament up to 65°C, a brushless servo feed motor that Bambu says feeds about 60% faster, and ceramic filament inlets. The original AMS keeps filament dry with desiccant but can't dry a spool that's already wet.
 
 
-**From my bench:** I run an AMS on my P1S, and honestly I use it more for convenience than for multi-color: I load a few rolls and don't have to worry about swapping filament mid-print.
+**From my bench:** my P1S runs the original AMS (version 1), and I think it's great for two things. One is multi-material prints. The other is big prints that might run out of filament: I keep a backup roll loaded so the print doesn't stop when a spool runs out. I buy Bambu filament when it's on sale, mainly because it works smoothly with my Bambu setup: the spools have RFID tags, so the AMS on my P1S knows which filament is loaded.
 
 ## What is the actual difference between AMS, AMS 2 Pro, and AMS HT?
 

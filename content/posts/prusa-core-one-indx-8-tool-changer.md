@@ -1,7 +1,7 @@
 ---
 title: "Prusa INDX Reviews: What Testers Found, and Why It's on My List"
 date: 2026-08-19
-lastmod: 2026-11-15
+lastmod: 2026-12-22
 draft: false
 description: "Prusa CORE One+ INDX review roundup: what Tom's Hardware and TechRadar found on speed, purge waste, and problems, plus current prices and why it's on my list."
 tags: ["prusa", "core one", "indx", "toolchanger", "multi-material", "bondtech"]
@@ -17,6 +17,8 @@ cover:
 I don't need a printer that goes faster. The one I have now is fine on speed. What I keep bumping into is a wall the machine can't get past no matter how good my profiles are: one nozzle, one melt zone, one material at a time. Every color change is a purge. Mixing a flexible part with a rigid one in the same print is a non-starter. Different nozzle sizes in one job? Forget it.
 
 That's the wall the Prusa INDX walks straight through, and it's the first upgrade in a while that's made me seriously reconsider what I'm printing on. It's also, right now, in the middle of a bumpy launch — which is exactly why it's on my shortlist and not in my cart.
+
+**From my bench:** I've printed on a Prusa Core One, and it works great: it's quiet and fast. The catch is the premium price, especially once you add the INDX tool changer. That's more than I'm willing to spend on my personal printer, even though I wish I had all 8 toolheads.
 
 ## What the INDX actually is
 
