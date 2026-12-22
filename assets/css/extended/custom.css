@@ -367,3 +367,20 @@ body:has(.mb-hero) .mb-hero { grid-template-columns: minmax(0, 1fr) 420px; gap: 
 .mm-author-text p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--content); }
 .mm-author-text .mm-author-name { font-weight: 700; margin-bottom: 2px; }
 .mm-author-text a { text-decoration: underline; }
+
+/* Category pages laid out like the homepage */
+.mb-hub-head { margin: 0.25rem 0 1.25rem; }
+.mb-hub-title { font-size: 32px; font-weight: 700; line-height: 1.2; margin: 0; }
+.mb-section-intro { margin: -0.25rem 0 1rem; color: var(--secondary); font-size: 15px; line-height: 1.55; max-width: 760px; }
+.mb-section-intro a { text-decoration: underline; }
+.mb-follow-band { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.5rem 1.75rem; margin: 0 0 2.5rem; background: rgba(0, 168, 107, 0.07); border: 1px solid rgba(0, 168, 107, 0.22); border-radius: 8px; }
+.mb-follow-title { font-size: 17px; font-weight: 600; color: var(--primary); margin-bottom: 0.25rem; }
+.mb-follow-sub { font-size: 14px; color: var(--secondary); line-height: 1.5; }
+.mb-follow-btn { display: inline-flex; align-items: center; gap: 0.5rem; flex-shrink: 0; padding: 0.65rem 1.25rem; background: #00a86b; color: #fff; font-size: 14px; font-weight: 600; border-radius: 6px; text-decoration: none; white-space: nowrap; }
+.mb-follow-btn:hover { background: #008f5b; color: #fff; }
+.mb-follow-btn svg { display: block; }
+@media (max-width: 768px) {
+  .mb-hub-title { font-size: 26px; }
+  .mb-follow-band { flex-direction: column; align-items: flex-start; padding: 1.25rem; }
+  .mb-follow-btn { width: 100%; justify-content: center; }
+}

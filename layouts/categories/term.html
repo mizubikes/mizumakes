@@ -1,0 +1,42 @@
+{{- define "main" }}
+{{- /* Category page laid out like the homepage: title, hero (newest indexed post + 4 more),
+       optional deal/filament strip, curated groups (front matter `groups`: title, intro,
+       posts = list of slugs), the YouTube band, then every remaining post. */ -}}
+{{- $all := .Pages.ByDate.Reverse -}}
+{{- $indexed := slice -}}
+{{- range $all }}{{ if ne .Params.robotsNoIndex true }}{{ $indexed = $indexed | append . }}{{ end }}{{ end -}}
+{{- $featured := index $indexed 0 -}}
+{{- $secondary := slice -}}
+{{- if gt (len $indexed) 1 }}{{ $secondary = after 1 $indexed | first 4 }}{{ end -}}
+{{- $used := slice -}}
+{{- with $featured }}{{ $used = $used | append . }}{{ end -}}
+{{- range $secondary }}{{ $used = $used | append . }}{{ end -}}
+{{- $bySlug := dict -}}
+{{- range $all }}{{ $bySlug = merge $bySlug (dict (path.Base (strings.TrimSuffix "/" .RelPermalink)) .) }}{{ end -}}
+
+<header class="mb-hub-head">
+  <h1 class="mb-hub-title">{{ .Title }}</h1>
+</header>
+
+{{- partial "mm-hero.html" (dict "featured" $featured "secondary" $secondary "heading" "h2") }}
+
+{{- if .Params.deals_strip }}{{ partial "deals/home-strip.html" . }}{{ end }}
+{{- if .Params.filament_strip }}{{ partial "filament/home-strip.html" . }}{{ end }}
+
+{{- $groups := .Params.groups | default slice -}}
+{{- $bandShown := false -}}
+{{- range $i, $g := $groups }}
+  {{- $pages := slice -}}
+  {{- range $g.posts }}{{ with index $bySlug . }}{{ if not (in $used .) }}{{ $pages = $pages | append . }}{{ $used = $used | append . }}{{ end }}{{ end }}{{ end -}}
+  {{ partial "mm-section.html" (dict "title" $g.title "pages" $pages "intro" $g.intro) }}
+  {{- if and $pages (not $bandShown) }}{{ partial "yt-band.html" . }}{{ $bandShown = true }}{{ end }}
+{{- end }}
+
+{{- $rest := slice -}}
+{{- range $all }}{{ if not (in $used .) }}{{ $rest = $rest | append . }}{{ end }}{{ end -}}
+{{ partial "mm-section.html" (dict "title" (cond (gt (len $groups) 0) (printf "More %s" .Title) (printf "More %s posts" .Title)) "pages" $rest) }}
+
+{{- if not $bandShown }}{{ partial "yt-band.html" . }}{{ end }}
+
+<div class="mb-all-posts"><a href="/posts/">All posts &rarr;</a></div>
+{{- end }}

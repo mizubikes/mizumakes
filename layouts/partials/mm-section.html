@@ -1,0 +1,23 @@
+{{- /* Card section like the homepage. Args: title, pages, more (url or ""), intro (markdown, optional). */ -}}
+{{- if .pages }}
+<div class="mb-section">
+  <div class="mb-section-header">
+    <span class="mb-section-title">{{ .title }}</span>
+    {{- with .more }}<a href="{{ . }}" class="mb-section-more">View all &rarr;</a>{{ end }}
+  </div>
+  {{- with .intro }}<p class="mb-section-intro">{{ . | markdownify }}</p>{{ end }}
+  <div class="mb-card-grid">
+    {{- range .pages }}
+    <a href="{{ .RelPermalink }}" class="mb-card">
+      {{- if .Params.cover.image }}
+      <img src="{{ .Params.cover.image }}" alt="{{ .Params.cover.alt | default .Title }}" loading="lazy">
+      {{- end }}
+      <div class="mb-cat">{{- with .Params.tags }}{{ range first 1 . }}{{ . | upper }}{{ end }}{{- end }}</div>
+      <div class="mb-card-title">{{ .Title | safeHTML }}</div>
+      <div class="mb-card-excerpt">{{ with .Description }}{{ . | plainify | truncate 110 }}{{ else }}{{ .Summary | plainify | htmlUnescape | truncate 110 }}{{ end }}</div>
+      <div class="mb-card-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}

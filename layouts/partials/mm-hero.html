@@ -1,0 +1,32 @@
+{{- /* Hero like the homepage: one big post + up to 4 side cards.
+       Args: featured, secondary (slice), heading ("h1" or "h2"). */ -}}
+{{- $f := .featured -}}
+{{- $h := .heading | default "h2" -}}
+{{- with $f }}
+<div class="mb-hero">
+  <a href="{{ .RelPermalink }}" class="mb-hero-main">
+    {{- with .Params.cover.image }}
+    <img src="{{ . }}" alt="{{ $f.Params.cover.alt | default $f.Title }}" loading="eager">
+    {{- end }}
+    <div class="mb-hero-overlay">
+      <div class="mb-hero-cat">{{- with .Params.tags }}{{ range first 1 . }}{{ . | upper }}{{ end }}{{- end }}</div>
+      {{ printf "<%s class=\"mb-hero-title\">%s</%s>" $h (.Title | htmlEscape) $h | safeHTML }}
+      <div class="mb-hero-meta">{{ .Date.Format "January 2006" }} &middot; {{ .ReadingTime }} min read</div>
+    </div>
+  </a>
+  <div class="mb-hero-sidebar">
+    {{- range $.secondary }}{{ $p := . }}
+    <a href="{{ .RelPermalink }}" class="mb-side-card">
+      {{- with .Params.cover.image }}
+      <img src="{{ . }}" alt="{{ $p.Params.cover.alt | default $p.Title }}" loading="lazy">
+      {{- end }}
+      <div class="mb-side-info">
+        <div class="mb-cat">{{- with .Params.tags }}{{ range first 1 . }}{{ . | upper }}{{ end }}{{- end }}</div>
+        <div class="mb-side-title">{{ .Title | safeHTML }}</div>
+        <div class="mb-side-date">{{ .Date.Format "Jan 2" }}</div>
+      </div>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
