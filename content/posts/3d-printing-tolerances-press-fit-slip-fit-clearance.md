@@ -46,7 +46,7 @@ The table below is my synthesis of published starting values for a 0.4 mm nozzle
 | Slip / sliding | +0.2 to +0.4 mm | Shafts, sliders, drawers |
 | Loose / free | +0.4 to +0.6 mm | Bolt clearance, parts that must drop in |
 
-**The gaps I actually use:** my starting gaps, in inches, are about 0.003 in (0.08 mm) for a press fit, 0.006 in (0.15 mm) for snug, 0.010 in (0.25 mm) for slip and 0.020 in (0.5 mm) for loose. Those are total gaps, hole minus pin, and even the press fit is a small positive gap rather than interference, because printed holes come out a little undersize. They're starting points, not rules: they vary with the part's geometry and the material, so I adjust from there.
+**The gaps I actually use:** my starting gaps, in inches, are about 0.003 in (0.08 mm) for a press fit, 0.006 in (0.15 mm) for snug, 0.010 in (0.25 mm) for slip and 0.020 in (0.5 mm) for loose. Those are total gaps, hole minus pin, and even the press fit is a small positive gap rather than interference, because printed holes come out a little undersize. They're starting points, not rules: they vary with the part's geometry and the material, so I adjust from there. When a fit really matters, I sometimes print just a small section of the part first to check it before committing to the whole print.
 
 The sources disagree, which is a useful reminder that these are ranges. One guide gives −0.1 to −0.2 mm for a press fit, 0 to +0.1 for a snug push, and +0.2 to +0.4 for a sliding fit. Another gives −0.05 to 0 for a press fit and +0.2 to +0.3 for a slide. A print-service guide that doesn't assume hole compensation lists 0.2 to 0.3 mm for a press fit and 0.4 to 0.6 mm for a slip fit, and that works because FDM holes print small, so the positive CAD gap closes up.
 
