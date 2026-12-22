@@ -6,10 +6,10 @@ slug: diy-reaction-pod-part-1
 categories: ["Projects"]
 tags: ["electronics", "reaction tester", "translucent PLA", "ESP32"]
 cover:
-  image: reaction-tester-lit.webp
+  image: /posts/diy-reaction-pod-part-1/reaction-tester-lit.webp
   alt: "My 3D-printed reaction pod: a black PLA case with a translucent PLA light ring, lit orange and green"
   caption: "Photo: MizuMakes"
-  relative: true
+  relative: false
 draft: false
 ---
 

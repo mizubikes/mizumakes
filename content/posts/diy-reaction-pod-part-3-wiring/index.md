@@ -6,10 +6,10 @@ slug: diy-reaction-pod-part-3-wiring
 categories: ["Projects"]
 tags: ["electronics", "reaction tester", "ESP32", "wiring"]
 cover:
-  image: reaction-pod-wiring-cover.webp
+  image: /posts/diy-reaction-pod-part-3-wiring/reaction-pod-wiring-cover.webp
   alt: "Wiring diagram for my DIY reaction pod: XIAO ESP32-C6, GY-291 accelerometer, 16-LED ring, LiPo and slide switch"
   caption: "Diagram: MizuMakes"
-  relative: true
+  relative: false
   hiddenInSingle: true
 draft: false
 ---
