@@ -1,7 +1,7 @@
 ---
 title: "P1S AMS Combo vs AMS 2 Pro Combo vs P2S Combo: Which to Buy"
 date: 2026-07-20
-lastmod: 2026-12-03
+lastmod: 2026-12-22
 draft: false
 description: "P1S AMS combo vs P1S AMS 2 Pro combo vs P2S combo at December 2026 prices. Why the first-gen AMS combo is a trap, and whether the P2S is worth the extra $140."
 tags: ["bambu lab", "p1s", "p2s", "ams 2 pro", "3d printer buying guide"]
@@ -97,7 +97,7 @@ So:
 
 **Get the P1S AMS 2 Pro combo at $509 if** you're price-sensitive, you're comfortable dialing in a flow ratio once per filament, or you're adding a second machine to a setup where you already know your profiles. Manual flow calibration is ten minutes of work, not a skill barrier.
 
-**Get the P1S solo at $349 if** you genuinely only print single-color functional parts. That's most of what comes off my machines, and $349 is the cheapest credible path to an enclosed CoreXY. Just be honest with yourself about whether "I'll never need multicolor" survives contact with your first year of printing — because upgrading later costs $299 instead of $160.
+**Get the P1S solo at $349 if** you genuinely only print single-color functional parts. That's most of what comes off my machines. These days my P1S gets the large prints that need one material, or two at most, like PETG with a support material only at the interface layers, while multicolor work goes to my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/). And $349 is the cheapest credible path to an enclosed CoreXY. Just be honest with yourself about whether "I'll never need multicolor" survives contact with your first year of printing — because upgrading later costs $299 instead of $160.
 
 **Get neither if** you don't need an enclosure. The A1 at $299 or the A1 Mini at $219 handles PLA and PETG for a lot less, and an enclosure you don't need is a cooling problem, not a feature.
 

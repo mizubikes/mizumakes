@@ -1,7 +1,7 @@
 ---
 title: "How to Print Multiple Colors on the Flashforge Creator 5 Pro"
 date: 2026-11-08
-lastmod: 2026-11-14
+lastmod: 2026-12-22
 description: "Step-by-step multi-color printing on the Flashforge Creator 5 Pro: calibration, loading filament, assigning colors in Flash Studio, the prime tower, and toolhead mapping."
 slug: creator-5-pro-multicolor-printing-guide
 categories: ["How-To"]
@@ -19,6 +19,8 @@ draft: false
 **Short answer:** to print multiple colors on the Flashforge Creator 5 Pro, load each color into its own toolhead, then set that toolhead's material and color on the printer's screen. In Flash Studio, assign colors to the model and slice with the prime tower on. When you send the job, map each slicer color to the matching toolhead. The printer swaps whole toolheads instead of unloading and reloading filament, so there's no long purge between colors.
 
 I came to the Creator 5 Pro from a [Bambu P1S with an AMS](/posts/bambu-p1s-review-1000-hours/), and the multi-color workflow is different enough that it's worth walking through. This is the setup I'm using, and the example throughout is a four-color flexi unicorn I painted in Flash Studio. The full build is in my [flexi unicorn project post](/posts/flexi-unicorn-multicolor-creator-5-pro/). If you're still deciding on the printer, I covered [why I chose the Creator 5 Pro over the Bambu H2D](/posts/why-i-chose-flashforge-creator-5-pro/).
+
+**My take:** I think the Creator 5 Pro is an incredible deal: four toolheads with a heated chamber, and I got mine on sale for $749 over Black Friday. The tool changes are faster than I expected, so swapping heads doesn't drag out a multicolor print. It gets my multicolor jobs, like the parts for my soccer rebound project and colorful toys for my kids. Large prints that need one material, or two at most, still go on my P1S.
 
 ## How multi-color works on a toolchanger (and why it wastes less)
 
@@ -46,6 +48,8 @@ Månsson skipped it after a firmware update and saw fine text get noticeably wor
 ## Step 2: Load filament and set material and color on the printer
 
 The Creator 5 Pro has no RFID, so the printer doesn't know what you loaded until you tell it. Load each spool into its toolhead, then set the **material type** and an approximate **color** for that toolhead on the touchscreen.
+
+This is my one real gripe with the Creator 5 Pro. Swapping filament doesn't take long, but it isn't very automated: the toolhead has to heat up first, and sometimes I have to give the filament a little push to make sure it feeds in properly. I wish that part were quicker and more hands-off.
 
 Get the material type right. If the material in your sliced file doesn't match what's set on the printer, the print won't start. Månsson hit this with PP, which had no preset on the machine, and had to pick the closest material instead. The color on the screen only helps you map toolheads later, but the material type is enforced.
 
@@ -129,10 +133,13 @@ One limit: you can't mix nozzle sizes in a single print. The slicer has no way t
 | Color boundaries don't line up | Toolhead offsets out of date | Rerun toolhead calibration, especially after firmware updates |
 | Wisps of one color on another | Wet filament or ooze from a parked head | Dry the spool; keep the prime tower on |
 | MakerWorld 3MF won't slice right | Built for a Bambu printer | Reselect printer, plate, and filament profiles |
+| Repeated clogs | Old, brittle filament | Swap in a fresh spool before you take the hotend apart |
 | Mess under the bed | Startup purge has nowhere to go | Print a purge bin and empty it regularly |
 | More waste than expected | Many color changes per layer | Group accent colors into fewer layers; check tower settings |
 
-If you're still shopping, here's the [Flashforge Creator 5 Pro](https://www.amazon.com/s?k=Flashforge+Creator+5+Pro&tag=mizubikes-web-20), and my [deal breakdown against the H2D, INDX, U1, and P2S](/posts/flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s/) covers pricing.
+**My Creator 5 Pro kept clogging, and it wasn't the printer.** It was an old spool of PLA that had been sitting in my garage for a long time and had gone brittle. I replaced it with a fresh spool and the clogs stopped. If you're getting clogs, check the filament before you take the hotend apart.
+
+If you're still shopping, here's the [Flashforge Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro), and my [deal breakdown against the H2D, INDX, U1, and P2S](/posts/flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s/) covers pricing.
 
 ## Sources
 
