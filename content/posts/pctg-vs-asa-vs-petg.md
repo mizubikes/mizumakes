@@ -1,6 +1,7 @@
 ---
 title: "PCTG vs ASA vs PETG for Functional and Outdoor Parts"
 date: 2026-11-15
+lastmod: 2026-12-22
 description: "PCTG vs ASA vs PETG compared on data-sheet heat deflection, impact, UV and chemical resistance, printability, and cost per kg, plus who should pick which."
 slug: pctg-vs-asa-vs-petg
 categories: ["Materials"]
@@ -16,6 +17,8 @@ draft: false
 *MizuMakes may earn a commission from links in this post.*
 
 In a PCTG vs ASA vs PETG decision, the split is simple. ASA is for parts that live in sun and heat. PCTG is for parts that get hit, flexed, or wiped down with chemicals indoors. PETG is for everything that doesn't need either. They aren't interchangeable. Each one wins on a different property, and the data sheets show where.
+
+**From my bench:** PETG is what I use most for parts that need to hold up, as long as they live indoors and don't need UV resistance. When a part is going outside, I switch to ASA. ASA isn't as easy to get a good print with as PETG, so I only use it when the part needs it, and I print it on my [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) for the heated chamber.
 
 The usual caveat applies. TDS numbers come from ideal specimens, and printed parts land lower, especially across layers (the Z axis). I'll use TDS values for a like-for-like comparison, then add independent printed-part tests where they exist.
 

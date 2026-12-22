@@ -1,6 +1,7 @@
 ---
 title: "PLA vs PETG vs ASA for Outdoor Prints: Pick by the Numbers"
 date: 2026-11-01
+lastmod: 2026-12-22
 description: "PLA, PETG, or ASA for outdoor parts? Compare glass transition, HDT, Z-axis strength, print settings, and price per kg from data sheets."
 slug: pla-vs-petg-vs-asa-outdoor-prints
 categories: ["Materials"]
@@ -16,6 +17,8 @@ draft: false
 *MizuMakes may earn a commission from links in this post.*
 
 Outdoor parts fail in three ways: they soften in the sun, they crack from UV and moisture over months, or they creep under a steady load until they sag. PLA, PETG, and ASA each handle those three differently. The data sheets let you rank them, even though no data sheet gives you a service life.
+
+**From my bench:** PETG is what I use most for parts that need to hold up, as long as they live indoors and don't need UV resistance. When a part is going outside, I switch to ASA. ASA isn't as easy to get a good print with as PETG, so I only use it when the part needs it, and I print it on my [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) for the heated chamber.
 
 All the numbers below are manufacturer TDS values from ideal test specimens. Printed parts land lower, and the layer-to-layer (Z) direction lands lowest.
 

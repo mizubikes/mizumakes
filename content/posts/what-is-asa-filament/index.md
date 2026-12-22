@@ -1,6 +1,7 @@
 ---
 title: "What Is ASA Filament? When to Switch From PETG Outdoors"
 date: 2026-04-14
+lastmod: 2026-12-22
 description: "ASA filament is the go-to material for outdoor 3D prints. Here's what it is, why it beats PETG outdoors, and what you need to print it successfully."
 tags: ["filament", "ASA", "outdoor printing"]
 categories: ["Materials"]
@@ -71,6 +72,8 @@ The low cooling fan setting is important — ASA needs to cool slowly and evenly
 ---
 
 ## When Should You Switch from PETG to ASA?
+
+My own rule is simple: PETG for parts that need to hold up indoors, ASA once a part is going outside. ASA isn't as easy to print well as PETG, so I only reach for it when the part needs it, and I print it on my [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) for the heated chamber.
 
 Use ASA when your part:
 - Lives outdoors permanently (garden, yard, exterior fixtures)
