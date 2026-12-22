@@ -139,7 +139,7 @@ One limit: you can't mix nozzle sizes in a single print. The slicer has no way t
 
 **My Creator 5 Pro kept clogging, and it wasn't the printer.** It was an old spool of PLA that had been sitting in my garage for a long time and had gone brittle. I replaced it with a fresh spool and the clogs stopped. If you're getting clogs, check the filament before you take the hotend apart.
 
-If you're still shopping, here's the [Flashforge Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro), and my [deal breakdown against the H2D, INDX, U1, and P2S](/posts/flashforge-creator-5-pro-deal-vs-h2d-indx-u1-p2s/) covers pricing.
+If you're still shopping, here's the [Flashforge Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro), and here's [why I chose it over the Bambu H2D](/posts/why-i-chose-flashforge-creator-5-pro/).
 
 ## Sources
 
