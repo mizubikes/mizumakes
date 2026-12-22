@@ -1,8 +1,8 @@
 ---
-title: "DIY Reaction Pod: A 3D-Printed, BlazePod-Style Trainer"
+title: "DIY Reaction Pod, Part 1: 3D Printing a BlazePod-Style Trainer"
 date: 2026-12-21
 description: "I built a DIY reaction pod: a black and translucent PLA case, a 16-LED ring and an accelerometer that senses hits. Slap it on a wall or bolt it to a soccer rebound board."
-slug: 3d-printed-reaction-tester
+slug: diy-reaction-pod-part-1
 categories: ["Projects"]
 tags: ["electronics", "reaction tester", "translucent PLA", "ESP32"]
 cover:
@@ -11,6 +11,11 @@ cover:
   caption: "Photo: MizuMakes"
 draft: false
 ---
+
+> **DIY Reaction Pod series**
+> 1. **3D printing the pod** (this post)
+> 2. Programming: firmware, games and the iPhone app *(coming soon)*
+> 3. Wiring: the XIAO, accelerometer, LED ring and battery *(coming soon)*
 
 This is a reaction pod I'm building: a DIY take on BlazePod-style trainers. When the ring lights up, you hit the pod. An accelerometer inside senses the hit, and the time shows up in the app on my phone.
 
@@ -58,7 +63,9 @@ The case is 80 × 60 × 30 mm with 3 mm walls, in four parts:
 - **Base plate:** cradles the battery and the microcontroller, with standoffs for the accelerometer board
 - **Screws:** self-tapping screws straight into the plastic, with no heat-set inserts
 
-## The electronics
+## What's inside
+
+The full wiring is coming in Part 3. Here's the short version:
 
 | Part | Job |
 |---|---|
@@ -68,7 +75,7 @@ The case is 80 × 60 × 30 mm with 3 mm walls, in four parts:
 | 3.7 V 1100 mAh LiPo | Power, charged over the XIAO's USB-C port |
 | 0.5 A slide switch | On/off, and a hard cutoff for storage |
 
-On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count.
+On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count. How that works in code is in Part 2.
 
 ## What I learned
 
@@ -80,4 +87,4 @@ On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigge
 
 Pods 2 to 4 are waiting on parts. After that, the pods will link to each other wirelessly so the app can run multi-pod games: random targets, sequences, and two-player colors. I'm also designing a floating front face with a microswitch for wall mode.
 
-More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).
+Part 2 covers the programming: the hit detection, the games and the iPhone app. Part 3 covers the wiring. More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).
