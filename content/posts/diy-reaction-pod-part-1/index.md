@@ -17,7 +17,7 @@ draft: false
 
 > **DIY Reaction Pod series**
 > 1. **3D printing the pod** (this post)
-> 2. Programming: firmware, games and the iPhone app *(coming soon)*
+> 2. [Programming: firmware, games and the iPhone app](/posts/diy-reaction-pod-part-2-programming/)
 > 3. [Wiring: the XIAO, accelerometer, LED ring and battery](/posts/diy-reaction-pod-part-3-wiring/)
 
 This is a reaction pod I'm building: a DIY take on BlazePod-style trainers. When the ring lights up, you hit the pod. An accelerometer inside senses the hit, and the time shows up in the app on my phone.
@@ -82,7 +82,7 @@ The full wiring, with a diagram, is in [Part 3](/posts/diy-reaction-pod-part-3-w
 | [3.7 V 1100 mAh LiPo (EEMB LP603449)](https://www.amazon.com/s?k=EEMB+LP603449&tag=mizubikes-web-20) | Power, charged over the XIAO's USB-C port |
 | 0.5 A slide switch | On/off, and a hard cutoff for storage |
 
-On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count. How that works in code is in Part 2.
+On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count. How that works in code is in [Part 2](/posts/diy-reaction-pod-part-2-programming/).
 
 ## What I learned
 
@@ -94,4 +94,4 @@ On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigge
 
 Pods 2 to 4 are waiting on parts. After that, the pods will link to each other wirelessly so the app can run multi-pod games: random targets, sequences, and two-player colors. I'm also designing a floating front face with a microswitch for wall mode.
 
-Part 2 covers the programming: the hit detection, the games and the iPhone app. [Part 3](/posts/diy-reaction-pod-part-3-wiring/) covers the wiring. More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).
+[Part 2](/posts/diy-reaction-pod-part-2-programming/) covers the programming: the hit detection, the games and the iPhone app. [Part 3](/posts/diy-reaction-pod-part-3-wiring/) covers the wiring. More of what's on my bench is in [my 3D printing setup](/posts/my-3d-printing-setup/).

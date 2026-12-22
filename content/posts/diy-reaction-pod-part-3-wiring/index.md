@@ -18,7 +18,7 @@ draft: false
 
 > **DIY Reaction Pod series**
 > 1. [3D printing the pod](/posts/diy-reaction-pod-part-1/)
-> 2. Programming: firmware, games and the iPhone app *(coming soon)*
+> 2. [Programming: firmware, games and the iPhone app](/posts/diy-reaction-pod-part-2-programming/)
 > 3. **Wiring** (this post)
 
 This is how pod 1 of my [DIY reaction pod](/posts/diy-reaction-pod-part-1/) is wired: a XIAO ESP32-C6, an ADXL345 accelerometer that senses hits, a 16-LED ring, and a LiPo with a slide switch. Everything fits in an 80 × 60 × 30 mm printed case, so the wiring has to be short and solid.
@@ -90,4 +90,4 @@ How the electronics are mounted changes what the accelerometer sees:
 - The GY-291 is screwed flat to the base plate with two M2.5 self-tapping screws.
 - The pod has to be bolted rigidly to whatever it's on. Foam tape, Velcro or a gasket soaks up the hit before the sensor sees it.
 
-How the pod turns accelerometer readings into hits is in Part 2, coming soon. The case these parts go into is in [Part 1](/posts/diy-reaction-pod-part-1/).
+How the pod turns accelerometer readings into hits is in [Part 2](/posts/diy-reaction-pod-part-2-programming/). The case these parts go into is in [Part 1](/posts/diy-reaction-pod-part-1/).
