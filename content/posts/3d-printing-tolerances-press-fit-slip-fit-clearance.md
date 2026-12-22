@@ -1,6 +1,7 @@
 ---
 title: "3D Printing Tolerances: Clearances for Press and Slip Fits"
 date: 2026-12-13
+lastmod: 2026-12-22
 description: "3D printing tolerances explained: clearance numbers for press fits, slip fits, and holes, plus slicer hole compensation and a test coupon method."
 slug: 3d-printing-tolerances-press-fit-slip-fit-clearance
 categories: ["Design"]
@@ -45,6 +46,8 @@ The table below is my synthesis of published starting values for a 0.4 mm nozzle
 | Slip / sliding | +0.2 to +0.4 mm | Shafts, sliders, drawers |
 | Loose / free | +0.4 to +0.6 mm | Bolt clearance, parts that must drop in |
 
+**The gaps I actually use:** my starting gaps, in inches, are about 0.003 in (0.08 mm) for a press fit, 0.006 in (0.15 mm) for snug, 0.010 in (0.25 mm) for slip and 0.020 in (0.5 mm) for loose. Those are total gaps, hole minus pin, and even the press fit is a small positive gap rather than interference, because printed holes come out a little undersize. They're starting points, not rules: they vary with the part's geometry and the material, so I adjust from there. When a fit really matters, I sometimes print just a small section of the part first to check it before committing to the whole print.
+
 The sources disagree, which is a useful reminder that these are ranges. One guide gives −0.1 to −0.2 mm for a press fit, 0 to +0.1 for a snug push, and +0.2 to +0.4 for a sliding fit. Another gives −0.05 to 0 for a press fit and +0.2 to +0.3 for a slide. A print-service guide that doesn't assume hole compensation lists 0.2 to 0.3 mm for a press fit and 0.4 to 0.6 mm for a slip fit, and that works because FDM holes print small, so the positive CAD gap closes up.
 
 The number to watch is per side versus diametral. A 5.00 mm pin in a 5.20 mm hole is 0.20 mm of diametral clearance, or 0.10 mm per side. Mixing the two conventions is the most common reason a copied clearance chart fails. For parts that move, Prusa suggests at least 0.3 mm as a first value, which for a pin means 0.3 mm per side. That is a conservative starting number for hinges and print-in-place work.
@@ -81,7 +84,7 @@ For anything that carries torque or gets reassembled, skip the press fit and use
 
 Print a small coupon first. Make a pin and a row of holes in 0.1 mm steps; one guide suggests holes from 9.8 to 10.4 mm with a 10 mm pin. Note which hole pushes in firmly and which slides freely, and record them as your press-fit and slip-fit numbers for that material. If the fit is wrong, adjust the dimension by 0.05 mm and reprint the coupon, not the long part.
 
-Measure rather than guess. A set of [digital calipers](https://www.amazon.com/s?k=digital+calipers&tag=mizubikes-web-20) resolves 0.01 mm, which is finer than the printer's accuracy. Also measure the actual pin or bearing you're mating to. Never assume a nominal size.
+Measure rather than guess. A set of digital calipers resolves 0.01 mm, which is finer than the printer's accuracy. Also measure the actual pin or bearing you're mating to. Never assume a nominal size.
 
 Two more design details: chamfer the leading edge about 0.5 mm so the parts self-align, and expect elephant's foot at the bottom. That bulge is 0.1 to 0.3 mm on the bottom one or two layers, so chamfer the bottom edge of any part that must seat flat.
 

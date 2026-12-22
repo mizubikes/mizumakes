@@ -1,6 +1,7 @@
 ---
 title: "3D Print Strength: Walls vs Infill vs Orientation"
 date: 2026-11-20
+lastmod: 2026-12-22
 description: "3D print strength comes from orientation, wall count, then infill. Learn wall counts, infill percentages, and layer-direction rules backed by real TDS numbers."
 slug: 3d-print-strength-walls-infill-orientation
 categories: ["Design"]
@@ -20,7 +21,7 @@ For 3D print strength, set the order of priority as orientation first, wall coun
 Below is how I'd choose those three variables for a real bracket, clip, or fixture, with data sheet numbers where they exist.
 
 
-**From my bench:** Most of what I print is functional (brackets, mounts and bike parts), and I run a 0.6 mm nozzle most of the time. It prints 30-40% faster than a 0.4 mm on a lot of models, and for functional parts I care more about speed and layer strength than fine surface detail. For big parts where strength matters more than looks, I switch to the 0.8 mm.
+**From my bench:** Most of what I print is functional (brackets, mounts and bike parts), and I run a 0.6 mm nozzle most of the time. It prints 30-40% faster than a 0.4 mm on a lot of models, and for functional parts I care more about speed and layer strength than fine surface detail. For big parts where strength matters more than looks, I switch to the 0.8 mm. On settings, I think walls add more strength than infill. For a part that needs a lot of strength, I usually run 5 walls.
 
 ## What Controls 3D Print Strength: Walls, Infill, or Orientation?
 

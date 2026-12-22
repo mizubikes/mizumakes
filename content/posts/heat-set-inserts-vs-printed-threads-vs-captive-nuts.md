@@ -1,7 +1,7 @@
 ---
 title: "Heat Set Inserts vs Printed Threads vs Captive Nuts"
 date: 2026-11-22
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 description: "Heat set inserts vs printed threads vs captive nuts: torque and pull-out data, M3 hole sizes, install temps, and which fastener fits each functional part."
 slug: heat-set-inserts-vs-printed-threads-vs-captive-nuts
 categories: ["Design"]
@@ -21,7 +21,7 @@ For most functional parts, heat set inserts vs printed threads vs captive nuts c
 The details matter more than the rule, though. Hole size, wall thickness, and print orientation decide whether an insert holds 150 kg or spins in place. Here is what the test data and design guides say.
 
 
-**My take:** I like heat-set inserts, with a few caveats from using them. You need plenty of wall around the hole, because an insert holds only through friction and grip between the brass and the plastic. That means it can still pull out, where an embedded square nut is locked in by its pocket. When they're done right, though, inserts look cleaner and don't rattle the way a loose captive nut can. Also watch the plastic around the hole while you set them: it softens and can flow, which can change the part's dimensions near the insert.
+**My take:** I like heat-set inserts, with a few caveats from using them. You need plenty of wall around the hole, because an insert holds only through friction and grip between the brass and the plastic. That means it can still pull out, where an embedded square nut is locked in by its pocket. When they're done right, though, inserts look cleaner and don't rattle the way a loose captive nut can. Also watch the plastic around the hole while you set them: it softens and can flow, which can change the part's dimensions near the insert. That's why my default is a captive nut whenever the design has room for one: it doesn't move the plastic around the way setting an insert does. When there isn't much room, like inside my [reaction pod](/posts/diy-reaction-pod-part-1/), I use self-tapping screws instead.
 
 ## Heat set inserts vs printed threads vs captive nuts: the short version
 
