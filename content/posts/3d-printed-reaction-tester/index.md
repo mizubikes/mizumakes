@@ -9,7 +9,7 @@ cover:
   image: reaction-tester-lit.webp
   alt: "My 3D-printed reaction pod: a black PLA case with a translucent PLA light ring, lit orange and green"
   caption: "Photo: MizuMakes"
-draft: true
+draft: false
 ---
 
 This is a reaction pod I'm building: a DIY take on BlazePod-style trainers. When the ring lights up, you hit the pod. An accelerometer inside senses the hit, and the time shows up in the app on my phone.
