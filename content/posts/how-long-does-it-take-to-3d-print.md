@@ -1,14 +1,14 @@
 ---
 title: "How Long Does It Take to 3D Print? Real Print Times"
 date: 2026-12-18
+lastmod: 2026-12-21
 description: "How long does it take to 3D print? Real FDM print times by part size, layer height, nozzle, and material, plus how to estimate before you slice."
 slug: how-long-does-it-take-to-3d-print
 categories: ["How-To"]
 tags: ["print time", "layer height", "volumetric flow", "slicer settings"]
 cover:
-  image: "/images/how-long-does-it-take-to-3d-print-cover.webp"
-  alt: "FDM 3D printer mid-print building a part layer by layer"
-  caption: "Photo: jraffin / Pixabay"
+  image: /posts/my-3d-printing-setup/printer.jpg
+  alt: "My Bambu Lab P1S with AMS, the printer behind most of my print-time numbers"
   relative: false
 draft: false
 ---
@@ -16,6 +16,8 @@ draft: false
 *MizuMakes may earn a commission from links in this post.*
 
 How long does it take to 3D print a functional part? On a modern CoreXY printer, expect about 20 minutes for a 20 mm cube, 1.5 to 3 hours for a palm-sized bracket, and 8 to 15 hours for a part that fills most of the plate. An older bed-slinger usually takes two to five times longer for the same part. Those figures assume 0.2 mm layers on a 0.4 mm nozzle. Layer height, nozzle size, and the material's melt rate can swing the number more than the printer's headline speed does.
+
+**Where I'm coming from:** my [Bambu P1S](/posts/bambu-p1s-review-1000-hours/) has about 1,200 hours on it, almost all of it functional parts: bike parts, things for my kids, fixes around the house. Since November it shares the bench with a [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/). The size tables below come from published calculators and guides. The nozzle, layer-height and failure notes come from my own printing.
 
 ## How long does it take to 3D print by part size?
 
@@ -47,7 +49,20 @@ That 30 minutes is a floor, not a forecast. The weight-based guide above puts a 
 
 Layer height is the biggest lever. Compared with 0.2 mm, one guide gives a multiplier of 1.6x for 0.12 mm and 0.71x for 0.28 mm. The same source's 50 g example runs 3.3 hours at 0.20 mm, 5.3 hours at 0.12 mm, and 2.1 hours at 0.32 mm. Halving layer height roughly doubles time because layer count doubles. A 60 mm tall part needs 300 layers at 0.2 mm and 600 at 0.1 mm.
 
+I only drop that low when the part is mostly looks. My [four-color flexi unicorn](/posts/flexi-unicorn-multicolor-creator-5-pro/), a 77 × 39 × 49 mm toy, printed at 0.10 mm layers on the Creator 5 Pro to keep the curves smooth and give the color boundaries more layers to land on. That costs time, so for functional parts I go straight back to 0.20 mm.
+
 A bigger nozzle helps more. A 0.6 mm nozzle at 0.4 mm layers can cut print time 50 to 60% against a 0.4 mm nozzle at 0.2 mm on large, plain parts. If your printer supports it, a [high-flow hotend or 0.6 mm hardened nozzle](https://www.amazon.com/s?k=Bambu+Lab+High+Flow+Hotend&tag=mizubikes-web-20) is a better speed upgrade than chasing acceleration numbers. Bambu says its high-flow nozzle can cut print time by up to 30%, tested with PLA Basic, 15% infill, and a 300 mm cube. That is a best case on a large part.
+
+My own number is more modest than that 50 to 60% best case. I keep hotends from 0.2 to 0.8 mm for my P1S, and I pick one per project rather than leaving one nozzle in for everything.
+
+![My P1S hotends in a stepped holder on the bench: 0.2, 0.4 and 0.8 mm hotends in their slots, with spares in the tray below](/images/bambu-hotend-nozzle-holder-0-2-to-0-8.webp)
+*My P1S hotends, labeled by nozzle size, in a holder next to the printer.*
+
+- **0.2 mm:** fine details and small parts that need crisp edges. It's the slowest, so it only goes in when detail is the point.
+- **0.4 and 0.6 mm:** everything in between. The [0.6 mm is my default](/posts/my-3d-printing-setup/) and prints a lot of my models 30 to 40% faster than the 0.4. The layer lines show a little more, which doesn't matter on a functional part.
+- **0.8 mm:** large projects, or faster work that doesn't need fine detail.
+
+More on how I pick and swap them in [why I keep 0.2 to 0.8 mm nozzles for my P1S](/posts/why-i-keep-different-nozzle-sizes-bambu-p1s/).
 
 There is a strength cost to going too thick. A common rule is to stay below about 75% of nozzle diameter, because above that the layers bond poorly and the part can split along layer lines. Layer adhesion is already the weak axis, so on a load-bearing part I would pick 0.2–0.24 mm on a 0.4 mm nozzle and save the 0.28 mm for hidden or jig parts.
 
@@ -78,6 +93,8 @@ Third-party filament often tops out lower than the vendor's own high-speed formu
 The slicer number covers motion and extrusion. Heat-up and cool-down come on top, and for engineering materials they are real. On the P2S, Bambu's wiki says the printer preheats for 5 minutes with a bed under 90 °C, and for 30 minutes at 90 °C or above, because it has no active chamber heater. Users commonly report waiting about 15 minutes, or until the chamber reaches roughly 50 °C for ABS. For ASA, one guide adds 30 to 60 minutes of cooling inside the closed chamber before removal. A 2-hour ASA part is closer to 3 hours of occupied printer. The warping mechanics are in [fixing ABS and ASA warping](/posts/fix-abs-asa-warping/).
 
 Drying is the other hidden block. Wet filament doesn't print slower, but it forces reprints, which is the most expensive time of all.
+
+A failed print costs more time than any slicer setting. My P1S has mostly been a hit-print-and-walk-away machine, and the failures I've had on it were filament problems that I caught by hand. The worst failure I've written up was adhesion: a [flexi dog whose tail segment let go](/posts/bed-adhesion-failure-glue-cleaning-skin-oils/) partway through, after which the printer spent the rest of the print laying spaghetti. For print-in-place parts with lots of small footprints, a washed plate and a thin coat of glue stick now come before I hit print.
 
 ## How can I estimate print time before slicing?
 

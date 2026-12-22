@@ -31,7 +31,7 @@ I have the full set: 0.2mm, 0.4mm, 0.6mm, and 0.8mm.
 
 The **0.6mm** is my go-to. It speeds up prints significantly — 30-40% faster on a lot of models — and unless I really need fine detail, most stuff still looks good. Layer lines are slightly more visible but for functional prints, who cares.
 
-The **0.2mm** comes out for small detailed parts where I need crisp edges. The **0.8mm** is great for big functional prints where strength matters more than looks.
+The **0.2mm** comes out for small detailed parts where I need crisp edges. The **0.8mm** is great for big functional prints where strength matters more than looks. I wrote up how I pick between them, with a photo of the hotends, in [why I keep 0.2 to 0.8 mm nozzles for my P1S](/posts/why-i-keep-different-nozzle-sizes-bambu-p1s/).
 
 ## Filament
 
@@ -42,6 +42,22 @@ If you're choosing between materials, start with [PLA vs PETG](/posts/pla-vs-pet
 ## Second Printer: Flashforge Creator 5 Pro
 
 In November 2026 I added a Flashforge Creator 5 Pro next to the P1S. It has four independent toolheads, a heated chamber, and a dedicated nozzle for each material, which suits the ASA and carbon-fiber nylon parts I've been printing more of. The P1S stays as the fast PLA and PETG machine. I wrote up the reasoning in [why I chose the Creator 5 Pro over the Bambu H2D](/posts/why-i-chose-flashforge-creator-5-pro/), and you can read [my P1S review after 1,000+ hours](/posts/bambu-p1s-review-1000-hours/) for how the first printer has held up.
+
+### What's loaded right now (December 2026)
+
+![The back of my Flashforge Creator 5 Pro with four spools hanging on it, feeding filament inlets 1 to 4: Panchroma translucent PLA top left, eSUN black PLA top right, white PLA bottom left and support material bottom right](creator-5-pro-filament-loaded.webp)
+
+The Creator 5 Pro's spools hang on the back of the printer, one per toolhead, each feeding its own numbered inlet. Right now the four toolheads have, going by the photo:
+
+- **Top left:** translucent PLA (Panchroma Translucent Natural)
+- **Top right:** black PLA (eSUN)
+- **Bottom left:** white PLA
+- **Bottom right:** support material
+
+Because each material stays loaded in its own toolhead, I can mix them in one print without unloading anything. The spools sit out in the open with no built-in drying, so anything that picks up moisture needs to come out of a dryer first. My [filament drying guide](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/) covers how. For how I set up multi-color jobs on this printer, see the [Creator 5 Pro multi-color guide](/posts/creator-5-pro-multicolor-printing-guide/).
+
+![My 3D-printed reaction tester: a black box with a translucent light ring in the lid, glowing orange in one shot and green in the other](printed-light-box.webp)
+*What the black and translucent PLA are doing right now: a reaction tester. The box is black PLA, and the LED ring shines through a translucent PLA ring in the lid as it changes color. An accelerometer inside senses the hit. The full build is in [DIY reaction pod, part 1](/posts/diy-reaction-pod-part-1/).*
 
 ## What's Next
 
