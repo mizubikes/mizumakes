@@ -1,6 +1,7 @@
 ---
 title: "Filament Drying Temperature Chart by Material"
 date: 2026-11-30
+lastmod: 2026-12-22
 description: "A filament drying temperature chart by material, built from Bambu, Prusa and Polymaker data, with times, spool limits, and dryer ceilings."
 slug: filament-drying-temperature-chart-by-material
 categories: ["Materials"]
@@ -16,6 +17,8 @@ draft: false
 *MizuMakes may earn a commission from links in this post.*
 
 The short version of any filament drying temperature chart: PLA around 45–55 °C, PETG around 55–65 °C, ASA and ABS around 70–85 °C, TPU 60–70 °C, PC 75–85 °C, and nylon or PA-CF 80–100 °C. Times run 4–12 hours depending on the material and how wet the spool is. The catch is that makers disagree by 10–20 °C for the same polymer, so the chart below shows each maker's numbers side by side instead of one "universal" value.
+
+**What I actually do:** I don't dry the PLA and PETG I print most often. They go straight from the spool onto the printer. I dry TPU when it starts stringing, and sometimes ABS and ASA, in a filament dryer box. The one time PLA gave me real trouble, it was an old spool that had sat in my garage for a long time and gone brittle, and it clogged my [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) until I swapped in a fresh one. So treat the numbers below as what to run when a spool needs it, not a step before every print.
 
 This matters for functional parts because water in the melt flashes to steam at the nozzle. That leaves voids and weak layer bonds, and layer adhesion is already the weak axis. Bambu's own data on PA6-CF is a good illustration: flexural strength is listed at 151 MPa versus 95 MPa, and modulus at 5460 versus 3560 MPa, between its dry and humid states. If you want the how-to on equipment, see [dryer box vs dehydrator vs heated bed](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/). This post is the numbers.
 

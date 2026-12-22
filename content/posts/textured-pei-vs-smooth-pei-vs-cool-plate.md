@@ -1,7 +1,7 @@
 ---
 title: "Textured PEI vs Smooth PEI vs Cool Plate: Which to Use"
 date: 2026-11-16
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 description: "Textured PEI vs smooth PEI vs cool plate: which build plate suits PLA, PETG, TPU, ABS and nylon, with bed temps and glue rules from the makers."
 slug: textured-pei-vs-smooth-pei-vs-cool-plate
 categories: ["Accessories"]
@@ -20,7 +20,10 @@ For most functional printing, textured PEI is the plate to own. It holds PLA and
 
 The naming below follows Bambu Lab's lineup, but the physics carries over to Prusa and most other spring-steel systems.
 
-**From my bench:** the bed temperatures and glue rules below come from Bambu and Prusa. The caveats about small footprints, cleaning and handling come from my own printing, including a print I lost on a textured plate.
+**From my bench:** textured PEI is the plate I use most, for PLA and PETG. On my P1S I sometimes switch to the engineering plate for ABS and ASA. My [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) still has only the textured PEI plate it came with, and that's where my ABS and ASA go now; I'll probably upgrade its plate eventually. I clean plates with dish soap and water, and when I need glue I use Bambu's liquid glue. The bed temperatures and glue rules in the table come from Bambu and Prusa.
+
+![A small pink gecko print sitting on the textured PEI plate in my Flashforge Creator 5 Pro](/images/gecko-textured-pei-creator-5-pro.webp)
+*A gecko print on my Creator 5 Pro's textured PEI plate, the only plate I have for it so far.*
 
 ## Textured PEI vs smooth PEI: what actually differs
 

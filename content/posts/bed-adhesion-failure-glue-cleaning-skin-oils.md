@@ -1,6 +1,7 @@
 ---
 title: "How Bad Bed Adhesion Ruins Prints, and How to Fix It"
 date: 2026-11-26
+lastmod: 2026-12-22
 description: "One part letting go of the plate can turn a print into spaghetti. Why small parts lose adhesion, and how glue, plate cleaning, and clean hands fix it."
 slug: bed-adhesion-failure-glue-cleaning-skin-oils
 categories: ["How-To"]
@@ -44,9 +45,11 @@ If a plate still won't hold after a good wash, Bambu suggests lightly scuffing t
 
 ## Fix 2: Use glue on the plate
 
+**When I glue:** not every print. I put glue down when the contact patch is very small, when a part covers a large portion of the plate, or when it stands on several legs that could get knocked over during the print. I used to use a glue stick, but it builds up on the plate quickly. Bambu's liquid glue is less messy and needs less cleaning, so that's what I use now. Between prints I clean my plates with dish soap and water.
+
 A thin layer of glue stick gives small parts much more grip. Prusa recommends a basic PVA glue stick and notes that glue also creates a protective separation layer, which helps with materials like PETG that can bond too hard to PEI. The glue washes off with dish soap and water, so it doesn't permanently change the plate. Use a plain PVA stick, not a "permanent" glue, and as Prusa puts it, "Don't put Superglue on your sheet!"
 
-Apply a thin, even coat over the area the parts will sit on, and let it dry before printing. A common pick is a [washable PVA glue stick](https://www.amazon.com/s?k=Elmers+disappearing+purple+glue+stick&tag=mizubikes-web-20). The purple kind dries clear, so you can see where you've already covered.
+Apply a thin, even coat over the area the parts will sit on, and let it dry before printing. A liquid glue spreads thinner than a stick, which is why it builds up less.
 
 ## Fix 3: Keep your hands off the print surface
 

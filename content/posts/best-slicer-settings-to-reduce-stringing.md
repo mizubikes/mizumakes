@@ -1,6 +1,7 @@
 ---
 title: "Best Slicer Settings to Reduce Stringing: Tuning Order"
 date: 2026-11-25
+lastmod: 2026-12-22
 description: "The best slicer settings to reduce stringing, in the order to change them: dry the spool, then temperature, retraction, travel, and wipe, with starting numbers."
 slug: best-slicer-settings-to-reduce-stringing
 categories: ["How-To"]
@@ -20,7 +21,7 @@ The best slicer settings to reduce stringing are, in order: dry the filament, lo
 For functional parts, stringing is mostly cosmetic until it isn't. Strings across a bearing bore, a sealing face, or a snap-fit clearance matter. So does the under-extrusion that over-aggressive retraction leaves behind. Here is a tuning order that treats it as a process-control problem.
 
 
-**From my bench:** Wet filament is the first thing I check. On multi-color prints on my Creator 5 Pro every string is a different color, so drying the filament before a job matters even more there.
+**From my bench:** TPU and PETG are the filaments that string the most for me. When TPU starts stringing, I dry it in a dryer box before I touch any slicer settings. I don't dry the PLA and PETG I print most of the time, so for PETG the slicer steps below are the ones to try.
 
 ## What actually causes stringing?
 

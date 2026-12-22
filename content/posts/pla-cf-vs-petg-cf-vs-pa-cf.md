@@ -1,6 +1,7 @@
 ---
 title: "PLA-CF vs PETG-CF vs PA-CF for Functional Parts"
 date: 2026-11-18
+lastmod: 2026-12-22
 description: "PLA-CF vs PETG-CF vs PA-CF compared on Bambu TDS numbers: heat resistance, Z-axis strength, moisture, settings, and which suits your part."
 slug: pla-cf-vs-petg-cf-vs-pa-cf
 categories: ["Materials"]
@@ -20,7 +21,7 @@ For PLA-CF vs PETG-CF vs PA-CF, the short answer is to pick by temperature and m
 One caveat before the numbers. I'm using Bambu Lab's data sheets because they publish the same test set for all three families. Other brands differ, and every TDS figure comes from ideal specimens. Printed parts land lower, and the Z axis (across layers) lands much lower.
 
 
-**From my bench:** I've been printing more carbon-fiber nylon (PA6-CF) lately, and it's a big reason I added a Creator 5 Pro. Abrasive filaments chew through brass, so I keep one toolhead set up with a hardened steel nozzle just for CF nylon instead of swapping nozzles between jobs. Nylon also has to come out of a dryer box, because that printer's spools hang outside with no built-in drying.
+**From my bench:** I've printed PA-CF (carbon-fiber nylon) on my [P1S](/posts/bambu-p1s-review-1000-hours/) with a hardened steel nozzle, for a part that needed more heat resistance because it sits in a device that runs warm. For parts that just need to hold up indoors, PETG is still what I use most.
 
 ## PLA-CF vs PETG-CF vs PA-CF: the numbers side by side
 

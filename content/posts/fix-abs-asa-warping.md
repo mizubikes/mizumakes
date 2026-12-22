@@ -1,6 +1,7 @@
 ---
 title: "Fix ABS and ASA Warping: Chamber, Bed, Fan Settings"
 date: 2026-12-09
+lastmod: 2026-12-22
 description: "How to fix ABS and ASA warping: chamber and bed temperatures from the data sheets, fan and brim settings, and design changes that keep corners flat."
 slug: fix-abs-asa-warping
 categories: ["How-To"]
@@ -20,7 +21,7 @@ To fix ABS and ASA warping, keep the whole part warm and stop it cooling unevenl
 The rest of this post covers why those steps work, what the data sheets say about each one, and which design changes stop you fighting the same corner lift on every print.
 
 
-**From my bench:** ASA is what I use for outdoor parts, like the custom headset spacer on my Factor road build. Warping control is one reason I added a Creator 5 Pro with a heated chamber next to my enclosed P1S: a warm chamber shrinks the temperature gradient between the cooling outer skin and the still-hot inside of the part, which is what makes ASA curl.
+**From my bench:** ASA is what I use for outdoor parts, like the custom headset spacer on my Factor road build. I print ABS and ASA on my [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) because it has a heated chamber. My P1S doesn't do as well with those materials: the layers don't bond to each other as well. On the Creator 5 Pro I start with glue on its textured PEI plate and add a brim only if a part needs it. Even with the heated chamber, I've seen a small amount of lifting on prints with a large surface area in ASA and ABS.
 
 ## Why do ABS and ASA warp?
 
