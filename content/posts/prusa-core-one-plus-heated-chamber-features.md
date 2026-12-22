@@ -1,6 +1,7 @@
 ---
 title: "Prusa CORE One+ Heated Chamber: What 55 °C Actually Unlocks"
 date: 2026-08-19
+lastmod: 2026-12-22
 draft: false
 description: "The Prusa CORE One+ has an actively heated 55 °C chamber. What that unlocks for ASA and nylon, what the + version added, and the honest trade-offs."
 tags: ["prusa", "core one", "core one plus", "heated chamber", "corexy", "enclosed printer"]
@@ -14,6 +15,8 @@ cover:
 ---
 
 If you've been circling the Prusa CORE One+, the feature everyone asks about first is the heated chamber — and it's the right thing to ask about, because it's the single biggest reason to pick this machine over an open-frame printer. But it's not the only thing worth knowing. Here's a plain-English tour of what the CORE One+ actually is, what the chamber buys you, and the smaller features that add up to a nicer machine to live with.
+
+**From my bench:** I've printed on a Prusa Core One, and it works great: it's quiet and fast. The catch is the premium price, especially once you add the INDX tool changer. That's more than I'm willing to spend on my personal printer, even though I wish I had all 8 toolheads.
 
 First, a naming knot to untangle, because it trips up almost everyone: **"CORE One+" and "CORE One Plus" are the same machine — the current standard model, not a pricier tier.** It replaced the original 2024 CORE One rather than sitting above it, and existing CORE One owners can upgrade to "+" spec cheaply (print the parts from Printables, or buy the small official kit). More on that below. And as of a mid-August 2026 lineup refresh, there's now a **CORE One+ (Gen 2)** with further tweaks — cleaner print starts, better surface finish, easier operation — so if you're buying new, confirm which revision you're looking at.
 
