@@ -1,6 +1,7 @@
 ---
 title: "How to Dry Filament: Dryer Box vs Dehydrator vs Heated Bed"
 date: 2026-11-02
+lastmod: 2026-12-22
 description: "Compare filament dryer boxes, food dehydrators, and printer heated beds on temperature ceiling, accuracy, and cost, with drying temps and times by material."
 slug: how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed
 categories: ["Materials"]
@@ -18,6 +19,8 @@ draft: false
 If you print brackets, enclosures, or anything that sees load, wet filament is a mechanical problem as well as a cosmetic one. Water absorbed into the plastic turns to steam in the hot end. Prusa's drying guide says high moisture content can cause low layer adhesion, blobs on the prints, and bubbling and smoke during extrusion. Layer adhesion is already the weak axis of an FDM part, and TDS numbers are measured on ideal specimens, so you don't want to give up more Z-strength to steam voids.
 
 There are three practical ways to dry a spool: a dedicated dryer box, a food dehydrator, or your printer's heated bed. What matters is whether the method reaches the temperature your material needs, holds it accurately, and moves humid air out.
+
+**What I actually do:** I don't dry the PLA and PETG I print most often. They go straight from the spool onto the printer. I dry TPU when it starts stringing, and sometimes ABS and ASA, in a filament dryer box. The one time PLA gave me real trouble, it was an old spool that had sat in my garage for a long time and gone brittle, and it clogged my [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) until I swapped in a fresh one. For the materials I do dry, a dryer box is what I use.
 
 ## What temperature does your material need?
 
