@@ -59,7 +59,7 @@ That's the lesson I'd pass on for any two-material print: don't count on the bon
 
 The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/), with the black and translucent PLA that are loaded on it right now: [eSUN black PLA](https://www.amazon.com/s?k=eSUN+PLA+black&tag=mizubikes-web-20) for the case and [Panchroma Translucent Natural PLA](https://www.amazon.com/s?k=Panchroma+PLA+Translucent+Natural&tag=mizubikes-web-20) for the 1.2 mm light ring. Each material has its own toolhead, so a two-color part like this doesn't need any filament swapping. Black blocks the light everywhere except the ring.
 
-<video src="printing-timelapse.mp4" controls muted playsinline preload="metadata" width="540" style="max-width:100%;height:auto"></video>
+<video src="printing-timelapse.mp4" poster="printing-timelapse-poster.webp" autoplay loop muted playsinline preload="metadata" width="720" style="max-width:100%;height:auto"></video>
 
 *From the Creator 5 Pro's camera: a plate of pod parts printing, with the flat base plates in front and the front shells growing behind them.*
 
