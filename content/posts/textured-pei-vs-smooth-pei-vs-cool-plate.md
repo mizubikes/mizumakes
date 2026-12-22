@@ -22,6 +22,9 @@ The naming below follows Bambu Lab's lineup, but the physics carries over to Pru
 
 **From my bench:** textured PEI is the plate I use most, for PLA and PETG. On my P1S I sometimes switch to the engineering plate for ABS and ASA. My [Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/) still has only the textured PEI plate it came with, and that's where my ABS and ASA go now; I'll probably upgrade its plate eventually. I clean plates with dish soap and water, and when I need glue I use Bambu's liquid glue. The bed temperatures and glue rules in the table come from Bambu and Prusa.
 
+![A small pink gecko print sitting on the textured PEI plate in my Bambu P1S](/images/gecko-textured-pei-p1s.webp)
+*A gecko print on the textured PEI plate in my P1S. This is the plate that stays in it most of the time.*
+
 ## Textured PEI vs smooth PEI: what actually differs
 
 Both surfaces are PEI, and PEI grips plastic when it is hot and lets go as it cools. The difference is contact area. A smooth sheet gives the first layer a flat surface to wet out against, so adhesion is high. Prusa's own documentation says its smooth sheet grips some filaments, like TPU and PETG, so hard that they can damage the sheet when removed. Powder-coated sheets suit PETG, CPE and TPU, which tend to over-adhere to smooth surfaces but release more easily from textured ones.
