@@ -1,7 +1,7 @@
 ---
 title: "How Much Does 3D Printer Filament Cost? Per Kg and Per Gram"
 date: 2026-10-25
-lastmod: 2026-11-15
+lastmod: 2026-12-22
 description: "What PLA, PETG, and ASA filament cost per kg and per gram, what a printed part really costs, and when the expensive spool is worth it. Prices update daily."
 categories: ["Materials"]
 tags: ["filament", "PLA", "PETG", "ASA", "prices"]
@@ -69,7 +69,7 @@ A 1kg spool of PLA is still a 1kg spool of PLA. The spread comes from a handful 
 
 **Packaging and drying.** Better vacuum sealing and desiccant mean less moisture out of the box. It matters more for PETG and nylon than for PLA.
 
-My take: for brackets, jigs, enclosures, and prototypes, the budget spools are fine. I pay more when I need color consistency across a batch, or a specific formula like matte PLA for parts that will be on camera.
+My take: for brackets, jigs, enclosures, and prototypes, the budget spools are fine. I pay more when I need color consistency across a batch, or a specific formula like matte PLA for parts that will be on camera. I've been using ELEGOO PLA and PETG for their low cost and consistent quality. I buy Bambu filament when it's on sale, mainly because it works smoothly with my Bambu setup: the spools have RFID tags, so the AMS on my P1S knows which filament is loaded.
 
 ---
 

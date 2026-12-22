@@ -1,7 +1,7 @@
 ---
 title: "PLA vs PETG: Strength, Heat Resistance, and Which to Use"
 date: 2026-04-14
-lastmod: 2026-11-15
+lastmod: 2026-12-22
 description: "PLA vs PETG compared with data-sheet numbers: heat resistance, stiffness, toughness, print settings, and price, plus which filament to use for which part."
 categories: ["Materials"]
 tags: ["filament", "PLA", "PETG"]
@@ -165,6 +165,8 @@ Resin isn't an alternative filament. It's a different kind of printer. Resin (MS
 ---
 
 ## My Recommended Filament Picks (Summary)
+
+**What I actually buy:** I've been using ELEGOO PLA and PETG for their low cost and consistent quality. I buy Bambu filament when it's on sale, mainly because it works smoothly with my Bambu setup: the spools have RFID tags, so the AMS on my P1S knows which filament is loaded.
 
 | Pick | Material | Best For | Store price today |
 |---|---|---|---|
