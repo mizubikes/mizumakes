@@ -1,6 +1,7 @@
 ---
 title: "TPU Printing Guide: Settings, Direct Drive, Brands"
 date: 2026-11-13
+lastmod: 2026-12-22
 description: "TPU printing guide with real settings: direct drive vs Bowden, retraction, speed, drying, and TDS-compared brands for functional parts."
 slug: tpu-printing-guide-settings-direct-drive-brands
 categories: ["Materials"]
@@ -28,6 +29,11 @@ TPU is the answer when a part has to flex, absorb impact, resist abrasion, or se
 
 It is the wrong choice for anything that needs to hold position under sustained load. A flexible part creeps, and a clamp or locating feature made from it will drift. Compression set is the number to watch. BigRep's TPU 98A data lists 35% compression set at 23 °C and 42% at 70 °C. That is one industrial grade, not a universal figure, but it shows that even a firm TPU does not fully spring back after being squeezed. If a gasket has to stay sealed for years under constant compression, test it.
 
+**From my bench:** my favorite TPU print so far is a small adapter that turns my air compressor into an inflator for my kids' backyard mini pool. It connects the pool's air valve to a brass ball valve and an air-hose quick-connect, so I can open and close the airflow at the valve.
+
+![A white TPU adapter printed to connect a mini pool's air valve to a brass ball valve and air-hose quick-connect from a compressor](/images/tpu-pool-inflator-adapter.webp)
+*My TPU adapter between the pool's air valve and a brass ball valve on the compressor hose.*
+
 Heat is the other limit. Prusament's 95A lists an HDT of 78.6 °C at 1.80 MPa. For engine-bay or hot-enclosure parts, look at the numbers before committing, and keep stiff, hot parts in something like the materials covered in our [PETG brand comparison](/posts/best-petg-filament-brands-functional-parts/) or ASA.
 
 ## Do you need direct drive for TPU?
@@ -54,7 +60,7 @@ Start from the manufacturer's sheet, then slow down. Here is the baseline I woul
 
 ## How do you dry TPU?
 
-TPU takes up moisture, and wet TPU shows up as pops, strings, and rough surfaces. Bambu's high-flow sheet gives 70 °C for 8 hours in a blast drying oven, or 80–90 °C for 12 hours on an X1-series heatbed. Polymaker also lists 70 °C for 8 hours. Some third-party guides say 50–55 °C for 4–6 hours, which is a gentler option if your dryer or spool is not rated for 70 °C. Bambu's spool material is rated to 90 °C, but a generic spool may not be, so check before you cook it. Details on equipment are in our [filament drying comparison](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/).
+I dry TPU when it starts stringing, in a filament dryer box. TPU takes up moisture, and wet TPU shows up as pops, strings, and rough surfaces. Bambu's high-flow sheet gives 70 °C for 8 hours in a blast drying oven, or 80–90 °C for 12 hours on an X1-series heatbed. Polymaker also lists 70 °C for 8 hours. Some third-party guides say 50–55 °C for 4–6 hours, which is a gentler option if your dryer or spool is not rated for 70 °C. Bambu's spool material is rated to 90 °C, but a generic spool may not be, so check before you cook it. Details on equipment are in our [filament drying comparison](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/).
 
 Prusament is the exception. Its data sheet reports 0.02% moisture absorption in 24 hours and 0.04% in 7 days. Prusa still says drying may be needed in high-humidity storage.
 
