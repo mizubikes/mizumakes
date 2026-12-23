@@ -49,7 +49,7 @@ PLA (Polylactic Acid) is the most popular 3D printing filament in the world, and
 
 - **[Polymaker Panchroma Matte PLA](https://link.amazon/B0cpMvaQE)** (formerly PolyTerra) — matte finish, great for display pieces and anything you want to paint. Eco-friendly cardboard spool, prints up to 300mm/s.
 - **[HATCHBOX PLA](https://link.amazon/B0d3hHRTH)** — one of the longest-running, most proven filaments out there. Extremely consistent, ±0.03mm accuracy.
-- **[ELEGOO PLA](https://link.amazon/B09CFxW8o)** — ±0.02mm accuracy, cardboard spool, and usually the cheapest PLA I track. It's what I print with most. Best value.
+- **[ELEGOO PLA](https://link.amazon/B09CFxW8o)** — ±0.02mm accuracy, cardboard spool, and usually the cheapest PLA I track. It's the PLA I buy. Best value.
 
 ---
 
