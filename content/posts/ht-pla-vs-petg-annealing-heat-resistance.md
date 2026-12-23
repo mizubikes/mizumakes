@@ -1,6 +1,7 @@
 ---
 title: "HT-PLA vs PETG: Annealed Heat Resistance Compared"
 date: 2026-11-15
+lastmod: 2026-12-22
 description: "HT-PLA vs PETG for heat-resistant parts: HDT before and after annealing, shrinkage, stiffness vs toughness, settings, and when PETG or ASA wins."
 slug: ht-pla-vs-petg-annealing-heat-resistance
 categories: ["Materials"]
@@ -15,7 +16,9 @@ draft: false
 
 *MizuMakes may earn a commission from links in this post.*
 
-For most functional parts, PETG is the safer pick in the HT-PLA vs PETG decision. Annealed HT-PLA can beat PETG on stiffness and on light-load heat resistance, but only after an oven step that shrinks and warps parts. If you want a PLA-like print that survives a hot dashboard or a sunny windowsill, and you can tolerate that step, [Polymaker HT-PLA Pro](https://www.amazon.com/s?k=Polymaker+HT-PLA+Pro&tag=mizubikes-web-20) is a legitimate option. If the part carries sustained load at 60 to 80 °C, the numbers point back to PETG or ASA.
+For most functional parts, PETG is the safer pick in the HT-PLA vs PETG decision. Annealed HT-PLA can beat PETG on stiffness and on light-load heat resistance, but only after an oven step that shrinks and warps parts. If you want a PLA-like print that survives a hot dashboard or a sunny windowsill, and you can tolerate that step, Polymaker HT-PLA Pro is a legitimate option. If the part carries sustained load at 60 to 80 °C, the numbers point back to PETG or ASA.
+
+**From my bench:** I haven't annealed HT-PLA myself, so the numbers here come from Polymaker's data sheets, not my oven. When I've needed a part to handle heat, I printed it in PA-CF (carbon-fiber nylon) on my [P1S](/posts/bambu-p1s-review-1000-hours/) with a hardened nozzle instead. For everyday indoor parts, PETG is still what I reach for.
 
 The key detail is that "heat resistant" means two different things on a data sheet. Most of the confusion comes from mixing them up.
 
@@ -89,7 +92,7 @@ Polymaker pitches HT-PLA Pro for sunlit windowsills or parts near heat-emitting 
 
 Skip it for sustained load near or above 60 °C, because creep accelerates near the glass transition and the 1.8 MPa numbers leave little margin. Skip it for large, thick, or tight-tolerance parts, snap fits that need elongation, and anything outdoors long-term. The data sheets I found give no UV data for it.
 
-On price, Polymaker's US store lists HT-PLA Pro at $24.99 for a 1 kg spool, though it showed as backordered for some colors when I checked, and prices change. ASA and PETG run in a similar range, so cost shouldn't drive the decision. If you want to compare, [PolyLite PETG](https://www.amazon.com/s?k=Polymaker+PolyLite+PETG&tag=mizubikes-web-20) and [PolyLite ASA](https://www.amazon.com/s?k=Polymaker+PolyLite+ASA&tag=mizubikes-web-20) are the matching Polymaker data sheets to read.
+On price, Polymaker's US store lists HT-PLA Pro at $24.99 for a 1 kg spool, though it showed as backordered for some colors when I checked, and prices change. ASA and PETG run in a similar range, so cost shouldn't drive the decision. If you want to compare, PolyLite PETG and PolyLite ASA are the matching Polymaker data sheets to read.
 
 ## Bottom line
 

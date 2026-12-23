@@ -45,11 +45,11 @@ PLA (Polylactic Acid) is the most popular 3D printing filament in the world, and
 - More brittle than PETG under impact
 - Not great for outdoor use long-term
 
-**My go-to PLA picks on Amazon:**
+**PLA picks on Amazon** (ELEGOO is the one I buy):
 
 - **[Polymaker Panchroma Matte PLA](https://link.amazon/B0cpMvaQE)** (formerly PolyTerra) — matte finish, great for display pieces and anything you want to paint. Eco-friendly cardboard spool, prints up to 300mm/s.
 - **[HATCHBOX PLA](https://link.amazon/B0d3hHRTH)** — one of the longest-running, most proven filaments out there. Extremely consistent, ±0.03mm accuracy.
-- **[ELEGOO PLA](https://link.amazon/B09CFxW8o)** — ±0.02mm accuracy, cardboard spool, and usually the cheapest PLA I track. Best value.
+- **[ELEGOO PLA](https://link.amazon/B09CFxW8o)** — ±0.02mm accuracy, cardboard spool, and usually the cheapest PLA I track. It's the PLA I buy. Best value.
 
 ---
 
@@ -70,7 +70,7 @@ Think of it as PLA's more capable sibling. Slightly more involved to dial in, bu
 - Slightly more sensitive to moisture (store it sealed)
 - Doesn't sand or paint as cleanly as PLA
 
-**My go-to PETG picks on Amazon:**
+**PETG picks on Amazon** (ELEGOO is the one I buy):
 
 - **[Polymaker PETG](https://link.amazon/B06gg96PD)** — high speed up to 300mm/s, warp free, excellent layer adhesion, ships with exact hex color codes.
 - **[HATCHBOX PETG](https://link.amazon/B02VOthdj)** — ±0.03mm accuracy. Reliable and consistent.
@@ -146,7 +146,7 @@ Both work on any open-air printer. That's the key takeaway — you don't need to
 
 PLA+ is a modified PLA blend with improved toughness and reduced brittleness. It bridges the gap between standard PLA and PETG: it prints almost as easily as PLA and snaps less, but it keeps PLA's low heat resistance. If the part will see heat, PETG still wins. If you just want something less brittle than PLA without PETG's stringing, PLA+ is a solid middle ground.
 
-**[ELEGOO Rapid PLA+](https://www.amazon.com/s?k=elegoo+rapid+pla+plus&tag=mizubikes-web-20)** is a great pick here — tougher formula, high-speed capable, and still very easy to print.
+**ELEGOO Rapid PLA+** is a great pick here — tougher formula, high-speed capable, and still very easy to print.
 
 ## PLA vs PETG HF (High Flow)
 

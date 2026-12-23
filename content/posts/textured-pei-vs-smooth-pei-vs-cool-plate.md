@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For most functional printing, textured PEI is the plate to own. It holds PLA and PETG without glue, and it lets go on its own once it cools. In the textured PEI vs smooth PEI debate, smooth only wins when you need a flat, glossy underside, and it costs you glue and some risk with PETG. The cool plate family (SuperTack) is a PLA-first specialty surface, not a general-purpose one.
 
@@ -70,7 +69,7 @@ The limits matter for functional work:
 
 PETG on SuperTack is where sources disagree. Bambu's store lists the plate as designed for PLA and PETG. Third-party guides give different bed temperatures, from 55–60 °C to 70 °C, and users on Bambu's forum report mixed PETG results. I'd treat it as a PLA plate that sometimes handles PETG, and keep a textured plate for anything structural in PETG.
 
-On price, Bambu's US store lists SuperTack at a typical $34.99, with frequent discounts. The [Bambu Cool Plate SuperTack](https://www.amazon.com/s?k=Bambu+Cool+Plate+SuperTack&tag=mizubikes-web-20) only pays off if PLA is a large share of your printing.
+On price, Bambu's US store lists SuperTack at a typical $34.99, with frequent discounts. The Bambu Cool Plate SuperTack only pays off if PLA is a large share of your printing.
 
 ## What about ABS, ASA, nylon and PC?
 
@@ -78,7 +77,7 @@ These materials fail on plates for different reasons. They shrink more as they c
 
 The plate is only one part of the fix. Warping in ABS and ASA is mostly a chamber and draft problem, so use a brim and a closed enclosure, and don't expect any plate to beat thermal contraction on a large flat part. Our [ASA overview](/posts/what-is-asa-filament/) covers when to move from PETG to ASA for outdoor parts.
 
-The Engineering Plate is Bambu's answer for this group. It's polyester powder on manganese steel with a 120 °C surface rating, and Bambu states that glue must be applied before printing any material on it. Treat it as the nylon and PC plate and not your daily driver. You can find it by searching for the [Bambu Lab Engineering Plate](https://www.amazon.com/s?k=Bambu+Lab+Engineering+Plate&tag=mizubikes-web-20).
+The Engineering Plate is Bambu's answer for this group. It's polyester powder on manganese steel with a 120 °C surface rating, and Bambu states that glue must be applied before printing any material on it. Treat it as the nylon and PC plate and not your daily driver. You can find it by searching for the Bambu Lab Engineering Plate.
 
 ## Which plate for functional parts?
 
@@ -92,11 +91,11 @@ For load-bearing parts, orient so the load doesn't pull layers apart, and don't 
 
 For TPU and small-footprint parts, the textured plate with a low bed temperature is the safest combination for release. Our [TPU printing guide](/posts/tpu-printing-guide-settings-direct-drive-brands/) covers speeds and extruder requirements.
 
-For mixed workflows, a dual-sided plate is a reasonable compromise. Bambu's [Dual-Texture PEI plate](https://www.amazon.com/s?k=Bambu+Lab+Dual-Texture+PEI+Plate&tag=mizubikes-web-20) has a textured PEI side and a smooth PEI side in one plate, with the smooth side following the same glue rules as above.
+For mixed workflows, a dual-sided plate is a reasonable compromise. Bambu's Dual-Texture PEI plate has a textured PEI side and a smooth PEI side in one plate, with the smooth side following the same glue rules as above.
 
 ## How much do the plates cost?
 
-Prices vary by printer size, and discounts are common, so use these as ballparks. Bambu's US store lists the textured plate from $15.99, against a typical price of $19.99, for the smallest size. Larger sizes such as the one for the P2S and X2D list at $34.99 typical. The remaining smooth PEI listing, for the A1 mini, is $21.99. You can compare current listings for the [Bambu Lab Textured PEI Plate](https://www.amazon.com/s?k=Bambu+Lab+Textured+PEI+Plate&tag=mizubikes-web-20) against the SuperTack above.
+Prices vary by printer size, and discounts are common, so use these as ballparks. Bambu's US store lists the textured plate from $15.99, against a typical price of $19.99, for the smallest size. Larger sizes such as the one for the P2S and X2D list at $34.99 typical. The remaining smooth PEI listing, for the A1 mini, is $21.99. You can compare current listings for the Bambu Lab Textured PEI Plate against the SuperTack above.
 
 At these prices, the sensible approach is to buy a spare textured plate and swap between them. It's cheaper than ruining a plate with a stuck PETG part.
 

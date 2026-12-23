@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For PLA-CF vs PETG-CF vs PA-CF, the short answer is to pick by temperature and moisture first, then stiffness. PLA-CF is the stiffest easy option, but it softens at about 55 °C. PETG-CF buys you a bit more heat margin and toughness. PA-CF (nylon with carbon fiber) is the only one of the three that belongs in a genuinely hot or load-bearing part, and it costs you an enclosure, a dryer, and a hardened nozzle.
 
@@ -88,7 +87,7 @@ A few practical habits follow from the data:
 
 Prices swing with sales, so check current listings. On the Bambu US store, PETG-CF lists at $34.99 for a 1 kg spool, and PLA-CF variants are also $34.99 for 1 kg. PAHT-CF starts at $49.99 per 0.5 kg, about $0.10 per gram. Roughly, nylon CF costs two to three times as much per kilo as the PLA and PETG versions. For basics on cost per gram, see [How Much Does 3D Printer Filament Cost?](/posts/how-much-does-3d-printer-filament-cost/).
 
-If you want to price-check any of these, here are search links for [Bambu PLA-CF](https://www.amazon.com/s?k=Bambu+Lab+PLA-CF&tag=mizubikes-web-20), [Bambu PETG-CF](https://www.amazon.com/s?k=Bambu+Lab+PETG-CF&tag=mizubikes-web-20), and [Bambu PAHT-CF](https://www.amazon.com/s?k=Bambu+Lab+PAHT-CF&tag=mizubikes-web-20).
+If you want to price-check any of these, here are search links for Bambu PLA-CF, Bambu PETG-CF, and Bambu PAHT-CF.
 
 ## Which one should you pick?
 

@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 > **DIY Reaction Pod series**
 > 1. **3D printing the pod** (this post)
@@ -58,7 +57,7 @@ That's the lesson I'd pass on for any two-material print: don't count on the bon
 
 ![The four spools on the back of my Creator 5 Pro: translucent PLA top left, black PLA top right, white PLA bottom left, support material bottom right](creator-5-pro-filament-loaded.webp)
 
-The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/), with the black and translucent PLA that are loaded on it right now: [eSUN black PLA](https://www.amazon.com/s?k=eSUN+PLA+black&tag=mizubikes-web-20) for the case and [Panchroma Translucent Natural PLA](https://www.amazon.com/s?k=Panchroma+PLA+Translucent+Natural&tag=mizubikes-web-20) for the 1.2 mm light ring. Each material has its own toolhead, so a two-color part like this doesn't need any filament swapping. Black blocks the light everywhere except the ring.
+The lid prints face-down on my [Flashforge Creator 5 Pro](/posts/why-i-chose-flashforge-creator-5-pro/), with the black and translucent PLA that are loaded on it right now: eSUN black PLA for the case and Panchroma Translucent Natural PLA for the 1.2 mm light ring. Each material has its own toolhead, so a two-color part like this doesn't need any filament swapping. Black blocks the light everywhere except the ring.
 
 <video src="printing-timelapse.mp4" poster="printing-timelapse-poster.webp" autoplay loop muted playsinline preload="metadata" width="720" style="max-width:100%;height:auto"></video>
 
@@ -82,10 +81,10 @@ The full wiring, with a diagram, is in [Part 3](/posts/diy-reaction-pod-part-3-w
 
 | Part | Job |
 |---|---|
-| [Seeed XIAO ESP32-C6](https://www.amazon.com/s?k=Seeed+XIAO+ESP32C6&tag=mizubikes-web-20) | The brain: runs the games, Bluetooth, and the LiPo charger |
-| [GY-291 (ADXL345) accelerometer](https://www.amazon.com/s?k=GY-291+ADXL345&tag=mizubikes-web-20), on SPI | Senses hits, sampling 1,600 times a second |
-| [16 × WS2812B LED ring](https://www.amazon.com/s?k=WS2812B+16+LED+ring+45mm&tag=mizubikes-web-20), 45 mm across | The light |
-| [3.7 V 1100 mAh LiPo (EEMB LP603449)](https://www.amazon.com/s?k=EEMB+LP603449&tag=mizubikes-web-20) | Power, charged over the XIAO's USB-C port |
+| Seeed XIAO ESP32-C6 | The brain: runs the games, Bluetooth, and the LiPo charger |
+| GY-291 (ADXL345) accelerometer, on SPI | Senses hits, sampling 1,600 times a second |
+| 16 × WS2812B LED ring, 45 mm across | The light |
+| 3.7 V 1100 mAh LiPo (EEMB LP603449) | Power, charged over the XIAO's USB-C port |
 | 0.5 A slide switch | On/off, and a hard cutoff for storage |
 
 On the bench, hits peaked anywhere from 1 g to 24 g. The pod sets its own trigger level above the background noise. A three-hit calibration sets it from the weakest of the three, so soft hits still count. How that works in code is in Part 2.

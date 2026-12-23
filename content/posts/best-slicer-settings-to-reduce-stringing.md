@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 The best slicer settings to reduce stringing are, in order: dry the filament, lower nozzle temperature in 5 °C steps, set retraction to a modest calibrated value, and then cut down on travel moves over open air. Most people reverse that order and crank retraction first. That usually trades hairs for clogs and weak spots in the walls.
 
@@ -33,7 +32,7 @@ Three things feed the leak: viscosity (temperature), pressure (retraction and fl
 
 If the strings are fine, hairy, and accompanied by popping or rough surfaces, dry first. Re-tuning a profile around wet filament gives you settings that only work until the spool changes.
 
-Drying numbers vary by manufacturer. For PLA, Bambu Lab gives 50 °C for 8 hours in a forced-air oven, Polymaker 55 °C for 6 hours, and Prusa 45 °C for 6 hours. For PETG, one chart compiled from Bambu's data lists 60–65 °C for 8 hours in a convection oven, against 55 °C for 6 hours for Prusament. TPU is the most demanding: Bambu says to always dry it before printing. The full method comparison is in my [filament drying guide](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/). A [filament dryer](https://www.amazon.com/s?k=filament+dryer&tag=mizubikes-web-20) with a sealed print-side feed matters more than any single slicer tweak for hygroscopic materials.
+Drying numbers vary by manufacturer. For PLA, Bambu Lab gives 50 °C for 8 hours in a forced-air oven, Polymaker 55 °C for 6 hours, and Prusa 45 °C for 6 hours. For PETG, one chart compiled from Bambu's data lists 60–65 °C for 8 hours in a convection oven, against 55 °C for 6 hours for Prusament. TPU is the most demanding: Bambu says to always dry it before printing. The full method comparison is in my [filament drying guide](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/). A filament dryer with a sealed print-side feed matters more than any single slicer tweak for hygroscopic materials.
 
 ## Step 2: Lower the nozzle temperature in 5 °C steps
 

@@ -13,7 +13,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 How long does it take to 3D print a functional part? On a modern CoreXY printer, expect about 20 minutes for a 20 mm cube, 1.5 to 3 hours for a palm-sized bracket, and 8 to 15 hours for a part that fills most of the plate. An older bed-slinger usually takes two to five times longer for the same part. Those figures assume 0.2 mm layers on a 0.4 mm nozzle. Layer height, nozzle size, and the material's melt rate can swing the number more than the printer's headline speed does.
 
@@ -53,7 +52,7 @@ Layer height is the biggest lever. Compared with 0.2 mm, one guide gives a multi
 
 I only drop that low when the part is mostly looks. My [four-color flexi unicorn](/posts/flexi-unicorn-multicolor-creator-5-pro/), a 77 × 39 × 49 mm toy, printed at 0.10 mm layers on the Creator 5 Pro to keep the curves smooth and give the color boundaries more layers to land on. That costs time, so for functional parts I go straight back to 0.20 mm.
 
-A bigger nozzle helps more. A 0.6 mm nozzle at 0.4 mm layers can cut print time 50 to 60% against a 0.4 mm nozzle at 0.2 mm on large, plain parts. If your printer supports it, a [high-flow hotend or 0.6 mm hardened nozzle](https://www.amazon.com/s?k=Bambu+Lab+High+Flow+Hotend&tag=mizubikes-web-20) is a better speed upgrade than chasing acceleration numbers. Bambu says its high-flow nozzle can cut print time by up to 30%, tested with PLA Basic, 15% infill, and a 300 mm cube. That is a best case on a large part.
+A bigger nozzle helps more. A 0.6 mm nozzle at 0.4 mm layers can cut print time 50 to 60% against a 0.4 mm nozzle at 0.2 mm on large, plain parts. If your printer supports it, a high-flow hotend or 0.6 mm hardened nozzle is a better speed upgrade than chasing acceleration numbers. Bambu says its high-flow nozzle can cut print time by up to 30%, tested with PLA Basic, 15% infill, and a 300 mm cube. That is a best case on a large part.
 
 My own number is more modest than that 50 to 60% best case. I keep hotends from 0.2 to 0.8 mm for my P1S, and I pick one per project rather than leaving one nozzle in for everything.
 

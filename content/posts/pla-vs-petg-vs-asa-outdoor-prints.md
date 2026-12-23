@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 Outdoor parts fail in three ways: they soften in the sun, they crack from UV and moisture over months, or they creep under a steady load until they sag. PLA, PETG, and ASA each handle those three differently. The data sheets let you rank them, even though no data sheet gives you a service life.
 
@@ -53,7 +52,7 @@ The margin is thin. A Tg of 66 °C and an HDT of 62 °C at 1.8 MPa leave little 
 
 The Z axis is the other weak point. The PETG HF figures show 23 MPa tensile across layers versus 34 MPa in-plane, with elongation dropping from 8.6% to 5.1%. Orient parts so the load runs along the filament, not across layer lines. For brand-by-brand numbers, see [Best PETG Filament Brands for Functional Parts](/posts/best-petg-filament-brands-functional-parts/). For the indoor tradeoffs, see [PLA vs PETG](/posts/pla-vs-petg/).
 
-One buying note: Bambu's store lists PETG HF as discontinued and not restocked once sold out. PETG Basic is the current alternative, and I'd compare any spool on its own TDS. A [Bambu PETG Basic](https://www.amazon.com/s?k=Bambu+Lab+PETG+Basic+1.75mm+1kg&tag=mizubikes-web-20) is a reasonable place to start.
+One buying note: Bambu's store lists PETG HF as discontinued and not restocked once sold out. PETG Basic is the current alternative, and I'd compare any spool on its own TDS. A Bambu PETG Basic is a reasonable place to start.
 
 ## ASA: the one built for weather
 
@@ -89,9 +88,9 @@ On diameter tolerance, Bambu lists 1.75 mm ± 0.03 mm for its ASA. Since May 202
 
 ASA options worth comparing on their sheets:
 
-- [Bambu Lab ASA](https://www.amazon.com/s?k=Bambu+Lab+ASA+filament+1.75mm+1kg&tag=mizubikes-web-20)
-- [Prusament ASA](https://www.amazon.com/s?k=Prusament+ASA+filament+1.75mm&tag=mizubikes-web-20)
-- [Polymaker PolyLite ASA](https://www.amazon.com/s?k=Polymaker+PolyLite+ASA+filament+1.75mm&tag=mizubikes-web-20)
+- Bambu Lab ASA
+- Prusament ASA
+- Polymaker PolyLite ASA
 
 ## How I'd choose
 

@@ -17,7 +17,6 @@ sitemap:
   disable: true
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For most people, the best budget 3D printer under $300 is the Bambu Lab A1 mini, as long as your parts fit in a 180 mm cube and you stick to PLA, PETG, and TPU. If you need a bigger bed for $200 or less, the Creality Ender-3 V3 SE is the practical pick. If you need ASA, ABS, or carbon-filled nylon, you need an enclosure, and the only machine near this budget that has one is the Elegoo Centauri Carbon, when you can find it at its street price.
 
@@ -48,25 +47,25 @@ Two caveats on that table. The A1 mini's price has bounced around: one tracker l
 
 ## Best budget 3D printer under $300 for small PLA and PETG parts
 
-The [Bambu Lab A1 mini](https://www.amazon.com/s?k=Bambu+Lab+A1+mini&tag=mizubikes-web-20) is the low-fuss answer. Bambu's US store listed it at $219, or $329 as a Combo with the AMS lite in mid-October. It is a 180 mm open-frame bed slinger that calibrates itself.
+The Bambu Lab A1 mini is the low-fuss answer. Bambu's US store listed it at $219, or $329 as a Combo with the AMS lite in mid-October. It is a 180 mm open-frame bed slinger that calibrates itself.
 
 The 180 mm cube is the real constraint. That is about 5.8 L of volume, versus about 16.8 L on the full-size A1, according to the comparison table at Bambu Reviews. For brackets, clips, spacers, cable management, small enclosures, and jig components, that is plenty. For a 200 mm project box, it is not.
 
-If you want the bigger bed and Bambu's workflow, the [Bambu Lab A1](https://www.amazon.com/s?k=Bambu+Lab+A1+3D+printer&tag=mizubikes-web-20) was logged at $259 on October 27. It also gets a 100 °C bed, which gives PETG a bit more adhesion headroom. If you are weighing it against a more capable Bambu, my [P1S long-term review](/posts/bambu-p1s-review-1000-hours/) covers what an enclosure buys.
+If you want the bigger bed and Bambu's workflow, the Bambu Lab A1 was logged at $259 on October 27. It also gets a 100 °C bed, which gives PETG a bit more adhesion headroom. If you are weighing it against a more capable Bambu, my [P1S long-term review](/posts/bambu-p1s-review-1000-hours/) covers what an enclosure buys.
 
 ## Is the Ender-3 V3 SE still worth it?
 
-Yes, if budget is the first constraint. The [Creality Ender-3 V3 SE](https://www.amazon.com/s?k=Creality+Ender-3+V3+SE&tag=mizubikes-web-20) has a Sprite direct-drive extruder, CR Touch leveling, dual Z screws, and linear shafts on Y. Creality's store lists it at $199, and one retailer shows $179.
+Yes, if budget is the first constraint. The Creality Ender-3 V3 SE has a Sprite direct-drive extruder, CR Touch leveling, dual Z screws, and linear shafts on Y. Creality's store lists it at $199, and one retailer shows $179.
 
 The tradeoffs are real. The hotend is PTFE-lined with a 260 °C ceiling, so PETG and TPU are fine but you should not push it toward ASA-range temperatures. It runs Marlin, with a recommended top speed around 180 mm/s. That is slower than the Bambu, but it is plenty for functional parts, where wall strength matters more than finishing quickly.
 
-The [Ender-3 V3 KE](https://www.amazon.com/s?k=Creality+Ender-3+V3+KE&tag=mizubikes-web-20) steps up to a 300 °C copper nozzle with a 60 W ceramic heater, an X-axis linear rail, and Klipper-based firmware. At the $279 list price it fits under the cap, but it is still open frame, so you gain temperature headroom without gaining ASA capability.
+The Ender-3 V3 KE steps up to a 300 °C copper nozzle with a 60 W ceramic heater, an X-axis linear rail, and Klipper-based firmware. At the $279 list price it fits under the cap, but it is still open frame, so you gain temperature headroom without gaining ASA capability.
 
 ## What about the Elegoo Neptune 4 Pro and Centauri Carbon?
 
-The [Elegoo Neptune 4 Pro](https://www.amazon.com/s?k=Elegoo+Neptune+4+Pro&tag=mizubikes-web-20) is the spec-sheet value pick among open-frame machines. Elegoo's US store lists it at $239 with a 300 °C nozzle, 121-point auto leveling, and a 225 × 225 × 265 mm volume. It also has a segmented heated bed with a 100 W center zone and a 150 W outer zone, which saves heat-up time on small parts. Its listed material support includes ASA and nylon, but the frame is open. Treat that as marketing unless you build an enclosure.
+The Elegoo Neptune 4 Pro is the spec-sheet value pick among open-frame machines. Elegoo's US store lists it at $239 with a 300 °C nozzle, 121-point auto leveling, and a 225 × 225 × 265 mm volume. It also has a segmented heated bed with a 100 W center zone and a 150 W outer zone, which saves heat-up time on small parts. Its listed material support includes ASA and nylon, but the frame is open. Treat that as marketing unless you build an enclosure.
 
-The [Elegoo Centauri Carbon](https://www.amazon.com/s?k=Elegoo+Centauri+Carbon&tag=mizubikes-web-20) is the one that changes the equation. It is a fully enclosed CoreXY with a cast aluminum frame, a hardened steel nozzle, a 320 °C hotend, and a 256 mm cube build volume. One tracker logged $299 in late September. Its limits are a passive chamber (no active heating) and an ecosystem that is less polished than Bambu's. One review notes it is not ideal for complete beginners. It is still the only route I found to ASA and CF-filled parts at roughly this budget.
+The Elegoo Centauri Carbon is the one that changes the equation. It is a fully enclosed CoreXY with a cast aluminum frame, a hardened steel nozzle, a 320 °C hotend, and a 256 mm cube build volume. One tracker logged $299 in late September. Its limits are a passive chamber (no active heating) and an ecosystem that is less polished than Bambu's. One review notes it is not ideal for complete beginners. It is still the only route I found to ASA and CF-filled parts at roughly this budget.
 
 For context on what an actively heated chamber does, see my write-up on the [Prusa CORE One+ chamber](/posts/prusa-core-one-plus-heated-chamber-features/). That is a different price class, but it shows what you give up with a passive enclosure.
 

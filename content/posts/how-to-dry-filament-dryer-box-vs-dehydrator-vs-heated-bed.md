@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 If you print brackets, enclosures, or anything that sees load, wet filament is a mechanical problem as well as a cosmetic one. Water absorbed into the plastic turns to steam in the hot end. Prusa's drying guide says high moisture content can cause low layer adhesion, blobs on the prints, and bubbling and smoke during extrusion. Layer adhesion is already the weak axis of an FDM part, and TDS numbers are measured on ideal specimens, so you don't want to give up more Z-strength to steam voids.
 
@@ -42,7 +41,7 @@ Nylon, TPU, PC, and PVA are also in a different category for how often you dry. 
 
 A dryer box is a thermostat, heater, and fan in a spool-sized enclosure, usually with a hygrometer and a PTFE port so you can print straight out of it. That last feature matters more than it sounds. Bambu's own guidance says typical indoor air runs 45–65% relative humidity, and that at around 55% RH freshly dried filament can start absorbing moisture again within 2–12 hours. Printing from the box keeps a long TPU or nylon job from re-wetting halfway through.
 
-The main limit is the temperature ceiling. Most popular models stop at 70 °C. The [SUNLU S2 single-spool dryer](https://www.amazon.com/s?k=SUNLU+FilaDryer+S2&tag=mizubikes-web-20) lists a 70 °C max, one spool, and a humidity readout, and one price tracker has it at $44.99. The four-spool [SUNLU S4](https://www.amazon.com/s?k=SUNLU+FilaDryer+S4&tag=mizubikes-web-20) is also capped at 70 °C. Its official store listed a sale price of $116.99 against a regular $139.99. SUNLU's higher-end [E2](https://www.amazon.com/s?k=SUNLU+FilaDryer+E2&tag=mizubikes-web-20) is pitched at engineering filaments with up to 110 °C and a $300–$360 price range.
+The main limit is the temperature ceiling. Most popular models stop at 70 °C. The SUNLU S2 single-spool dryer lists a 70 °C max, one spool, and a humidity readout, and one price tracker has it at $44.99. The four-spool SUNLU S4 is also capped at 70 °C. Its official store listed a sale price of $116.99 against a regular $139.99. SUNLU's higher-end E2 is pitched at engineering filaments with up to 110 °C and a $300–$360 price range.
 
 A 70 °C box covers PLA, PETG, TPU, and, slowly, ABS/ASA. For nylon and carbon-filled nylon it's marginal. Forum users report success drying PET-CF and PAHT-CF in 70 °C dryers even though Bambu specifies 80 °C for 8-12 hours. They get there with longer runs, and results vary with room conditions. If nylon is your main material, budget for the higher-temperature unit or an oven.
 
@@ -52,7 +51,7 @@ One more caveat. The humidity number on the display is the air, not the plastic.
 
 A dehydrator is a heater and fan in a stack of trays. It moves a lot of air, which is the part cheap dryer boxes often skimp on, and it's inexpensive. The catches are temperature range and calibration.
 
-Range first. The Nesco Gardenmaster line, a common pick, is specified at 90°F to 160°F on the digital FD-1040, which is about 32–71 °C. That ceiling matches a typical 70 °C dryer box. The [Nesco Gardenmaster FD-1040](https://www.amazon.com/s?k=Nesco+Gardenmaster+Digital+Pro+FD-1040&tag=mizubikes-web-20) was listed at $149.99 in one 2026 roundup, so it isn't automatically cheaper than a dryer box. It does hold several spools, and you can remove trays to fit them.
+Range first. The Nesco Gardenmaster line, a common pick, is specified at 90°F to 160°F on the digital FD-1040, which is about 32–71 °C. That ceiling matches a typical 70 °C dryer box. The Nesco Gardenmaster FD-1040 was listed at $149.99 in one 2026 roundup, so it isn't automatically cheaper than a dryer box. It does hold several spools, and you can remove trays to fit them.
 
 Now calibration. Chitu Systems ran a one-hour comparison against its own dryer. With the dehydrator set to 50 °C, the chamber sat around 39 °C, and at a 70 °C setting it reached only about 51 °C. Chitu is a dryer vendor and tested one low-cost unit, and it said the result doesn't prove every dehydrator is bad. Still, it's a good reason to put a probe thermometer inside. Dehydrators typically sense temperature near the heater, not at the spool.
 

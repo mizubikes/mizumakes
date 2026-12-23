@@ -20,7 +20,7 @@ sitemap:
 
 *MizuMakes may earn a commission from links in this post.*
 
-The [Bambu Lab H3C](https://www.amazon.com/s?k=Bambu+Lab+H3C&tag=mizubikes-web-20) is a nine-tool changer. It went on sale November 3, 2026, at $2,499 in the US, and that price includes the AMS 3H filament system. It fixes the biggest problem with the H2C's hotend swapping, which is the single shared filament path. It does not fully remove purge, and its chamber is no hotter than the Creator 5 Pro's. For functional multi-material parts, it wins on build volume and tool count, not on purge waste.
+The Bambu Lab H3C is a nine-tool changer. It went on sale November 3, 2026, at $2,499 in the US, and that price includes the AMS 3H filament system. It fixes the biggest problem with the H2C's hotend swapping, which is the single shared filament path. It does not fully remove purge, and its chamber is no hotter than the Creator 5 Pro's. For functional multi-material parts, it wins on build volume and tool count, not on purge waste.
 
 I haven't printed on one. Everything below comes from Bambu's launch material, the data sheets, and early reviews. Those reviews are only days old, so treat the reliability picture as unsettled.
 
@@ -88,9 +88,9 @@ I covered the Flashforge in more detail in [why I chose the Creator 5 Pro over t
 
 The H3C fits when your parts are big or need a lot of capability: housings with TPU gaskets, jigs with soft contact pads, or parts mixing a 0.8 mm structural nozzle with a 0.4 mm detail nozzle. Bambu's slicer plans mixed-diameter toolpaths so each nozzle prints at its own suitable layer height. Soft TPU is a real draw: Bambu's own TPU goes as soft as 75A through the 2.85 mm tool. The 350 °C hardened nozzles also leave room for abrasive and high-temperature filaments.
 
-The [Creator 5 Pro](https://www.amazon.com/s?k=Flashforge+Creator+5+Pro&tag=mizubikes-web-20) makes sense when four materials are enough. Two colors or materials plus support interfaces cover most functional work. It matches the H3C's 65 °C chamber spec for ABS, ASA, and nylon. It costs a third as much, but it's capped at 320 °C and 4 tools.
+The [Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro) makes sense when four materials are enough. Two colors or materials plus support interfaces cover most functional work. It matches the H3C's 65 °C chamber spec for ABS, ASA, and nylon. It costs a third as much, but it's capped at 320 °C and 4 tools.
 
-The [Prusa INDX](https://www.amazon.com/s?k=Prusa+CORE+One+INDX&tag=mizubikes-web-20) wins on waste, tool cost, and an offline workflow. It loses on build volume and chamber temperature. A 55 °C chamber is workable for ASA, PC, and nylon, as I covered in my [CORE One+ heated chamber post](/posts/prusa-core-one-plus-heated-chamber-features/), but it has less margin on large warp-prone parts.
+The Prusa INDX wins on waste, tool cost, and an offline workflow. It loses on build volume and chamber temperature. A 55 °C chamber is workable for ASA, PC, and nylon, as I covered in my [CORE One+ heated chamber post](/posts/prusa-core-one-plus-heated-chamber-features/), but it has less margin on large warp-prone parts.
 
 Whatever you buy, material pairing matters more than the toolchanger. Dissimilar plastics bond poorly, and the interface between them is the weak plane. Put TPU-to-rigid joints in shear or compression, not peel. Dry the filament too: the H3C's AMS 3H has two slots that dry at up to 85 °C, even mid-print, so the other seven rely on whatever you did before loading. My [filament drying guide](/posts/how-to-dry-filament-dryer-box-vs-dehydrator-vs-heated-bed/) covers the pre-drying step.
 

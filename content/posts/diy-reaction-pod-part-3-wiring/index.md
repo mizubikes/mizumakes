@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 > **DIY Reaction Pod series**
 > 1. [3D printing the pod](/posts/diy-reaction-pod-part-1/)
@@ -33,14 +32,14 @@ This is how pod 1 of my [DIY reaction pod](/posts/diy-reaction-pod-part-1/) is w
 
 | Part | What I used | Notes |
 |---|---|---|
-| Microcontroller | [Seeed XIAO ESP32-C6](https://www.amazon.com/s?k=Seeed+XIAO+ESP32C6&tag=mizubikes-web-20) | Native USB, onboard LiPo charger and antenna |
-| Accelerometer | [GY-291 ADXL345 board](https://www.amazon.com/s?k=GY-291+ADXL345&tag=mizubikes-web-20) | Wired for 4-wire SPI. Not the GY-521, which is an MPU-6050 and I2C-only |
-| LED ring | [16 × WS2812B ring, 45 mm OD](https://www.amazon.com/s?k=WS2812B+16+LED+ring+45mm&tag=mizubikes-web-20) | Mine came with JST-SM pigtails on DI and DO |
-| Battery | [EEMB LP603449 LiPo, 3.7 V 1100 mAh](https://www.amazon.com/s?k=EEMB+LP603449&tag=mizubikes-web-20) | 34.5 × 51 × 6.3 mm. I cut off the 2.0 mm plug |
+| Microcontroller | Seeed XIAO ESP32-C6 | Native USB, onboard LiPo charger and antenna |
+| Accelerometer | GY-291 ADXL345 board | Wired for 4-wire SPI. Not the GY-521, which is an MPU-6050 and I2C-only |
+| LED ring | 16 × WS2812B ring, 45 mm OD | Mine came with JST-SM pigtails on DI and DO |
+| Battery | EEMB LP603449 LiPo, 3.7 V 1100 mAh | 34.5 × 51 × 6.3 mm. I cut off the 2.0 mm plug |
 | Switch | Same Sky SLW-121586-5A-D slide switch | SPDT, rated 0.5 A. Look-alikes are rated as low as 50 mA, so check the rating |
 | Resistor | 330 Ω | On the ring's data line, at the XIAO end |
-| Capacitor | [100–220 µF capacitor](https://www.amazon.com/s?k=100uF+capacitor+assortment&tag=mizubikes-web-20) | Across the ring's spare 5V/GND pads. Small, because there's only about 8 mm above the ring |
-| Wire | [28 AWG silicone wire](https://www.amazon.com/s?k=28+AWG+silicone+wire&tag=mizubikes-web-20) | Soldered straight to the pads |
+| Capacitor | 100–220 µF capacitor | Across the ring's spare 5V/GND pads. Small, because there's only about 8 mm above the ring |
+| Wire | 28 AWG silicone wire | Soldered straight to the pads |
 
 ## Pin map
 

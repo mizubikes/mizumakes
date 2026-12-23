@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For most people choosing between the **Bambu Lab AMS vs AMS 2 Pro vs AMS HT**, the answer is the AMS 2 Pro: four spools with active drying. Add an AMS HT only if you print materials that need more heat than the 2 Pro can deliver. The original AMS only makes sense if you find it discounted and you print PLA and PETG. Each unit is a feeder, a sealed storage box, and in two cases a dryer. For functional parts, the dryer matters more than the color count.
 
@@ -66,13 +65,13 @@ Be honest about what you need multi-material for. Brackets, jigs, and enclosures
 
 These are the setups I'd reach for, based on the specs:
 
-**PLA and PETG, with some ABS or ASA.** Get one [AMS 2 Pro](https://www.amazon.com/s?k=Bambu+Lab+AMS+2+Pro&tag=mizubikes-web-20). It dries the common materials, and the sealed storage keeps opened spools in better shape. If you're picking a printer at the same time, the [P1S vs P2S combo breakdown](/posts/bambu-p1s-sale-vs-p2s/) covers the bundle. For PETG choices, the [PETG brand comparison](/posts/best-petg-filament-brands-functional-parts/) lists TDS numbers.
+**PLA and PETG, with some ABS or ASA.** Get one AMS 2 Pro. It dries the common materials, and the sealed storage keeps opened spools in better shape. If you're picking a printer at the same time, the [P1S vs P2S combo breakdown](/posts/bambu-p1s-sale-vs-p2s/) covers the bundle. For PETG choices, the [PETG brand comparison](/posts/best-petg-filament-brands-functional-parts/) lists TDS numbers.
 
-**Nylon, PC, or PA-CF as a regular material.** Add an [AMS HT](https://www.amazon.com/s?k=Bambu+Lab+AMS+HT&tag=mizubikes-web-20), and consider it before a second 2 Pro. These materials absorb moisture quickly, and wet nylon prints poorly and loses toughness. A dryer that can reach their data-sheet temperature is the better investment. At $139 list, it costs less than half of a 2 Pro.
+**Nylon, PC, or PA-CF as a regular material.** Add an AMS HT, and consider it before a second 2 Pro. These materials absorb moisture quickly, and wet nylon prints poorly and loses toughness. A dryer that can reach their data-sheet temperature is the better investment. At $139 list, it costs less than half of a 2 Pro.
 
 **Mixed workflow.** Combine them. H2-series printers take up to four AMS or AMS 2 Pro units plus eight AMS HT, for 24 filaments in total. On P1 and X1 printers, the limit is four units in any mix, for 16 colors. A 2 Pro for daily PLA/PETG plus an HT for the engineering spool is a sensible mix on a P1S. The [H2D/H2S/X2D lineup post](/posts/bambu-lab-new-printers-2026/) covers what the larger machines add.
 
-**Original AMS.** The [original AMS](https://www.amazon.com/s?k=Bambu+Lab+AMS+automatic+material+system&tag=mizubikes-web-20) is the budget pick if you can get it at or near $199 and print only PLA and PETG. Desiccant in a sealed box does keep dry filament dry. It can't recover a damp spool, and it won't take TPU or carbon fiber. The cost difference to the 2 Pro is small compared with the printer, so I wouldn't choose it for a new engineering setup.
+**Original AMS.** The original AMS is the budget pick if you can get it at or near $199 and print only PLA and PETG. Desiccant in a sealed box does keep dry filament dry. It can't recover a damp spool, and it won't take TPU or carbon fiber. The cost difference to the 2 Pro is small compared with the printer, so I wouldn't choose it for a new engineering setup.
 
 ## What the specs don't tell you
 
