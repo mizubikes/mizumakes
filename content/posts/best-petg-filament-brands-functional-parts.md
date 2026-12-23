@@ -17,7 +17,6 @@ sitemap:
   disable: true
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 PETG is the filament I'd reach for when PLA is too brittle or too heat-sensitive and ASA or ABS is more printer than the job needs. But PETG is not one material. Different brands tune the copolymer, additives and drying history differently, and the data sheets show it. This post compares the major brands the way I'd pick one for a bracket, jig or enclosure: published numbers first, marketing last.
 
@@ -50,7 +49,7 @@ Prusament's sheet is the most transparent here. It gives HDT of <cite index="1-8
 
 The notched impact number is the useful warning. <cite index="1-8">Notched Charpy falls from 6 kJ/m² in the horizontal orientation to 3 kJ/m² in the vertical one</cite>. A sharp internal corner in a part loaded across the layers behaves differently from the unnotched "no break" headline.
 
-Recommended settings are <cite index="1-8">250 ± 10 °C nozzle, 80 ± 10 °C bed, 50% fan, up to 200 mm/s</cite>. The cost is the issue: it's roughly double Bambu's refill price. Buy it when you want tight diameter control and predictable batches. Search: [Prusament PETG](https://www.amazon.com/s?k=Prusament+PETG&tag=mizubikes-web-20).
+Recommended settings are <cite index="1-8">250 ± 10 °C nozzle, 80 ± 10 °C bed, 50% fan, up to 200 mm/s</cite>. The cost is the issue: it's roughly double Bambu's refill price. Buy it when you want tight diameter control and predictable batches. Search: Prusament PETG.
 
 ## Bambu Lab PETG Basic: strongest numbers per dollar
 
@@ -58,21 +57,21 @@ Bambu reformulated this filament, and the V3.0 sheet is a clear step up. It list
 
 The Z axis is where you pay. The same sheet shows <cite index="89-11">35 ± 6 MPa across layers versus 51 MPa in-plane, and Z impact of 10.5 versus 34.2 kJ/m²</cite>. That's roughly a third lower tensile and two-thirds lower impact. Orient load paths along the layers.
 
-Price is the draw. <cite index="41-3">Bambu cut refills to $13.99 in September 2026</cite>, and bulk tiers go lower, down to <cite index="40-2">$9.09 a roll at 10 or more</cite>. The drying spec is firm: <cite index="11-3">65 °C for 8 hours, storage under 20% RH</cite>. Search: [Bambu Lab PETG Basic](https://www.amazon.com/s?k=Bambu+Lab+PETG+Basic&tag=mizubikes-web-20).
+Price is the draw. <cite index="41-3">Bambu cut refills to $13.99 in September 2026</cite>, and bulk tiers go lower, down to <cite index="40-2">$9.09 a roll at 10 or more</cite>. The drying spec is firm: <cite index="11-3">65 °C for 8 hours, storage under 20% RH</cite>. Search: Bambu Lab PETG Basic.
 
 ## Polymaker: watch the version of the data sheet
 
 Polymaker shows why you should check the TDS revision. An older PolyLite PETG sheet (v5.1) lists <cite index="27-3">Z tensile strength of 13.4 MPa against 31.9 in X-Y, with Z elongation of 1.3%</cite>. The later v5.4 values are <cite index="28-3">50.8 MPa X-Y and 42.8 MPa Z</cite>. Same product name, very different Z story, likely from different test prints.
 
-Polymaker is also moving lines. <cite index="63-2">PolyLite PETG is being replaced by a faster successor, Polymaker PETG</cite>. Polymaker claims the new one reaches <cite index="67-6">45.71 MPa in Z, about 95% of its XY strength</cite>. That's a vendor claim from a marketing page, so I'd want to see the TDS before designing around it. The company puts HDT at <cite index="23-7">about 70 °C</cite> and recommends <cite index="23-4,23-5">240-260 °C nozzle and 60-70 °C bed</cite>. Search: [Polymaker PETG](https://www.amazon.com/s?k=Polymaker+PETG&tag=mizubikes-web-20).
+Polymaker is also moving lines. <cite index="63-2">PolyLite PETG is being replaced by a faster successor, Polymaker PETG</cite>. Polymaker claims the new one reaches <cite index="67-6">45.71 MPa in Z, about 95% of its XY strength</cite>. That's a vendor claim from a marketing page, so I'd want to see the TDS before designing around it. The company puts HDT at <cite index="23-7">about 70 °C</cite> and recommends <cite index="23-4,23-5">240-260 °C nozzle and 60-70 °C bed</cite>. Search: Polymaker PETG.
 
 ## Overture, Elegoo and eSUN
 
-Overture is a value pick, with a caveat. The store lists <cite index="35-3">layer adhesion of 45.7 ± 1.7 MPa and elongation of 9.3 ± 6.5%</cite>. That elongation scatter is large. It publishes Vicat softening, not HDT, and the figure varies by listing: <cite index="35-3">85.1 °C</cite> on one page, <cite index="38-8">75 °C</cite> on another for the transparent version. Its drying advice is <cite index="35-3">60 °C for 5 hours, with a warning that over-drying makes the filament brittle</cite>. Search: [Overture PETG](https://www.amazon.com/s?k=Overture+PETG&tag=mizubikes-web-20).
+Overture is a value pick, with a caveat. The store lists <cite index="35-3">layer adhesion of 45.7 ± 1.7 MPa and elongation of 9.3 ± 6.5%</cite>. That elongation scatter is large. It publishes Vicat softening, not HDT, and the figure varies by listing: <cite index="35-3">85.1 °C</cite> on one page, <cite index="38-8">75 °C</cite> on another for the transparent version. Its drying advice is <cite index="35-3">60 °C for 5 hours, with a warning that over-drying makes the filament brittle</cite>. Search: Overture PETG.
 
-Elegoo Rapid PETG has the sharpest Z-axis penalty of the group. Its sheet shows <cite index="71-6">impact of 67.6 kJ/m² in X-Y versus 8.9 in Z, and tensile of 42 versus 28 MPa</cite>. It's tough in-plane and weak across layers, so orientation matters a great deal. Search: [Elegoo Rapid PETG](https://www.amazon.com/s?k=Elegoo+Rapid+PETG&tag=mizubikes-web-20).
+Elegoo Rapid PETG has the sharpest Z-axis penalty of the group. Its sheet shows <cite index="71-6">impact of 67.6 kJ/m² in X-Y versus 8.9 in Z, and tensile of 42 versus 28 MPa</cite>. It's tough in-plane and weak across layers, so orientation matters a great deal. Search: Elegoo Rapid PETG.
 
-eSUN's current sheet gives the lowest HDT here, <cite index="72-3">64 °C at 0.45 MPa</cite>. Its tolerance and Z figures are also the loosest of the group. I'd save it for light-duty parts. Search: [eSUN PETG](https://www.amazon.com/s?k=eSUN+PETG&tag=mizubikes-web-20).
+eSUN's current sheet gives the lowest HDT here, <cite index="72-3">64 °C at 0.45 MPa</cite>. Its tolerance and Z figures are also the loosest of the group. I'd save it for light-duty parts. Search: eSUN PETG.
 
 ## Print settings that matter for strength
 

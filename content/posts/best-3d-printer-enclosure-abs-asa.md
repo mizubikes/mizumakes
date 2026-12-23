@@ -17,7 +17,6 @@ sitemap:
   disable: true
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 The best 3D printer enclosure for ABS and ASA is one that holds the chamber somewhere around 40–50 °C, blocks drafts, and gives you a real way to deal with styrene fumes. For most people that means buying an enclosed printer, or putting an insulated box around an open-frame machine. A thin fabric tent is the cheapest way in and also the weakest.
 
@@ -44,11 +43,11 @@ These are the four realistic routes, compared on what the sources report. Chambe
 
 ### Creality-style foil tents
 
-The [Creality fireproof enclosure](https://www.amazon.com/s?k=Creality+3D+Printer+Enclosure+Fireproof&tag=mizubikes-web-20) is a metal-tube frame with a flame-retardant aluminum foil cover. The large size measures 35.4 x 29.5 x 27.6 inches and weighs 7.89 lb. It cuts drafts and some noise, and it is cheap. A single foil layer has little thermal mass or insulation, though, so the chamber tracks the bed more than it stores heat. That fits small to mid-size ABS parts in a room that isn't cold. It doesn't fit tall parts, large flat plates, or an unheated garage in winter.
+The Creality fireproof enclosure is a metal-tube frame with a flame-retardant aluminum foil cover. The large size measures 35.4 x 29.5 x 27.6 inches and weighs 7.89 lb. It cuts drafts and some noise, and it is cheap. A single foil layer has little thermal mass or insulation, though, so the chamber tracks the bed more than it stores heat. That fits small to mid-size ABS parts in a room that isn't cold. It doesn't fit tall parts, large flat plates, or an unheated garage in winter.
 
 ### Insulated fabric boxes
 
-The [Wham Bam HotBox](https://www.amazon.com/s?k=Wham+Bam+HotBox+3D+Printer+Enclosure&tag=mizubikes-web-20) is a step up in construction. Its shell is fire-resistant-coated 600D nylon with a metallic liner around a honeycomb insulating core. The listed internal size is 568 x 568 x 484 mm, and it has a built-in thermometer. A reflective liner over a real insulating core should hold temperature better than a bare foil tent. The 60 °C upper end is the maker's own figure, so I'd plan on the low end of that range.
+The Wham Bam HotBox is a step up in construction. Its shell is fire-resistant-coated 600D nylon with a metallic liner around a honeycomb insulating core. The listed internal size is 568 x 568 x 484 mm, and it has a built-in thermometer. A reflective liner over a real insulating core should hold temperature better than a bare foil tent. The 60 °C upper end is the maker's own figure, so I'd plan on the low end of that range.
 
 ### Prusa's modular enclosure
 
@@ -56,7 +55,7 @@ Prusa's box has a metal frame with PETG side panels. It is passive, so the only 
 
 ### Just buy an enclosed printer
 
-If you don't already own an open-frame machine, this is the simplest answer. One 2026 roundup says passive enclosures like the P1S or Centauri Carbon are enough if your list stops at ABS and ASA, and that polycarbonate and nylon call for an active chamber. I covered the P1S long-term in my [Bambu P1S review after 1,000+ hours](/posts/bambu-p1s-review-1000-hours/). If you want the factory-built version, search for the [Bambu Lab P1S](https://www.amazon.com/s?k=Bambu+Lab+P1S&tag=mizubikes-web-20).
+If you don't already own an open-frame machine, this is the simplest answer. One 2026 roundup says passive enclosures like the P1S or Centauri Carbon are enough if your list stops at ABS and ASA, and that polycarbonate and nylon call for an active chamber. I covered the P1S long-term in my [Bambu P1S review after 1,000+ hours](/posts/bambu-p1s-review-1000-hours/). If you want the factory-built version, search for the Bambu Lab P1S.
 
 ## How warm does the chamber need to be?
 

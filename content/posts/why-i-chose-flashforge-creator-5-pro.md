@@ -63,7 +63,7 @@ The P1S stays as the fast, reliable PLA and PETG machine. The Creator 5 Pro gets
 
 It's on the bench now, and the first job is the firmware update it asked for the minute it powered on. After that I'll be testing purge waste after tuning, chamber temperature compared with the 65 °C rating, tool-change accuracy between heads, and how it handles PA6-CF and ASA for real functional parts. I'll post the results here and on the [MizuMakes YouTube channel](https://youtube.com/@MizuMakes3D).
 
-If you're shopping for one, here's the [Flashforge Creator 5 Pro](https://www.amazon.com/s?k=Flashforge+Creator+5+Pro&tag=mizubikes-web-20). Check Flashforge's own store too, because it has had the better Black Friday price.
+If you're shopping for one, here's the [Flashforge Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro). Check Flashforge's own store too, because it has had the better Black Friday price.
 
 ## Sources
 

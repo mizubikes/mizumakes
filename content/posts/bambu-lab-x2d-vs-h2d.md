@@ -17,7 +17,6 @@ sitemap:
   disable: true
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For most functional-part work, buy the X2D. The Bambu Lab X2D vs H2D decision comes down to three hard limits: build volume, a 300 °C versus 350 °C nozzle ceiling, and whether your second nozzle needs to be a full-quality tool or just a support lane. If your parts fit in a 256 mm cube and your filament runs at 300 °C or below, the H2D mostly sells you capability you won't use.
 
@@ -74,7 +73,7 @@ List prices are $649 for the X2D and $899 for its AMS 2 Pro Combo, per [Tom's Ha
 
 That sale has ended, but a holiday sale is running. Best Buy lists the X2D AMS Combo at $790 and the H2D AMS Combo at $1,600. Bambu's own Christmas sale runs until January 5, 2027. Prices move often, so confirm at checkout. Plan on spending about $800 more for the H2D in any configuration.
 
-If you want to check current listings, here are the search links: [Bambu Lab X2D](https://www.amazon.com/s?k=Bambu+Lab+X2D+3D+printer&tag=mizubikes-web-20) and [Bambu Lab H2D](https://www.amazon.com/s?k=Bambu+Lab+H2D+3D+printer&tag=mizubikes-web-20). Multi-spool setups differ between the AMS versions, so see my [AMS vs AMS 2 Pro vs AMS HT breakdown](/posts/bambu-lab-ams-vs-ams-2-pro-vs-ams-ht/) before buying a Combo.
+If you want to check current listings, here are the search links: Bambu Lab X2D and Bambu Lab H2D. Multi-spool setups differ between the AMS versions, so see my [AMS vs AMS 2 Pro vs AMS HT breakdown](/posts/bambu-lab-ams-vs-ams-2-pro-vs-ams-ht/) before buying a Combo.
 
 ## Who should buy which?
 

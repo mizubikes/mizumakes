@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 In a PCTG vs ASA vs PETG decision, the split is simple. ASA is for parts that live in sun and heat. PCTG is for parts that get hit, flexed, or wiped down with chemicals indoors. PETG is for everything that doesn't need either. They aren't interchangeable. Each one wins on a different property, and the data sheets show where.
 
@@ -88,11 +87,11 @@ The PCTG premium over PETG is roughly $10–15 per kg. For a bracket that uses 5
 
 ## Who should pick which?
 
-**Pick PETG** for indoor brackets, enclosures, jigs, and fixtures that see light loads, mild heat under about 60 °C, and no impacts. It is also the cheapest choice. I covered brands in [best PETG filament brands for functional parts](/posts/best-petg-filament-brands-functional-parts/). Try [Overture PETG](https://www.amazon.com/s?k=Overture+PETG+filament+1.75mm&tag=mizubikes-web-20) for a low-cost starting point.
+**Pick PETG** for indoor brackets, enclosures, jigs, and fixtures that see light loads, mild heat under about 60 °C, and no impacts. It is also the cheapest choice. I covered brands in [best PETG filament brands for functional parts](/posts/best-petg-filament-brands-functional-parts/). Try Overture PETG for a low-cost starting point.
 
-**Pick PCTG** for parts that get dropped, snapped on, or flexed. Think snap fits, clips, tool holders, protective covers, and parts wiped with IPA or exposed to oils. It is not a hot-environment material and not for sustained load. Options include [Fiberlogy PCTG](https://www.amazon.com/s?k=Fiberlogy+PCTG+filament&tag=mizubikes-web-20) and [3D-Fuel Pro PCTG](https://www.amazon.com/s?k=3D-Fuel+Pro+PCTG+filament&tag=mizubikes-web-20).
+**Pick PCTG** for parts that get dropped, snapped on, or flexed. Think snap fits, clips, tool holders, protective covers, and parts wiped with IPA or exposed to oils. It is not a hot-environment material and not for sustained load. Options include Fiberlogy PCTG and 3D-Fuel Pro PCTG.
 
-**Pick ASA** for anything outdoors for years, in a hot car, or near a heat source. Examples are sensor housings, mounts, and trim. You need an enclosure and ventilation, and you should avoid solvent exposure. [Bambu Lab ASA](https://www.amazon.com/s?k=Bambu+Lab+ASA+filament&tag=mizubikes-web-20) and [Elegoo ASA](https://www.amazon.com/s?k=Elegoo+ASA+filament+1.75mm&tag=mizubikes-web-20) are common choices. Pick on the TDS and diameter tolerance, not the color chart.
+**Pick ASA** for anything outdoors for years, in a hot car, or near a heat source. Examples are sensor housings, mounts, and trim. You need an enclosure and ventilation, and you should avoid solvent exposure. Bambu Lab ASA and Elegoo ASA are common choices. Pick on the TDS and diameter tolerance, not the color chart.
 
 If you have no enclosure and need outdoor use, PCTG is a reasonable compromise for shaded or seasonal parts. For permanent full-sun service, it isn't.
 

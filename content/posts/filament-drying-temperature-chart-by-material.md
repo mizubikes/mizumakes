@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 The short version of any filament drying temperature chart: PLA around 45–55 °C, PETG around 55–65 °C, ASA and ABS around 70–85 °C, TPU 60–70 °C, PC 75–85 °C, and nylon or PA-CF 80–100 °C. Times run 4–12 hours depending on the material and how wet the spool is. The catch is that makers disagree by 10–20 °C for the same polymer, so the chart below shows each maker's numbers side by side instead of one "universal" value.
 
@@ -69,7 +68,7 @@ A wet spool doesn't show up as a single clean failure. It looks like popping, st
 
 Check the equipment ceiling before you commit a spool to a cycle. For Bambu's units, the AMS 2 Pro maxes out at 65 °C and the AMS HT at 85 °C. That means for ABS, ASA, PC, TPU and nylon, Bambu's table warns the AMS 2 Pro may not dry them fully. For the full comparison, see [AMS vs AMS 2 Pro vs AMS HT](/posts/bambu-lab-ams-vs-ams-2-pro-vs-ams-ht/).
 
-Standalone dryers have the same issue. The SUNLU FilaDryer S2 and S4 are rated to 70 °C, which covers PLA, PETG and ASA but sits below Bambu's 75–85 °C for PA and PC. Polymaker says its own PolyDryer's highest range is 68–73 °C. If you want to see what a 70 °C-class dryer looks like, search for the [SUNLU FilaDryer S2](https://www.amazon.com/s?k=SUNLU+FilaDryer+S2&tag=mizubikes-web-20). A forum user's anecdote suggests some people have had success with PET-CF and PAHT-CF in dryers that top out at 70 °C, but that means longer cycles and is not what the maker specifies. Treat it as a workaround. For nylon you plan to use for real parts, a dryer that reaches 80 °C or an oven is the cleaner answer.
+Standalone dryers have the same issue. The SUNLU FilaDryer S2 and S4 are rated to 70 °C, which covers PLA, PETG and ASA but sits below Bambu's 75–85 °C for PA and PC. Polymaker says its own PolyDryer's highest range is 68–73 °C. If you want to see what a 70 °C-class dryer looks like, search for the SUNLU FilaDryer S2. A forum user's anecdote suggests some people have had success with PET-CF and PAHT-CF in dryers that top out at 70 °C, but that means longer cycles and is not what the maker specifies. Treat it as a workaround. For nylon you plan to use for real parts, a dryer that reaches 80 °C or an oven is the cleaner answer.
 
 The heated bed is another route on enclosed printers. Bambu's bed settings are higher than its oven numbers because the heat comes from one side: 90–100 °C for 12 hours for PA6-CF and 80 °C for 12 hours for PETG. You need a cover over the spool, and Bambu says to flip the spool every 6 hours.
 

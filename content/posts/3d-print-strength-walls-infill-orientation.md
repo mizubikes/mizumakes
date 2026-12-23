@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For 3D print strength, set the order of priority as orientation first, wall count second, and infill third. Most people do it backwards and pile on infill. Layers bond to each other more weakly than plastic bonds within a layer, so the direction of your load matters more than anything you set in the slicer. After that, walls carry most of the load, and infill mostly supports the top surfaces and adds some bulk stiffness.
 
@@ -92,7 +91,7 @@ Wall thickness should also match your nozzle. A Printables test model suggests t
 
 ## How Do I Design Screw Holes and Bosses That Don't Split?
 
-Bolted joints are where printed parts usually fail, not the open areas. Printed threads strip, and screws driven straight into plastic hold less each time you reassemble. Brass heat-set inserts fix this, but the boss geometry has to cooperate. A set of M3 inserts is cheap, and I'd search [M3 heat set inserts](https://www.amazon.com/s?k=M3+heat+set+inserts&tag=mizubikes-web-20) in a bundle with a few drill-matched sizes.
+Bolted joints are where printed parts usually fail, not the open areas. Printed threads strip, and screws driven straight into plastic hold less each time you reassemble. Brass heat-set inserts fix this, but the boss geometry has to cooperate. A set of M3 inserts is cheap, and I'd search M3 heat set inserts in a bundle with a few drill-matched sizes.
 
 Guidance on boss wall thickness varies by source. One recommends at least 1.6 mm of plastic all around the hole, closer to twice the insert's outer diameter for real loads. Another cites 2 to 3 times the insert diameter from injection molding practice. I'd go with the bigger number for anything that sees torque.
 
@@ -111,7 +110,7 @@ For a bracket in PETG on a 0.4 mm nozzle, I'd start here and adjust from testing
 - **Top/bottom shells:** Enough layers to bridge the infill, plus extra for parts that bend.
 - **Fillets:** Radius every inside corner, since sharp corners concentrate stress in any material.
 
-If you want filament with good published numbers, [Bambu PETG HF](https://www.amazon.com/s?k=Bambu+Lab+PETG+HF&tag=mizubikes-web-20) and [PETG Basic](https://www.amazon.com/s?k=Bambu+Lab+PETG+Basic&tag=mizubikes-web-20) both publish XY and Z data. Few brands do. I compare more PETG data sheets in [best PETG filament brands for functional parts](/posts/best-petg-filament-brands-functional-parts/).
+If you want filament with good published numbers, Bambu PETG HF and PETG Basic both publish XY and Z data. Few brands do. I compare more PETG data sheets in [best PETG filament brands for functional parts](/posts/best-petg-filament-brands-functional-parts/).
 
 ## When Settings Won't Save the Part
 

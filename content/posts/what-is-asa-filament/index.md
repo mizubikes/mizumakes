@@ -90,7 +90,7 @@ Stick with PETG when:
 
 ---
 
-## My ASA Picks on Amazon
+## ASA Picks on Amazon
 
 **[OVERTURE ASA](https://amzn.to/4mz1Jv9)** — ±0.02mm accuracy and one of the most widely used ASAs out there. Best all-around choice.
 

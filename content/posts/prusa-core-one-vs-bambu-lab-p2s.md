@@ -17,7 +17,6 @@ sitemap:
   disable: true
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 For most functional-part work, the Bambu Lab P2S is the better buy in the Prusa Core One vs Bambu Lab P2S matchup. It costs far less, prints faster and ships with a hardened nozzle. The Prusa Core One+ (Gen 2) earns its premium only if you value open firmware, repairability and an upgrade path (a 400 °C hotend, an 8-tool option). Don't pay for its 55 °C chamber rating on its own, because independent testing shows that the heat gap is small.
 
@@ -88,9 +87,9 @@ On the Bambu side you get the AMS 2 Pro for multi-material work, a 1080p camera 
 
 ## Who should buy which?
 
-Buy the P2S if you print PLA, PETG, PLA-CF, PETG-CF and small-to-medium ABS or ASA parts, and cost matters. It is the stronger choice for jigs, fixtures, brackets and enclosures where you want fast iteration. The hardened nozzle is already in the box. [Bambu Lab P2S on Amazon](https://www.amazon.com/s?k=Bambu+Lab+P2S&tag=mizubikes-web-20) is worth a price check against Bambu's own store.
+Buy the P2S if you print PLA, PETG, PLA-CF, PETG-CF and small-to-medium ABS or ASA parts, and cost matters. It is the stronger choice for jigs, fixtures, brackets and enclosures where you want fast iteration. The hardened nozzle is already in the box. Bambu Lab P2S is worth a price check against Bambu's own store.
 
-Buy the Core One+ if you want open firmware, a repairable machine you can keep upgrading, or the HT hotend and INDX path. It also suits you if you will mostly print ABS and ASA at moderate size and value the controlled-vent design. [Prusa CORE One+ on Amazon](https://www.amazon.com/s?k=Prusa+CORE+One%2B&tag=mizubikes-web-20) may be listed, but Prusa's own store is where the kit and assembled options and current gift bundles live.
+Buy the Core One+ if you want open firmware, a repairable machine you can keep upgrading, or the HT hotend and INDX path. It also suits you if you will mostly print ABS and ASA at moderate size and value the controlled-vent design. Prusa CORE One+ may be listed, but Prusa's own store is where the kit and assembled options and current gift bundles live.
 
 Don't buy either one if your main use is large polycarbonate or PA-CF housings that need sustained 60 °C or more. For passive enclosure tradeoffs and tent options, see my [ABS and ASA enclosure comparison](/posts/best-3d-printer-enclosure-abs-asa/).
 

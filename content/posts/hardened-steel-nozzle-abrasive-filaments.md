@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 You need a hardened steel nozzle whenever the filament contains hard particles: carbon fiber, glass fiber, glow-in-the-dark pigment, or metal fill. For plain PLA, PETG, ABS, ASA, and TPU you don't, and the harder nozzle won't improve print quality. One Prusa forum answer puts it plainly: hardened nozzles are only needed for abrasives and add no print quality over brass.
 
@@ -58,8 +57,8 @@ Size also matters more than metallurgy for reliability. Bambu warns that fiber o
 
 Prices vary a lot by platform, and they change, so check before ordering.
 
-- **Bambu P1 series:** Bambu's US store listed a 0.4 mm hardened hotend at $14.99 and a complete hotend assembly at $34.99. The Hardened Steel Upgrade Combo for the P1 series was $43.98. That's the one to look at if you also need the extruder gears. [Search the combo here](https://www.amazon.com/s?k=Bambu+Lab+Hardened+Steel+Upgrade+Combo&tag=mizubikes-web-20) or a [P1 hardened steel hotend](https://www.amazon.com/s?k=Bambu+Lab+P1+hardened+steel+hotend&tag=mizubikes-web-20).
-- **Prusa Nextruder printers:** The Prusa ObXidian 0.4 mm is hardened steel with a corrosion-resistant coating, listed at $52.90. The standard-flow E3D ObXiDian 500 was listed at $69.99, and E3D claims at least five times the wear resistance of ObXidian. That claim is the manufacturer's own, so I'd treat it as directional. Here's an [ObXidian 0.4 mm search](https://www.amazon.com/s?k=Prusa+Nozzle+ObXidian+0.4mm&tag=mizubikes-web-20).
+- **Bambu P1 series:** Bambu's US store listed a 0.4 mm hardened hotend at $14.99 and a complete hotend assembly at $34.99. The Hardened Steel Upgrade Combo for the P1 series was $43.98. That's the one to look at if you also need the extruder gears.
+- **Prusa Nextruder printers:** The Prusa ObXidian 0.4 mm is hardened steel with a corrosion-resistant coating, listed at $52.90. The standard-flow E3D ObXiDian 500 was listed at $69.99, and E3D claims at least five times the wear resistance of ObXidian. That claim is the manufacturer's own, so I'd treat it as directional. Here's an ObXidian 0.4 mm.
 
 A coated or tungsten-carbide nozzle only pays off at volume. One comparison suggests plain hardened steel gives the best cost per kilogram for regular abrasive use of about a kilogram a month or more. For occasional use, it's the cheap, sensible default.
 

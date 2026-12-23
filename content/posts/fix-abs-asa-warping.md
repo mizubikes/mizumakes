@@ -14,7 +14,6 @@ cover:
 draft: false
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 To fix ABS and ASA warping, keep the whole part warm and stop it cooling unevenly. Close the enclosure and heat soak it, run the bed at the top of the filament's range, turn the part fan off for the early layers, and fuse a wide brim to the part. Bed temperature alone rarely saves a large part. The chamber matters more.
 
@@ -45,9 +44,9 @@ The manufacturers disagree, so use the data sheets as a starting range and tune 
 
 | Filament | TDS bed temp | Chamber / enclosure | Part fan | HDT at 0.45 MPa |
 |---|---|---|---|---|
-| [Bambu ASA](https://www.amazon.com/s?k=Bambu+Lab+ASA+filament&tag=mizubikes-web-20) | 80–100 °C, with glue | 45–60 °C | 0–80% | 100 °C |
-| [Polymaker PolyLite ASA](https://www.amazon.com/s?k=Polymaker+PolyLite+ASA+filament&tag=mizubikes-web-20) | 75–95 °C | Enclosure advised | Off | 103 °C |
-| [Prusament ASA](https://www.amazon.com/s?k=Prusament+ASA+filament&tag=mizubikes-web-20) | 110 ± 5 °C | Skirt or enclosure recommended | 30% (0–50%) | 93 °C |
+| Bambu ASA | 80–100 °C, with glue | 45–60 °C | 0–80% | 100 °C |
+| Polymaker PolyLite ASA | 75–95 °C | Enclosure advised | Off | 103 °C |
+| Prusament ASA | 110 ± 5 °C | Skirt or enclosure recommended | 30% (0–50%) | 93 °C |
 | Bambu ABS | 80–100 °C | 45–60 °C | 0–80% | 87 °C |
 
 The bed ranges barely overlap: Polymaker tops out at 95 °C and Prusament starts at 105 °C. That mostly reflects the plate and test conditions each vendor assumed. Polymaker's range assumes a PC or textured PEI plate. If you're fighting corner lift, run the top of your filament's range. Community guidance for ABS and ASA generally lands at 95–110 °C for ABS and 100–110 °C for ASA. Don't drop the bed after the first layer, which is a habit carried over from PLA profiles.

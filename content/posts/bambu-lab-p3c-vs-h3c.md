@@ -17,7 +17,6 @@ sitemap:
   disable: true
 ---
 
-*MizuMakes may earn a commission from links in this post.*
 
 The Bambu Lab P3C vs H3C question comes down to one thing for functional parts: the chamber. The P3C uses the same Swaptek tool changer and matches the H3C's headline speed numbers. What it drops is the heated chamber, the 350 °C nozzles, half the build volume, and automatic filament loading. If you print PLA, PETG, and TPU, those cuts barely matter. If you print ABS, ASA, PC, or nylon parts that bear load, they matter a lot.
 
@@ -77,9 +76,9 @@ On the price side, the P3C only ships with five tools. Additional tools cost $99
 
 ## When should you buy the P3C, and when the H3C?
 
-Buy the [P3C](https://www.amazon.com/s?k=Bambu+Lab+P3C&tag=mizubikes-web-20) if most of your functional parts are PLA, PETG, TPU, or occasional small ASA parts. Also buy it if your parts fit in a 256 mm cube and you want multi-material in the same print. CNC Kitchen's verdict is that its multicolor print quality and speed are probably matched only by the H3C right now. One more practical check: Bambu recommends 1,212 mm of vertical clearance to open the filament lid, so it won't fit under most shelves.
+Buy the P3C if most of your functional parts are PLA, PETG, TPU, or occasional small ASA parts. Also buy it if your parts fit in a 256 mm cube and you want multi-material in the same print. CNC Kitchen's verdict is that its multicolor print quality and speed are probably matched only by the H3C right now. One more practical check: Bambu recommends 1,212 mm of vertical clearance to open the filament lid, so it won't fit under most shelves.
 
-Buy the [H3C](https://www.amazon.com/s?k=Bambu+Lab+H3C&tag=mizubikes-web-20) if your parts are large ABS, ASA, PC, or carbon-fiber nylon, where chamber temperature and the 350 °C ceiling decide whether the part holds together. It also makes sense if you swap materials frequently and would hate hand-loading. One reviewer's summary: the H3C is still the machine for serious engineering materials. The full H3C numbers are in my [H3C specs and price post](/posts/bambu-lab-h3c-toolchanger-specs-price/).
+Buy the H3C if your parts are large ABS, ASA, PC, or carbon-fiber nylon, where chamber temperature and the 350 °C ceiling decide whether the part holds together. It also makes sense if you swap materials frequently and would hate hand-loading. One reviewer's summary: the H3C is still the machine for serious engineering materials. The full H3C numbers are in my [H3C specs and price post](/posts/bambu-lab-h3c-toolchanger-specs-price/).
 
 Skip both if you mostly print single-material PETG or PLA brackets. A tool changer adds cost, setup, and purge waste you won't use. A single-nozzle enclosed printer or a budget machine is the better deal. If you're weighing the P3C against a cheaper multi-tool option, my [P3C vs Flashforge Creator 5 Pro comparison](/posts/bambu-lab-p3c-vs-flashforge-creator-5-pro/) covers that.
 

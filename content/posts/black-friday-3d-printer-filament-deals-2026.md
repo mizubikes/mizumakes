@@ -52,18 +52,18 @@ Bambu's prices are from its US store sale that runs October 27 to December 1. Fl
 ![Bambu Lab P2S](/images/bambu-lab-p2s.webp)
 *Bambu Lab P2S. Image: Bambu Lab*
 
-**Best for most people: [Bambu Lab P2S Combo](https://www.amazon.com/s?k=Bambu+Lab+P2S+Combo&tag=mizubikes-web-20), $649.** That's $100 off, and it includes the AMS 2 Pro, which dries filament. It's enclosed, fast, and runs PLA, PETG, ABS, and ASA. If you're choosing between it and the cheaper P1S AMS 2 Pro Combo at $509, my [P1S vs P2S breakdown](/posts/bambu-p1s-sale-vs-p2s/) covers the trade-off.
+**Best for most people: Bambu Lab P2S Combo, $649.** That's $100 off, and it includes the AMS 2 Pro, which dries filament. It's enclosed, fast, and runs PLA, PETG, ABS, and ASA. If you're choosing between it and the cheaper P1S AMS 2 Pro Combo at $509, my [P1S vs P2S breakdown](/posts/bambu-p1s-sale-vs-p2s/) covers the trade-off.
 
 ![Flashforge Creator 5 Pro Black Friday sale](/images/flashforge-creator-5-pro-black-friday.webp)
 *Flashforge applies the discount automatically in the cart. Image: Flashforge*
 
-**Best multi-material for functional parts: [Flashforge Creator 5 Pro](https://www.amazon.com/s?k=Flashforge+Creator+5+Pro&tag=mizubikes-web-20), $749.** Four independent toolheads, a 65 °C heated chamber, and hardened nozzles. $749 is below its $799 launch price and the lowest it's been on Flashforge's own store. It's the printer [I chose over the Bambu H2D](/posts/why-i-chose-flashforge-creator-5-pro/), and I wrote a [multi-color setup guide](/posts/creator-5-pro-multicolor-printing-guide/) for it.
+**Best multi-material for functional parts: [Flashforge Creator 5 Pro](https://flashforge.sjv.io/c/7560185/3092803/38200?partnerpropertyid=9289592&u=https%3A%2F%2Fwww.flashforge.com%2Fproducts%2Fflashforge-creator-5-pro), $749.** Four independent toolheads, a 65 °C heated chamber, and hardened nozzles. $749 is below its $799 launch price and the lowest it's been on Flashforge's own store. It's the printer [I chose over the Bambu H2D](/posts/why-i-chose-flashforge-creator-5-pro/), and I wrote a [multi-color setup guide](/posts/creator-5-pro-multicolor-printing-guide/) for it.
 
 **Best budget enclosed printer: Elegoo Centauri Carbon 2, $319.** It's an enclosed CoreXY printer at a price where most printers are open-frame, which matters if you want to try ASA or ABS. See my [best budget 3D printer under $300](/posts/best-budget-3d-printer-under-300/) guide for the trade-offs at this price.
 
 **Cheapest toolchanger: Snapmaker U1, from $699.** Four toolheads for $50 less than the Creator 5 Pro, but it isn't enclosed and has no heated chamber, so it's a PLA, PETG, and TPU machine.
 
-**Big build volume and high-temp materials: [Bambu Lab H2D Combo](https://www.amazon.com/s?k=Bambu+Lab+H2D+AMS+Combo&tag=mizubikes-web-20), $1,599.** That's the lowest price it has sold for. It gives you 350 × 320 × 325 mm, a 350 °C nozzle, and a 65 °C chamber. The [Bambu lineup post](/posts/bambu-lab-new-printers-2026/) explains how it compares with the H2S and X2D.
+**Big build volume and high-temp materials: Bambu Lab H2D Combo, $1,599.** That's the lowest price it has sold for. It gives you 350 × 320 × 325 mm, a 350 °C nozzle, and a 65 °C chamber. The [Bambu lineup post](/posts/bambu-lab-new-printers-2026/) explains how it compares with the H2S and X2D.
 
 ![Prusa CORE One+ Black Friday offer: gifts up to $450 and free shipping](/images/prusa-core-one-plus-black-friday-2026.webp)
 *Prusa's Black Friday offer for the CORE One+. Image: Prusa Research*
