@@ -12,13 +12,7 @@ cover:
   caption: "Images: Flashforge, Bambu Lab"
   relative: false
 draft: false
-saleEnds: 2026-12-25T23:59:00-08:00
-saleEndedText: "Flashforge's Christmas sale ended December 25. The Creator 5 Pro's regular price is $949, so check current prices before you compare."
-saleEndedLink: /3d-printer-deals/
-saleEndedLinkText: "See current 3D printer deals"
 ---
-
-{{< sale-ended >}}
 
 *MizuMakes may earn a commission from links in this post.*
 
@@ -33,11 +27,11 @@ I think the Creator 5 Pro is an incredible deal: four toolheads with a heated ch
 
 ## Creator 5 Pro vs X2D: price and specs side by side
 
-Prices as of December 3, 2026. The Creator 5 Pro's regular price is $949, and Flashforge has it at $649 in a Christmas sale running until December 25. That's $100 below its Black Friday price, and the open-frame Creator 5 is $499 (see [Creator 5 vs Creator 5 Pro](/posts/flashforge-creator-5-vs-creator-5-pro-christmas-sale/)). On Bambu's side, the X2D is $599 and the X2D AMS Combo is $799, against regular prices of $649 and $899. The combo is on backorder, and Bambu's store estimates it ships around December 28.
+Regular prices: the Creator 5 Pro is $949, and the X2D is $649 alone or $899 as the X2D AMS Combo. Both go on sale often. Over the 2026 holidays the Creator 5 Pro dropped to $649 and the X2D AMS Combo to $789. The open-frame Creator 5 hit $499 (see [Creator 5 vs Creator 5 Pro](/posts/flashforge-creator-5-vs-creator-5-pro/)). Check the [deals page](/3d-printer-deals/) for today's prices.
 
 | Spec | Creator 5 Pro | X2D |
 |---|---|---|
-| Price (US, Dec 3) | $649 (Christmas sale) | $599 solo, $799 with AMS |
+| Price (US, regular) | $949 (2026 low: $649) | $649 solo, $899 with AMS (2026 low: $589 / $789) |
 | Nozzles | Four toolheads, each with its own hotend and filament path | Two: direct-drive main, Bowden auxiliary |
 | Max colors | 4 | Up to 25 with AMS units plus dual hotends |
 | Build volume | 256 × 256 × 256 mm, all four tools reach the full bed | 256 × 256 × 260 mm single nozzle; 235.5 × 256 × 256 mm with both nozzles |
