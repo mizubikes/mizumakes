@@ -76,3 +76,19 @@
   from = "/posts/bambu-lab-h3c-vs-prusa-core-one-indx/*"
   to = "/posts/bambu-lab-h3c-toolchanger-specs-price/"
   status = 301
+
+# Dec 26 2026: holiday sale posts made evergreen or folded
+[[redirects]]
+  from = "/posts/flashforge-creator-5-vs-creator-5-pro-christmas-sale/"
+  to = "/posts/flashforge-creator-5-vs-creator-5-pro/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/bambu-lab-extended-black-friday-prices-december-2026/"
+  to = "/posts/bambu-lab-printer-prices/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/bambu-p2s-combo-christmas-bundle/"
+  to = "/posts/bambu-p1s-sale-vs-p2s/"
+  status = 301

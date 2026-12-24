@@ -40,7 +40,7 @@ Here's the comparison on published specs, with the caveat that several of these 
 | Filament loading | Manual, the AMS 3P has no feed motors | Manual |
 | Weight | 26.5 kg with the AMS 3P | 18 kg |
 
-Prices move fast right now. Flashforge's Christmas sale runs until December 25, 2026, with the Creator 5 Pro at $649 against a regular price of $949. Other retailers and reviews list it higher, so check the current number before you buy.
+Flashforge's prices move a lot. The Creator 5 Pro's regular price is $949, and it dropped as low as $649 in Flashforge's Christmas 2026 sale. Other retailers and reviews list it higher, so check the current number on the [deals page](/3d-printer-deals/) before you buy.
 
 ## Which toolchanger is better for ABS, ASA, and nylon?
 

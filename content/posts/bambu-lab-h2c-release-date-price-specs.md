@@ -36,7 +36,7 @@ On September 22, 2026, the store's reference price moved from $2,399 to $2,199. 
 | Black Friday, Oct. 27 to Dec. 1 | $1,899 |
 | Christmas sale (from Dec. 1) | $1,999 |
 
-So the Christmas price is $100 above the Black Friday low, and that sale is listed as running until January 5, 2027. Sale prices change, so confirm on the store page before you order. Laser editions cost more. At launch the 10W laser version was $2,949. During Black Friday the 10W was $2,249 and the 40W was $2,699. I'd skip the laser if you only care about functional parts. For a full price rundown across the lineup, see [Bambu Lab's extended Black Friday prices](/posts/bambu-lab-extended-black-friday-prices-december-2026/).
+So the Christmas price is $100 above the Black Friday low, and that sale is listed as running until January 5, 2027. Sale prices change, so confirm on the store page before you order. Laser editions cost more. At launch the 10W laser version was $2,949. During Black Friday the 10W was $2,249 and the 40W was $2,699. I'd skip the laser if you only care about functional parts. For a full price rundown across the lineup, see [Bambu Lab's extended Black Friday prices](/posts/bambu-lab-printer-prices/).
 
 ## What are the confirmed H2C specs?
 
